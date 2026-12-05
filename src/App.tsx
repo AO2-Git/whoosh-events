@@ -4,6 +4,7 @@ import EventList from './components/EventList'
 import Filters from './components/Filters'
 import EventDetails from './components/EventDetails'
 import HostEvent from './pages/HostEvent'
+import { findSharedEvent } from './lib/share'
 
 function App() {
   const [data, setData] = useState<EventsFile | null>(null)
@@ -16,6 +17,8 @@ function App() {
       .then((file: EventsFile) => {
         setData(file)
         setShown(file.events)
+        // FR-10: a shared link (?event=ID) opens that event's details.
+        setSelected(findSharedEvent(file.events, window.location.search))
       })
   }, [])
 
