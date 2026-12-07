@@ -4,7 +4,7 @@ Source: `Team 05 – P3 Final Report (WORKING DOC).pdf` (Downloads) and the P2 �
 Deadline for section text: **Tue Dec 8, 6 PM**. Report due Wed Dec 9, 11:59 PM. Demo Dec 9, 1:00–1:12 PM, ECSS 2.306.
 Seker does not accept Google Docs history, so this file must be committed as `docs/p3/sections/jaiom.md` in a PR a partner merges.
 
-Anything marked **[FILL AFTER RUN]** needs a real number from a real run. Do not invent it.
+Based on commit 167b520. Anything still marked **[FILL]** needs something that does not exist yet (filter tests, PR number, Appendix B run). Do not invent it.
 
 ---
 
@@ -62,7 +62,7 @@ Current state on `origin/p3/austin-hourly-job`: `scripts/collect/{utd,nebula,run
 
 | Member | What produced | Evidence | Verifiable at |
 |---|---|---|---|
-| Jaiom Rola | `scripts/collect/utd.js` (UTD collector, API switch); `tests/unit/collector.test.ts`; `tests/unit/filter.test.ts`; §4.1–4.6, §8, §9, Appendix B | Commits: **[FILL]**; PRs: **[FILL]**; Sections: 4.1–4.6, 8, 9, App. B | https://github.com/AO2-Git/whoosh-events |
+| Jaiom Rola | `scripts/collect/utd.js` (UTD Calendar collector using the calendar API), `scripts/collect/merge.js` (last-good-data fallback, dedupe), `scripts/collect/run.js`; `tests/unit/collector.test.ts` (13 tests); report §4.1–4.6, §8, §9, Appendix B | Commit: 167b520 (branch `p3/jaiom-collector-tests`); PR: not opened yet | https://github.com/AO2-Git/whoosh-events |
 
 ### 4.1 What we chose to test, and why
 
@@ -83,8 +83,8 @@ Test IDs match §4.3 below. Rows marked NONE are untested on purpose or by lack 
 | Event time field (FR-07) | time given · time blank ("Not listed") | `""` | T2 · T3 |
 | Event location/organizer (FR-07) | present · null | `null` | T3 · NONE for organizer null |
 | Duplicate detection (FR-03) | same event on both sources · different events, same title · different date | same title, dates one day apart | T7 · T8 · NONE for time differing by one minute |
-| Tag filter (FR-02) | tag with matches · tag with no matches · event with no tags · multiple tags | 0 matches; 1 match | T9 · T10 · T11 · NONE for filtering by several tags at once |
-| Organizer filter (FR-08) | organizer with matches · organizer not present · organizer null | null organizer | T12 · T10 · NONE |
+| Tag filter (FR-02) | tag with matches · tag with no matches · event with no tags · multiple tags | 0 matches; 1 match | NONE (`src/lib/filter.ts` is empty at 167b520) |
+| Organizer filter (FR-08) | organizer with matches · organizer not present · organizer null | null organizer | NONE (same reason) |
 | Upcoming only (FR-01/05) | event today · event yesterday · event tomorrow | today 00:00 vs 23:59 | NONE (needs a fixed clock) |
 | Page size (FR-11) | ≤20 events · 21–40 · >40 | 20, 21, 40, 41 | NONE (UI test; no component tests planned) |
 | Freshness of data (QR-03) | refreshed within 2h · older | 2h00 / 2h01 | NONE (needs live job; cannot test in unit tests) |
@@ -104,10 +104,10 @@ Oracle sources are the numbered requirements in P2 §3.1/3.2. IDs may shift once
 | T6 | Merge, both sources fail | Output equals the previous file; no throw; `lastUpdated` not advanced | QR-06 | Pass (Dec 7) |
 | T7 | Dedupe, same event on both sources | Appears exactly once | FR-03 | Pass (Dec 7) |
 | T8 | Dedupe, same title, different dates | Both kept (2 events) | FR-03 (only the *same* event merges) | Pass (Dec 7) |
-| T9 | Filter by tag with matches | Every returned event contains the tag; count equals the number of input events containing it | FR-02 | [FILL] |
-| T10 | Filter by tag/organizer with no match | Empty list, no throw | FR-02, FR-08 | [FILL] |
-| T11 | Filter, event with no `tags` | Not returned for any tag; no throw | FR-02 | [FILL] |
-| T12 | Filter by organizer | Every returned event has that organizer; none missing | FR-08 | [FILL] |
+| T9 | Filter by tag with matches | Every returned event contains the tag; count equals the number of input events containing it | FR-02 | Not written (filter.ts empty at 167b520) |
+| T10 | Filter by tag/organizer with no match | Empty list, no throw | FR-02, FR-08 | Not written (filter.ts empty at 167b520) |
+| T11 | Filter, event with no `tags` | Not returned for any tag; no throw | FR-02 | Not written (filter.ts empty at 167b520) |
+| T12 | Filter by organizer | Every returned event has that organizer; none missing | FR-08 | Not written (filter.ts empty at 167b520) |
 | T13 | UTD tag mapping | Only the 7 P2 §1.3 tag names appear; an unknown topic gives no tags | P2 §1.3, FR-02 | Pass (Dec 7) |
 | T14 | UTD record with no title or link | Skipped, not guessed | QR-04 | Pass (Dec 7) |
 | T15 | Dedupe, same title/date, times 1 min apart | Two events kept | FR-03 | Pass (Dec 7) |
@@ -116,21 +116,24 @@ Oracle sources are the numbered requirements in P2 §3.1/3.2. IDs may shift once
 
 Oracle rule for writing these: derive expected values from the requirement and from the source record by hand, never by printing the function's output and pasting it back in.
 
-### 4.4 Results — [FILL AFTER RUN]
+### 4.4 Results (state at commit 167b520)
 
-- **Tests written / passing / failing:** [FILL] / [FILL] / [FILL] (Jaiom's own; also give the whole-suite number from `npm test`)
-- **How the suite is run:** `npm ci`, then `npm test` (Vitest); `npm run coverage` for the report. No network needed. Collector tests use fixed sample records, not live sites.
-- **Flaky tests:** [FILL; say "none observed in N runs" only if true]. The live collector (`npm run collect`) is not part of the suite, because the sources can change or go down.
-- **Defects the tests actually found:** [FILL; list real ones, e.g. date-format or timezone bugs]. If none, say none.
+- **Tests written / passing / failing:** 13 / 13 / 0 in `tests/unit/collector.test.ts` (T1–T8, T13–T17). T9–T12 (filters) were not written, because `src/lib/filter.ts` is empty at this commit. Whole-suite figure: `npm test` reported 1 file, 13 tests, all passing (the other P3 branches' tests are not merged into this branch).
+- **How the suite is run:** `npm ci`, then `npm test` (Vitest). `npm run coverage` for the report. No network: the collector tests use hand-written records and a fake `fetch`.
+- **Flaky tests:** none seen. Each test is deterministic, with no clock, network or randomness. I only ran the suite a few times, not hundreds.
+- **Defects the tests actually found:** none. The 13 tests passed on the first run, so they did not find a bug. A defect found while building, not by a test: `mergeSources` first dropped events from a source that has no collector yet (Nebula is still an empty file), which would have deleted the Nebula events on the first run. T5/T6 do not cover that case.
+- **Live check, not a test:** `npm run collect` against the real UTD API returned 323 events.
 
-### 4.5 Two numbers, not one — [FILL AFTER RUN]
+### 4.5 Two numbers, not one
+
+Coverage was measured over `scripts/collect/**` only (`vitest run --coverage --coverage.include='scripts/collect/**'`).
 
 | Measure | Value | What it does and does not tell a reader |
 |---|---|---|
-| Statement/line coverage | [FILL]% | Shows which lines ran, not that they were checked. Computed over `scripts/collect` and `src/lib` only; UI components are not covered |
-| Branch coverage | [FILL]% | Shows whether both sides of the `if`s were taken; most of the failure handling is branches |
-| Mutation score, or tests with no assertion | [FILL] (or: [FILL] tests have no assertion; [FILL] only assert nothing threw) | Mutation score measures whether the assertions notice a changed implementation; the no-assertion count is the honest fallback if Stryker will not run |
-| One-sentence reading | | "Coverage of [FILL]% says how much code the tests execute, and [mutation score / assertion count] says how many of those executions would actually notice a wrong result; neither says the sources still look like our samples." |
+| Statement/line coverage | 71.01% statements, 69.23% lines | Shows which lines ran, not that they were checked. `run.js` is at 0% because nothing tests it; `utd.js` is at 100% lines and `merge.js` is fully covered |
+| Branch coverage | 79.48% | Both sides of most `if`s in `utd.js` and `merge.js` were taken; branches in `run.js` (the 0-events check, the all-failed check) were not |
+| Mutation score, or tests with no assertion | Mutation not run. 0 of 13 tests have no assertion; 0 only assert that nothing threw (19 `expect` calls over 13 tests) | Shows every test checks a value. It does not show the checks would catch a wrong implementation; that is what a mutation run would tell us |
+| One-sentence reading | | 71% line coverage says how much collector code the tests run, and 0 assertion-free tests says each one checks something, but neither tells us the checks are strong enough to fail on a wrong implementation, or that the sources still look like our samples. |
 
 ### 4.6 What this suite cannot catch
 
@@ -138,13 +141,13 @@ The suite runs against fixed sample records copied from S-01, so it cannot catch
 
 ### 8 Individual evidence (draft, rewrite in your own words and fix the bracketed parts)
 
-Jaiom Rola: I wrote the UTD Calendar collector (`scripts/collect/utd.js`), the collector and filter unit tests (`tests/unit/`), and report sections 4.1–4.6, 8, 9 and Appendix B. A grader can verify this in commits **[FILL]** and PRs **[FILL]** at https://github.com/AO2-Git/whoosh-events. One thing I got wrong: **[FILL with something true, e.g. a first version of a test that read its expected value from the function output; I rewrote the oracle from the requirement]**.
+Jaiom Rola: I wrote the UTD Calendar collector (`scripts/collect/utd.js`), the last-good-data and duplicate-removal step (`scripts/collect/merge.js`), the collector runner (`scripts/collect/run.js`), the 13 collector tests in `tests/unit/collector.test.ts`, and report sections 4.1–4.6, 8, 9 and Appendix B. A grader can verify this in commit 167b520 on branch `p3/jaiom-collector-tests` at https://github.com/AO2-Git/whoosh-events (PR number to be added once opened). I did not write filter tests, because `src/lib/filter.ts` was still empty. One thing I got wrong and fixed: my first `mergeSources` kept only events from sources that had a result, so with the Nebula collector still missing, the first run would have deleted all Nebula events. I changed it to keep the previous events of any source with no collector. *(Rewrite in your own words; confirm this is what happened before submitting.)*
 
 ### 9 AI-use log (draft; must match what you really did and the commit history)
 
 | Member | Tool and version | What it was used for | How the output was verified |
 |---|---|---|---|
-| Jaiom Rola | Claude Code (Sonnet 5.5), Dec 2026 | Read the P3 template, drafted this section outline, and **[FILL: helped write collector/tests, if it does]** | Ran `npm test` and `npm run build`; checked each oracle against the requirement text; read every generated line and can explain it. **[FILL]** |
+| Jaiom Rola | Claude Code (Sonnet 5.5), Dec 2026 | Read the P3 template and the P2 plan; wrote `utd.js`, `merge.js`, `run.js` and `collector.test.ts`; drafted the §4 text and this section | Ran `npm test` (13 pass), `npm run build`, and `npm run collect` against the live UTD API (323 events); checked each test's expected value against the requirement text, not against the code's output. *(Only keep this row if you can explain every line at the demo.)* |
 
 P2 already logged one row for Claude on ADR-02 (P2 §10.5), so keep this consistent with it.
 
@@ -176,6 +179,6 @@ P2 already logged one row for Claude on ADR-02 (P2 §10.5), so keep this consist
 
 ## 5. Progress log
 
-- Dec 7: branch `p3/jaiom-collector-tests` (from `origin/p3/austin-hourly-job`). Wrote `scripts/collect/utd.js` (API-based, paginated), `merge.js` (fallback + dedupe), `run.js`; `tests/unit/collector.test.ts` (13 tests, all passing; T9–T12 filter tests still blocked because `src/lib/filter.ts` is empty). `npm run collect` against the live API returned 323 UTD events. Coverage over `scripts/collect`: 71% lines / 79% branches (run.js untested, 0%).
+- Dec 7: branch `p3/jaiom-collector-tests` (from `origin/p3/austin-hourly-job`). Wrote `scripts/collect/utd.js` (API-based, paginated), `merge.js` (fallback + dedupe), `run.js`; `tests/unit/collector.test.ts` (13 tests, all passing; T9–T12 filter tests not written because `src/lib/filter.ts` is empty). `npm run collect` against the live API returned 323 UTD events. Coverage over `scripts/collect`: 71% lines / 79% branches (run.js untested, 0%).
 - Fixed on the way: `mergeSources` must keep events of a source that has no collector yet (Nebula is still a stub), otherwise the first run deletes them.
 - TODO: filter tests once Atharva's `filter.ts` lands; Nebula collector is Habib's; mutation run; Appendix B.
