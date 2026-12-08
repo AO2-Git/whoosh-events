@@ -1,0 +1,111 @@
+/* Ahmed: event list. One column on phones (QR-05: no sideways scrolling at 375 px). */
+.event-list {
+  margin-top: 2.5rem;
+}
+
+.event-list__head {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  justify-content: space-between;
+}
+
+.event-list__meta,
+.event-list__empty {
+  color: #526078;
+}
+
+.event-list__grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+
+.event-card {
+  background: #ffffff;
+  border: 1px solid #e1e5ef;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 1.1rem 1.2rem;
+}
+
+.event-card__source {
+  color: #5b42d8;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+}
+
+.event-card__title {
+  font-size: 1.1rem;
+  line-height: 1.3;
+  margin: 0 0 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.event-card__fields {
+  display: grid;
+  gap: 0.25rem 0.75rem;
+  grid-template-columns: max-content 1fr;
+  margin: 0 0 1rem;
+}
+
+.event-card__fields dt {
+  color: #526078;
+  font-weight: 600;
+}
+
+.event-card__fields dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.event-card__actions {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  margin-top: auto;
+}
+
+.event-card__actions button,
+.event-list__more button {
+  background: #5b42d8;
+  border: 0;
+  border-radius: 999px;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  padding: 0.5rem 1rem;
+}
+
+.event-card__actions a {
+  color: #5b42d8;
+  font-weight: 600;
+}
+
+.event-list__more {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.event-card__actions button:focus-visible,
+.event-list__more button:focus-visible,
+.event-card__actions a:focus-visible {
+  outline: 3px solid #17213a;
+  outline-offset: 2px;
+}
+
+/* Ahmed: space between the list and the FR-04 host section. */
+.host-event {
+  margin-top: 3.5rem;
+}
