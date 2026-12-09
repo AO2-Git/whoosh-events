@@ -1,0 +1,50 @@
+name: Collect events
+
+on:
+  schedule:
+    - cron: '0 * * * *'   # every hour, on the hour (UTC)
+  workflow_dispatch:       # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write          # lets the job push a commit
+
+concurrency:
+  group: collect           # never run two collections at the same time
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Collect events
+        run: npm run collect
+
+      - name: Commit events.json only if the events changed
+        run: |
+          git show HEAD:public/data/events.json | jq -S '.events' > /tmp/old.json
+          jq -S '.events' public/data/events.json > /tmp/new.json
+          if cmp -s /tmp/old.json /tmp/new.json; then
+            echo "Events unchanged, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/events.json
+          git commit -m "chore(data): hourly events update"
+          git pull --rebase origin main
+          git push origin main

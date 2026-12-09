@@ -1,0 +1,158 @@
+/* Sinan: event details dialog. Colors follow src/styles.css. */
+
+.details {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 24px 60px rgba(23, 33, 58, 0.25);
+  color: #17213a;
+  max-height: calc(100vh - 2rem);
+  max-width: min(640px, calc(100vw - 2rem));
+  padding: 0;
+  width: 100%;
+}
+
+.details::backdrop {
+  background: rgba(23, 33, 58, 0.55);
+}
+
+.details-box {
+  padding: 1.5rem;
+}
+
+.details-header {
+  padding-right: 2.5rem;
+  position: relative;
+}
+
+.details-header h2 {
+  font-size: clamp(1.4rem, 4vw, 1.9rem);
+  overflow-wrap: anywhere;
+}
+
+.details-source {
+  color: #5b42d8;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+}
+
+.details-close {
+  background: none;
+  border: none;
+  border-radius: 0.5rem;
+  color: #526078;
+  cursor: pointer;
+  font-size: 1.8rem;
+  line-height: 1;
+  padding: 0.2rem 0.5rem;
+  position: absolute;
+  right: -0.5rem;
+  top: -0.5rem;
+}
+
+.details-fields {
+  display: grid;
+  gap: 0.4rem 1rem;
+  grid-template-columns: max-content 1fr;
+  margin: 0 0 1.2rem;
+}
+
+.details-fields dt {
+  color: #526078;
+  font-weight: 700;
+}
+
+.details-fields dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.details-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.details-tags li {
+  background: #ece8fd;
+  border-radius: 999px;
+  color: #3d2a9e;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.1rem 0.6rem;
+}
+
+.details-description {
+  border-top: 1px solid #e1e5ee;
+  line-height: 1.6;
+  padding-top: 1rem;
+  white-space: pre-line;
+}
+
+.details-muted {
+  color: #526078;
+  font-style: italic;
+}
+
+.details-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.details-actions button {
+  background: #5b42d8;
+  border: none;
+  border-radius: 0.6rem;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  padding: 0.6rem 1.1rem;
+}
+
+.details-actions button:hover {
+  background: #4a33bf;
+}
+
+.details button:focus-visible,
+.details a:focus-visible,
+.details-link:focus-visible {
+  outline: 3px solid #f2a900;
+  outline-offset: 2px;
+}
+
+.details-status {
+  color: #1d7a46;
+  font-weight: 600;
+  margin: 0.8rem 0 0.4rem;
+  min-height: 1.4em;
+}
+
+.details-status-warn {
+  color: #17213a;
+}
+
+.details-link {
+  border: 1px solid #c9d0de;
+  border-radius: 0.5rem;
+  font: inherit;
+  padding: 0.5rem;
+  width: 100%;
+}
+
+/* Phone width (QR-05): fields stack so nothing scrolls sideways. */
+@media (max-width: 420px) {
+  .details-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .details-fields dd {
+    margin-bottom: 0.4rem;
+  }
+}

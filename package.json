@@ -7,7 +7,10 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "spike:s1": "node tests/spikes/S-01/spike1.js"
+    "spike:s1": "node tests/spikes/S-01/spike1.js",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "collect": "node scripts/collect/run.js"
   },
   "dependencies": {
     "cheerio": "^1.1.2",
@@ -18,7 +21,9 @@
     "@types/react": "^19.1.10",
     "@types/react-dom": "^19.1.7",
     "@vitejs/plugin-react": "^5.0.2",
+    "@vitest/coverage-v8": "^5.1.2",
     "typescript": "^5.9.2",
-    "vite": "^7.1.7"
+    "vite": "^7.1.7",
+    "vitest": "^5.1.2"
   }
 }
