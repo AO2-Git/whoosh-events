@@ -95,7 +95,7 @@ T1–T8 and T13–T17 are in `tests/unit/collector.test.ts`; T9–T12 and T18–
 
 ### 4.4 Results
 
-- **Tests written / passing / failing:** 23 / 23 / 0: 13 in `tests/unit/collector.test.ts` (T1–T8, T13–T17) and 10 in `tests/unit/filter.test.ts` (T9–T12, T18–T23). The whole suite is 36 tests in 5 files, all passing (mine, plus Sinan's 4 and Ahmed's 9).
+- **Tests written / passing / failing:** 23 / 23 / 0: 13 in `tests/unit/collector.test.ts` (T1–T8, T13–T17) and 10 in `tests/unit/filter.test.ts` (T9–T12, T18–T23). The whole suite is 40 tests in 6 files, all passing (mine 23, Sinan's 4, Ahmed's 9 and Austin's 4 in `hourlyJob.test.ts`).
 - **How the suite is run:** `npm ci`, then `npm test` (Vitest). `npm run coverage` adds the coverage report. No network is needed; the collector tests use hand-made records and a fake `fetch`, and the filter tests use five hand-made events.
 - **Flaky tests:** none seen. The tests use no clock, network or randomness, so there is no obvious source of flakiness. I ran the suite only a handful of times, not enough to rule it out.
 - **Defects these tests actually found:** none. All 23 tests passed on their first run (the one change I made afterwards was adding T23 to cover a branch of `filter.ts` that my first version missed). One defect was found while building, not by a test: my first `mergeSources` dropped the events of any source with no collector yet, which would have deleted the 19 Nebula events on the first run. No test covers that case.
@@ -124,7 +124,7 @@ I wrote the UTD Calendar collector (`scripts/collect/utd.js`), the last-good-dat
 
 | Member | Tool and version | What it was used for | How the output was verified |
 |---|---|---|---|
-| Jaiom Rola | Claude Code (Sonnet 5.5), Dec 2026 | Read the P3 template and the P2 plan; wrote `utd.js`, `merge.js`, `run.js`, `collector.test.ts` and `filter.test.ts`; drafted the §4 text and §8–9 | Ran `npm test` (36 pass in 5 files), `npm run build`, and `npm run collect` against the live UTD API (323 events); checked each test's expected value against the requirement text, not against the code's output; read every line and can explain it |
+| Jaiom Rola | Claude Code (Sonnet 5.5), Dec 2026 | Read the P3 template and the P2 plan; wrote `utd.js`, `merge.js`, `run.js`, `collector.test.ts` and `filter.test.ts`; drafted the §4 text and §8–9 | Ran `npm test` (40 pass in 6 files), `npm run build`, and `npm run collect` against the live UTD API (323 events); checked each test's expected value against the requirement text, not against the code's output; read every line and can explain it |
 
 P2 already logged one Claude row for ADR-02 (P2 §10.5); this row is consistent with it.
 
@@ -220,7 +220,7 @@ This section is written so someone (or a Claude session in the browser) with onl
 
 ### D4. Numbers (copy these exactly)
 - My tests: **23 written, 23 passing, 0 failing**: collector 13 (T1–T8, T13–T17), filter 10 (T9–T12, T18–T23).
-- Whole suite at `96a0f85`: **36 tests in 5 files, all passing** (mine 23, Sinan 4: `ics.test.ts` 2 + `share.test.ts` 2, Ahmed 9: `eventList.test.ts` T-EL1–T-EL9). Austin's #23 will add more.
+- Whole suite once PR #24 is merged into `preproduction` (checked by merging `origin/p3/jaiom-filter-tests` onto `origin/preproduction` at `0040137`): **40 tests in 6 files, all passing** (mine 23, Sinan 4: `ics.test.ts` 2 + `share.test.ts` 2, Ahmed 9: `eventList.test.ts` T-EL1–T-EL9, Austin 4: `hourlyJob.test.ts` T-HJ1–T-HJ4). On my branch alone (before #23) it was 36 in 5.
 - Coverage over `scripts/collect/**` and `src/lib/filter.ts` (command in §4.5): **76.47% statements and lines, 85.18% branches, 80.76% functions**. `utd.js` 97.14% statements, 100% lines, 87.09% branches; `run.js` 0%; `merge.js` and `filter.ts` appear as fully covered (not listed as partly covered).
 - Collector only (before filter tests): 71.01% statements, 69.23% lines, 79.48% branches.
 - Assertions: 35 `expect` calls across 23 tests (collector 19, filter 16); 0 tests with no assertion; 0 that only assert nothing threw.
@@ -257,3 +257,22 @@ npx vitest run --coverage --coverage.include='scripts/collect/**' --coverage.inc
 5. Tell Habib (§3.3, §4.7): API instead of scraping; collector and tests late; `nebula.js` empty so Nebula data is stale. Tell Atharva (§2.1, §5.1): `Filters.tsx` placeholder; no Zod.
 6. Re-read §8 and §9 so they are true and in your own words; keep the §9 row only if you can explain every line.
 7. Demo: practise a 2-minute share (collector, fallback, tests, what tests cannot catch); expect questions on any part.
+
+---
+
+## E. Check of the uploaded report (Dec 10, 16:13 version) against this file
+
+Compared `Team 05 – P3 Final Report (WORKING DOC).pdf` with section B above.
+
+**Matches:** §0.2 row, §4.1, §4.2, §4.3 (T1–T23), §4.4, §4.5, §4.6 and §8 are in the report and agree with this file (except the points below). §9 row is in.
+
+**Fix in the report before submitting**
+1. **Suite count is out of date.** §4.4 says "36 tests in 5 files" and §9 says "36 pass in 5 files". Austin's #23 is merged, so once #24 merges the suite is **40 tests in 6 files** (mine 23, Sinan 4, Ahmed 9, Austin 4). Change both to 40 in 6 (text updated in section B above).
+2. **Appendix B** still says "[Transcript: not yet run]" and does not show the labelled dry run that is in this file. Either paste the dry-run block (keep its "NOT the required independent run" label) or leave the line, but the independent transcript is still missing.
+3. **Blue instruction boxes are still there** for your sections (the `► Owner: Jaiom (delete this line...)` lines and the grey instruction paragraphs under §4.1–4.6, §8, §9, Appendix B). The checklist says every one must be deleted.
+4. **The ID column in §4.3 is too narrow:** `T10`–`T23` wrap onto two lines (`T1` / `0`). Widen that column so IDs read correctly.
+5. **§4.3 only has your rows.** The template says everyone adds a row per test. Sinan (T-SD1–4), Ahmed (T-EL1–T-EL9) and Austin (T-HJ1–T-HJ4) still need to add theirs; their tests are in the repo.
+
+**Not yours, still blank in the uploaded report** (tell the owners): §0.2 rows for Habib, Ahmed, Atharva and Sinan; §0.4 (Sinan); §1 (Ahmed); §2.1, 2.2, 5.1, 5.2 (Atharva); §3.1 "Verified by" (Austin plus the verifier); §3.2, 3.3, 4.7, 6 (Habib); §7 (Sinan); §8 and §9 rows for Habib, Ahmed, Atharva, Sinan. §3.3 must mention the UTD API switch; §4.7 should list Nebula stale and `run.js` untested.
+
+**Deadline:** the template says Dec 9, 11:59 PM, and the report is still unfinished on Dec 10. Confirm the status with the team.
