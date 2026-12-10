@@ -70,6 +70,17 @@ describe('UTD normalize', () => {
   })
 })
 
+describe('unique ids', () => {
+  it('T24: two showings of one event on the same day get different ids (FR-10, T-HJ4 "ids are unique")', () => {
+    const out = normalizeUtdEvent(apiEvent({ event_instances: [
+      { event_instance: { id: 1, start: '2026-12-15T10:00:00-06:00' } },
+      { event_instance: { id: 2, start: '2026-12-15T14:00:00-06:00' } },
+    ] }))
+    expect(out).toHaveLength(2)
+    expect(new Set(out.map((e: { id: string }) => e.id)).size).toBe(2)
+  })
+})
+
 describe('merge and fallback', () => {
   const old = [ev('UTD Calendar', 'Old UTD'), ev('Nebula', 'Old Nebula')]
 
