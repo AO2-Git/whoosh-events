@@ -212,7 +212,7 @@ npx vitest run --coverage --coverage.include='scripts/collect/**' --coverage.inc
 ### D7. Honest limitations to repeat if asked
 `run.js` untested; tag mapping is a guess; format changes at the sources would not be caught by the unit tests; the filter page controls and Nebula collector are not built; collector (due Nov 20) and tests (due Dec 2) were late (finished Dec 7); no mutation score; QR-01, QR-02, QR-03 are not tested.
 
-### D8. What Jaiom still has to do himself/herself (individually)
+### D8. What Jaiom still has to do individually
 1. Get PR #24 merged by someone else; then optionally swap `96a0f85` for the merge hash in §0.2 and §8.
 2. Re-paste §0.2, 4.1–4.6, 8, 9, Appendix B from section B into the shared report; delete the owner/instruction boxes for those sections.
 3. Check the report numbers against `main` at submission time (suite counts change if teammates merge more tests; update only the whole-suite figure in §4.4).
