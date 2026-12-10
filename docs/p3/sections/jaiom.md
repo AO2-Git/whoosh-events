@@ -145,48 +145,7 @@ P2 already logged one Claude row for ADR-02 (P2 §10.5); this row is consistent 
 
 **[Independent transcript: not yet run]** Still needed: a teammate who did not write §3.1, on a different machine.
 
-**Dry run (NOT the required independent run).** Run on Dec 10, 2026 by Jaiom's Claude Code session on the development machine (macOS, Node v20.20.0, npm 10.8.2), in an empty scratch directory. It shows the §3.1 steps work from a plain clone of ; it does not satisfy Appendix B and must not be presented as if a teammate ran it. At that moment  was , so PRs #23 and #24 were not yet in it (26 tests, not 36). 
-added 116 packages, and audited 117 packages in 1s
-
-31 packages are looking for funding
-  run `npm fund` for details
-
-4 moderate severity vulnerabilities
-
-To address issues that do not require attention, run:
-  npm audit fix
-
-To address all issues (including breaking changes), run:
-  npm audit fix --force
-
-Run `npm audit` for details. also printed # npm audit report
-
-css-what  2.0.0 - 8.0.0
-Severity: moderate
-css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) - https://github.com/advisories/GHSA-4x64-245j-54h4
-css-what: Deeply nested selectors overflow the parser call stack - https://github.com/advisories/GHSA-2xp8-p559-r942
-css-what: Serializing deeply nested selector ASTs exhausts the call stack - https://github.com/advisories/GHSA-9j36-46c5-8qff
-fix available via `npm audit fix --force`
-Will install cheerio@0.22.0, which is a breaking change
-node_modules/css-what
-  cheerio-select  >=1.0.0
-  Depends on vulnerable versions of css-select
-  Depends on vulnerable versions of css-what
-  node_modules/cheerio-select
-    cheerio  >=1.0.0-rc.1
-    Depends on vulnerable versions of cheerio-select
-    node_modules/cheerio
-  css-select  2.1.0 - 6.0.0
-  Depends on vulnerable versions of css-what
-  node_modules/css-select
-
-4 moderate severity vulnerabilities
-
-To address issues that do not require attention, run:
-  npm audit fix
-
-To address all issues (including breaking changes), run:
-  npm audit fix --force warnings about vulnerabilities; the middle of its output is trimmed here.
+**Dry run (NOT the required independent run).** Run on Dec 10, 2026 by Jaiom's Claude Code session on the development machine (macOS, Node v20.20.0, npm 10.8.2), in an empty scratch directory. It shows the §3.1 steps work from a plain clone of `main`; it does not satisfy Appendix B and must not be presented as if a teammate ran it. At that moment `main` was `21da6f5`, so PRs #23 and #24 were not yet in it (26 tests, not 36). Two things it showed that a teammate may also hit: on Node 20, `npm ci` prints `EBADENGINE` warnings because Vitest 5.1.2 wants Node 22.12+ or 24 (the tests still ran), and `npm ci` ends with an `npm audit` notice of 4 moderate vulnerabilities, all from `cheerio` through `css-what` (the scraper dependency; `npm audit fix --force` would downgrade cheerio to 0.22.0, so we did not run it). Middle of the `npm ci` output is trimmed.
 
 ```
 $ node -v && npm -v
@@ -197,43 +156,31 @@ Cloning into 'whoosh-events'...
 $ git log --oneline -1
 21da6f5 chore(data): hourly events update
 $ npm ci
-  npm audit fix
-
-To address all issues (including breaking changes), run:
-  npm audit fix --force
-
-Run `npm audit` for details.
+npm warn EBADENGINE Unsupported engine { package: 'vitest@5.1.2', required: { node: '^22.12.0 || ^24.0.0 || >=26.0.0' }, current: { node: 'v20.20.0', npm: '10.8.2' } }
+...
+added 116 packages, and audited 117 packages
+4 moderate severity vulnerabilities
 $ npm test
 > whoosh-events@0.1.0 test
 > vitest run
-
-
- RUN  v5.1.2
-
-
+ RUN  v5.1.2 <clone dir>
  Test Files  4 passed (4)
       Tests  26 passed (26)
    Start at  16:02:29
    Duration  185ms (transform 63%, tests 19%, import 13%, worker 4%)
-
 $ npm run dev   (started in background, then fetched)
-
-
   VITE v7.3.7  ready in 108 ms
-
   ➜  Local:   http://localhost:5173/
-  ➜  Network: use --host to expose
 $ curl -s http://localhost:5173/ | head -c 200
 <!doctype html>
 <html lang="en">
   <head>
     <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
-injectIntoGlobalHook(window);
-window.$RefreshReg$ = () => {};
-window.$Refres
 $ curl -s http://localhost:5173/data/events.json | jq '.events|length'
 292
 ```
+
+Not checked in the dry run: that the event list renders in a browser (only that the page and `events.json` are served).
 
 ---
 
