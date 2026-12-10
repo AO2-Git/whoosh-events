@@ -4,7 +4,7 @@ Source: `Team 05 – P3 Final Report (WORKING DOC).pdf` and the P2 §10.2 plan.
 Section text due **Tue Dec 8, 6 PM**. Report due Wed Dec 9, 11:59 PM. Demo Wed Dec 9, 1:00–1:12 PM, ECSS 2.306.
 Seker does not accept Google Docs history, so this file is also committed as `docs/p3/sections/jaiom.md` through a PR a partner merges.
 
-Everything under "Report text" is written to be pasted as is. Numbers come from branch `p3/jaiom-filter-tests` (built on `main` at `21da6f5`, after PRs #17, #18, #19, #21 and #22 merged): my collector code is commit `c925f6c` (merged as PR #19, merge commit `fbe08fa`), and the filter tests are the new commit on this branch (PR number to be added). Nothing is estimated.
+Everything under "Report text" is written to be pasted as is. Numbers come from branch `p3/jaiom-filter-tests` (built on `main` at `21da6f5`, after PRs #17, #18, #19, #21 and #22 merged): my collector code is commit `c925f6c` (merged as PR #19, merge commit `fbe08fa`), and the filter tests are the new commit on this branch (PR #24). Nothing is estimated.
 
 ---
 
@@ -12,7 +12,7 @@ Everything under "Report text" is written to be pasted as is. Numbers come from 
 
 | # | Item | What to do |
 |---|------|-----------|
-| 1 | **Push `p3/jaiom-filter-tests` and open a PR.** It adds `tests/unit/filter.test.ts` (and this file). Not pushed yet | You decide when and where (target is whatever branch the team now uses, `main` or `preproduction`). A partner reviews and merges. Then put the PR number and commit hash into §0.2 and §8 below (look for **[PR# / hash]**) |
+| 1 | **Get PR #24 reviewed and merged** (https://github.com/AO2-Git/whoosh-events/pull/24, base `preproduction`, head `96a0f85`, adds `tests/unit/filter.test.ts` and this file). Needs a reviewer who is not Jaiom | After it merges, replace `96a0f85` with the merge commit in §0.2 and §8 if you want the final hash (the head commit stays valid in history either way) |
 | 2 | **Update your sections in the shared report** | Re-paste §0.2, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 8, 9 and Appendix B from section B below. The old text in the PDF says filters are untested and the suite is 17 tests; both are now wrong |
 | 3 | **Appendix B transcript** | A teammate who did not write §3.1 follows it on a different machine and pastes the session. Because the team now uses `main`, a plain `git clone` is correct. Then fill "Verified by" in §3.1 |
 | 4 | **Mutation score** | Tried Stryker: it ran but every mutant "survived", even obvious ones (`return []`), so it was not detecting failures with Vitest 5.1.2. That 0% is not a real score and is not reported. §4.5 uses the assertion count instead |
@@ -32,7 +32,7 @@ Rules that decide marks: every oracle names a source (an FR, QR, ADR or use-case
 
 | Team member | What this person produced for P3 | Evidence | Verifiable at |
 |---|---|---|---|
-| Jaiom Rola | `scripts/collect/utd.js` (UTD Calendar collector using the calendar API), `scripts/collect/merge.js` (last-good-data fallback and duplicate removal), `scripts/collect/run.js` (collector runner); `tests/unit/collector.test.ts` (13 tests) and `tests/unit/filter.test.ts` (10 tests); report sections 4.1–4.6, 8, 9 and Appendix B | Commits: c925f6c (collector and collector tests, PR #19) and **[PR# / hash]** (filter tests). Sections: 4.1–4.6, 8, 9, Appendix B | https://github.com/AO2-Git/whoosh-events |
+| Jaiom Rola | `scripts/collect/utd.js` (UTD Calendar collector using the calendar API), `scripts/collect/merge.js` (last-good-data fallback and duplicate removal), `scripts/collect/run.js` (collector runner); `tests/unit/collector.test.ts` (13 tests) and `tests/unit/filter.test.ts` (10 tests); report sections 4.1–4.6, 8, 9 and Appendix B | Commits: c925f6c (collector and collector tests, PR #19) and 96a0f85 (filter tests, PR #24). Sections: 4.1–4.6, 8, 9, Appendix B | https://github.com/AO2-Git/whoosh-events |
 
 ### 4.1 What we chose to test, and why
 
@@ -118,7 +118,7 @@ The collector tests run on hand-made records shaped like the UTD Calendar API, s
 
 ### 8 Individual evidence (Jaiom Rola)
 
-I wrote the UTD Calendar collector (`scripts/collect/utd.js`), the last-good-data and duplicate-removal step (`scripts/collect/merge.js`), the collector runner (`scripts/collect/run.js`), the 13 collector tests in `tests/unit/collector.test.ts`, the 10 filter tests in `tests/unit/filter.test.ts`, and report sections 4.1–4.6, 8, 9 and Appendix B. A grader can verify this in commit c925f6c (PR #19) and **[PR# / hash]** at https://github.com/AO2-Git/whoosh-events. One thing I got wrong and fixed: my first `mergeSources` kept only events from sources that had a result, so with the Nebula collector still missing, the first run would have deleted all Nebula events. I changed it to keep the previous events of any source with no collector. I also first tried to report a mutation score, but the tool I used marked every mutant as surviving, so I dropped that number rather than report it.
+I wrote the UTD Calendar collector (`scripts/collect/utd.js`), the last-good-data and duplicate-removal step (`scripts/collect/merge.js`), the collector runner (`scripts/collect/run.js`), the 13 collector tests in `tests/unit/collector.test.ts`, the 10 filter tests in `tests/unit/filter.test.ts`, and report sections 4.1–4.6, 8, 9 and Appendix B. A grader can verify this in commit c925f6c (PR #19) and 96a0f85 (PR #24) at https://github.com/AO2-Git/whoosh-events. One thing I got wrong and fixed: my first `mergeSources` kept only events from sources that had a result, so with the Nebula collector still missing, the first run would have deleted all Nebula events. I changed it to keep the previous events of any source with no collector. I also first tried to report a mutation score, but the tool I used marked every mutant as surviving, so I dropped that number rather than report it.
 
 ### 9 AI-use log (Jaiom's row)
 
@@ -158,3 +158,65 @@ P2 already logged one Claude row for ADR-02 (P2 §10.5); this row is consistent 
 - **Zod:** planned in the README, not in `package.json`; Atharva's §5 should show it as not implemented.
 - **Repo name:** the cover table uses `AO2-Git/whoosh-events`; the local folder is `CS3354-Team05-Project`. They match (PR #19 is on `AO2-Git/whoosh-events`).
 - **Demo share:** see the 2-minute script in the chat history; update "13 collector tests, 71%" to "23 tests across collector and filter, 76%".
+
+---
+
+## D. Handoff: everything a fresh session needs to know
+
+This section is written so someone (or a Claude session in the browser) with only this file and the repo can continue. Facts are as of Dec 10, 2026.
+
+### D1. Who and what
+- Project: **Whoosh Events**, Team 05, CS3354 (UTD), section .003. Repo: https://github.com/AO2-Git/whoosh-events (local clone folder is `CS3354-Team05-Project`).
+- Jaiom Rola, net ID jmr230006. Team: Austin Ou Yang, Habib Mashhood, Jaiom Rola, Ahmed Fouad, Atharva Thombare, Sinan Can Demir.
+- Deliverable: P3 final report (one PDF on Canvas; template "Team 05 – P3 Final Report (WORKING DOC).pdf"). Template says due **Wed Dec 9, 2026, 11:59 PM Central**; late work not accepted. Demo Dec 9, 1:00–1:12 PM, ECSS 2.306. Today is after that: check whether it was submitted or extended.
+- Grading: 100 points; Jaiom's sections feed "Testing and quality evidence" (20) and the individual criterion (20, not averaged).
+
+### D2. Jaiom's sections in the P3 template
+§0.2 (own row), §4.1, §4.2, §4.3 (own rows), §4.4, §4.5, §4.6, §8 (own paragraph, own words), §9 (own row), Appendix B (clean-clone transcript). From the P2 plan: UTD collector, switch to the UTD data link, automated tests. Everything for these is in section B above, ready to paste. Rules: every oracle names a source (FR/QR/ADR/use-case step); every §4.2 row has a test ID or NONE; §4.6 names a specific defect class; no credentials or personal data.
+
+### D3. Repo state
+- Branches: feature PRs go to `preproduction`; `preproduction` is merged to `main` in batches (PR #20 on Dec 7). `main` also gets bot commits `chore(data): hourly events update` from the GitHub Action `.github/workflows/collect.yml` (checks out `main`, runs `npm run collect`, commits `public/data/events.json` only if events changed).
+- Merged PRs: #16 setup (Austin), #17 event details/copy link/.ics (Sinan), #18 hourly job (Austin), #19 UTD collector, fallback, collector tests (Jaiom, merge commit `fbe08fa`, code commit `c925f6c`), #20 preproduction to main, #21 filter logic (Atharva, `641a5c5`), #22 event list, load more, host page (Ahmed). Open: #23 (Austin, hourly job tests), **#24 (Jaiom, filter tests + this file)**.
+- Jaiom's files: `scripts/collect/utd.js`, `scripts/collect/merge.js`, `scripts/collect/run.js`, `tests/unit/collector.test.ts` (13 tests), `tests/unit/filter.test.ts` (10 tests), `docs/p3/sections/jaiom.md`.
+- Not built / placeholder: `scripts/collect/nebula.js` is empty (Habib; the 19 Nebula events in `events.json` are old and never refresh); `src/components/Filters.tsx` is a "Coming soon" placeholder (Atharva), so filter logic in `src/lib/filter.ts` is tested but not on the page; no Zod in `package.json` although the README plans it.
+- Local-only leftovers: branch `p3/jaiom-collector-tests` has 4 unpushed doc commits, all superseded by #24. Nothing else is unpushed.
+
+### D4. Numbers (copy these exactly)
+- My tests: **23 written, 23 passing, 0 failing**: collector 13 (T1–T8, T13–T17), filter 10 (T9–T12, T18–T23).
+- Whole suite at `96a0f85`: **36 tests in 5 files, all passing** (mine 23, Sinan 4: `ics.test.ts` 2 + `share.test.ts` 2, Ahmed 9: `eventList.test.ts` T-EL1–T-EL9). Austin's #23 will add more.
+- Coverage over `scripts/collect/**` and `src/lib/filter.ts` (command in §4.5): **76.47% statements and lines, 85.18% branches, 80.76% functions**. `utd.js` 97.14% statements, 100% lines, 87.09% branches; `run.js` 0%; `merge.js` and `filter.ts` appear as fully covered (not listed as partly covered).
+- Collector only (before filter tests): 71.01% statements, 69.23% lines, 79.48% branches.
+- Assertions: 35 `expect` calls across 23 tests (collector 19, filter 16); 0 tests with no assertion; 0 that only assert nothing threw.
+- Mutation score: not available. Stryker (`@stryker-mutator/core` + `vitest-runner`, Vitest 5.1.2) ran but reported every mutant as surviving, even `return []`, so it was not detecting failures; the result was discarded.
+- Live checks: `npm run collect` on Dec 7 returned 323 UTD events; the hourly job's committed `events.json` on Dec 10 had 292 events (273 UTD, 19 Nebula), last updated `2026-12-10T14:58:27Z`.
+- Build: `npm run build` succeeds. Node used here: v20.20.0 (the template says 22.12+ or 24; it also worked on 20).
+
+### D5. Commands
+```
+npm ci                 # install
+npm test               # Vitest, all suites
+npm run coverage       # coverage report
+npm run build          # tsc -b && vite build
+npm run collect        # runs scripts/collect/run.js (writes public/data/events.json)
+npm run dev            # local site
+npx vitest run --coverage --coverage.include='scripts/collect/**' --coverage.include='src/lib/filter.ts' tests/unit/collector.test.ts tests/unit/filter.test.ts
+```
+
+### D6. How the code works (for demo questions)
+- `utd.js`: GET `https://calendar.utdallas.edu/api/2/events?days=60&pp=100&page=N`, up to 10 pages; throws on HTTP error. `normalizeUtdEvent` gives one event per date, id `utd-calendar-<id>-<date>`, `time` is the local start (`HH:MM`; `""` for all-day), location is `location_name, address`, organizer is the first department, tags come from `TAG_MAP` (UTD topic names mapped to our 7 tags; unknown topics give none; the map is my guess), description from `description_text`. Records without a title or link are skipped.
+- `merge.js`: `mergeSources(previous, results)`: a failed source keeps its events from the previous file (QR-06); sources with no collector keep theirs; `dedupe` drops later events with the same lowercased title, date and time (FR-03).
+- `run.js`: runs the collectors; a source that throws or returns 0 events counts as failed; writes events sorted by date and time; `lastUpdated` only moves if at least one source succeeded. Untested (0% coverage).
+- `filter.ts` (Atharva): `filterEventsByTag`, `filterEventsByOrganizer` (`""` or `"All"` means no filter; exact match otherwise; events with no tags or organizer never match), `filterEvents` (both), `getUniqueOrganizers` (`All` first, blanks skipped).
+- Oracles: all expected values were written from the requirement text and hand-made records. P2 requirements used: FR-01, FR-02, FR-03, FR-05, FR-07, FR-08, FR-10, FR-11, QR-04, QR-06, ADR-02; tags list is P2 §1.3 (Social, Academic, Career, Arts & Culture, Sports & Recreation, Service & Volunteering, Cultural).
+
+### D7. Honest limitations to repeat if asked
+`run.js` untested; tag mapping is a guess; format changes at the sources would not be caught by the unit tests; the filter page controls and Nebula collector are not built; collector (due Nov 20) and tests (due Dec 2) were late (finished Dec 7); no mutation score; QR-01, QR-02, QR-03 are not tested.
+
+### D8. What Jaiom still has to do himself/herself (individually)
+1. Get PR #24 merged by someone else; then optionally swap `96a0f85` for the merge hash in §0.2 and §8.
+2. Re-paste §0.2, 4.1–4.6, 8, 9, Appendix B from section B into the shared report; delete the owner/instruction boxes for those sections.
+3. Check the report numbers against `main` at submission time (suite counts change if teammates merge more tests; update only the whole-suite figure in §4.4).
+4. Appendix B: a teammate who did not write §3.1 follows it on another machine (plain `git clone` of `main`), pastes the full session including failures; fill "Verified by" in §3.1. If nobody can, say so; do not invent a transcript.
+5. Tell Habib (§3.3, §4.7): API instead of scraping; collector and tests late; `nebula.js` empty so Nebula data is stale. Tell Atharva (§2.1, §5.1): `Filters.tsx` placeholder; no Zod.
+6. Re-read §8 and §9 so they are true and in your own words; keep the §9 row only if you can explain every line.
+7. Demo: practise a 2-minute share (collector, fallback, tests, what tests cannot catch); expect questions on any part.
