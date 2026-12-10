@@ -1,8 +1,7 @@
 import type { EventItem } from '../types'
 import { useState } from 'react'
-import { filterEvents, getUniqueOrganizers } from '../lib/filter'
+import { OFFICIAL_TAGS, filterEvents, getUniqueOrganizers } from '../lib/filter'
 import './Filters.css'
-
 
 
 // Atharva: tag and organizer filters (FR-02, FR-08)
@@ -11,16 +10,6 @@ type Props = {
   onChange: (shown: EventItem[]) => void
 }
 
-const OFFICIAL_TAGS = [
-  'All',
-  'Social',
-  'Academic',
-  'Career',
-  'Arts & Culture',
-  'Sports & Recreation',
-  'Service & Volunteering',
-  'Cultural',
-]
 
 export default function Filters({ events, onChange }: Props) {
   const [selectedTag, setSelectedTag] = useState('All') 

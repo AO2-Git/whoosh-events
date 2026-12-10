@@ -1,5 +1,16 @@
 import { EventItem } from '../types'
 
+export const OFFICIAL_TAGS = [
+  'All',
+  'Social',
+  'Academic',
+  'Career',
+  'Arts & Culture',
+  'Sports & Recreation',
+  'Service & Volunteering',
+  'Cultural',
+]
+
 // Filter events by tag (FR-02).
 // Returns all events if selectedTag is empty ('') or 'All'.
 export function filterEventsByTag(events: EventItem[], selectedTag: string): EventItem[] {
