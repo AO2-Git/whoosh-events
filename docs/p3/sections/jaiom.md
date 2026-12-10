@@ -32,7 +32,7 @@ Rules that decide marks: every oracle names a source (an FR, QR, ADR or use-case
 
 | Team member | What this person produced for P3 | Evidence | Verifiable at |
 |---|---|---|---|
-| Jaiom Rola | `scripts/collect/utd.js` (UTD Calendar collector using the calendar API), `scripts/collect/merge.js` (last-good-data fallback and duplicate removal), `scripts/collect/run.js` (collector runner); `tests/unit/collector.test.ts` (13 tests) and `tests/unit/filter.test.ts` (10 tests); report sections 4.1–4.6, 8, 9 and Appendix B | Commits: c925f6c (collector and collector tests, PR #19) and 96a0f85 (filter tests, PR #24). Sections: 4.1–4.6, 8, 9, Appendix B | https://github.com/AO2-Git/whoosh-events |
+| Jaiom Rola | `scripts/collect/utd.js` (UTD Calendar collector using the calendar API), `scripts/collect/merge.js` (last-good-data fallback and duplicate removal), `scripts/collect/run.js` (collector runner); `tests/unit/collector.test.ts` (14 tests) and `tests/unit/filter.test.ts` (10 tests); report sections 4.1–4.6, 8, 9 and Appendix B | Commits: c925f6c (collector and collector tests, PR #19), 96a0f85 (filter tests, PR #24) and 2c4b490 (id fix and T24, PR [PR# after opening]). Sections: 4.1–4.6, 8, 9, Appendix B | https://github.com/AO2-Git/whoosh-events |
 
 ### 4.1 What we chose to test, and why
 
@@ -53,6 +53,7 @@ Rules that decide marks: every oracle names a source (an FR, QR, ADR or use-case
 | Record completeness (QR-04) | title and link present · title blank · link blank | blank title; blank link | T1 · T14 · T14 |
 | Duplicate detection (FR-03) | same event on both sources · same title, different date · same title and date, different time | dates one day apart; times one minute apart | T7 · T8 · T15 |
 | Result pages (FR-05) | one page · several pages | last page (`next_page` empty) | T17 (two pages) · NONE for zero pages |
+| Event ids (FR-10) | one showing · several showings on different days · several showings on the same day | two showings on the same day | T4 (different days) · T24 (same day) |
 | Tag mapping (FR-02) | known UTD topic · unknown topic | unknown topic | T13 |
 | Tag filter (FR-02) | tag with matches · tag with no matches · event with no tags · several tags · no tag chosen | 0 matches; 1 match; `""` and `"All"` | T9 · T10 · T11 · T9 (event with two tags) · T18 |
 | Organizer filter (FR-08) | organizer with matches · organizer not present · organizer blank · no organizer chosen | blank organizer; `""` and `"All"` | T12 · T19 · T19 · T23 |
@@ -65,7 +66,7 @@ Rules that decide marks: every oracle names a source (an FR, QR, ADR or use-case
 
 ### 4.3 Test inventory (Jaiom's rows)
 
-T1–T8 and T13–T17 are in `tests/unit/collector.test.ts`; T9–T12 and T18–T23 are in `tests/unit/filter.test.ts`. Expected values were derived from the requirement text and from hand-made input records, not from running the code.
+T1–T8, T13–T17 and T24 are in `tests/unit/collector.test.ts`; T9–T12 and T18–T23 are in `tests/unit/filter.test.ts`. Expected values were derived from the requirement text and from hand-made input records, not from running the code.
 
 | ID | What it exercises | Oracle: expected result | Source of that oracle | Result |
 |---|---|---|---|---|
@@ -92,39 +93,40 @@ T1–T8 and T13–T17 are in `tests/unit/collector.test.ts`; T9–T12 and T18–
 | T21 | Tag and organizer together | Both must match: Career + Career Center gives `a`,`b`; Career + ACM gives none | FR-02, FR-08 | Pass |
 | T22 | Input list unchanged | The original list is the same after filtering | FR-02 (the full list must stay available) | Pass |
 | T23 | No organizer chosen (`""` or `"All"`) | All 5 events shown | FR-08 | Pass |
+| T24 | Two showings of one event on the same day | Two events with two different ids | FR-10 (a link must open one event) and the ids-are-unique check in Austin's T-HJ4 | Pass (added after T-HJ4 failed on real data, see §4.4) |
 
 ### 4.4 Results
 
-- **Tests written / passing / failing:** 23 / 23 / 0: 13 in `tests/unit/collector.test.ts` (T1–T8, T13–T17) and 10 in `tests/unit/filter.test.ts` (T9–T12, T18–T23). The whole suite is 40 tests in 6 files, all passing (mine 23, Sinan's 4, Ahmed's 9 and Austin's 4 in `hourlyJob.test.ts`).
+- **Tests written / passing / failing:** 24 / 24 / 0: 14 in `tests/unit/collector.test.ts` (T1–T8, T13–T17, T24) and 10 in `tests/unit/filter.test.ts` (T9–T12, T18–T23). The whole suite on `main` after this fix is 41 tests in 6 files, all passing (mine 24, Sinan's 4, Ahmed's 9 and Austin's 4 in `hourlyJob.test.ts`).
 - **How the suite is run:** `npm ci`, then `npm test` (Vitest). `npm run coverage` adds the coverage report. No network is needed; the collector tests use hand-made records and a fake `fetch`, and the filter tests use five hand-made events.
 - **Flaky tests:** none seen. The tests use no clock, network or randomness, so there is no obvious source of flakiness. I ran the suite only a handful of times, not enough to rule it out.
-- **Defects these tests actually found:** none. All 23 tests passed on their first run (the one change I made afterwards was adding T23 to cover a branch of `filter.ts` that my first version missed). One defect was found while building, not by a test: my first `mergeSources` dropped the events of any source with no collector yet, which would have deleted the 19 Nebula events on the first run. No test covers that case.
+- **Defects found:** one real one, and it was not found by my tests. On a fresh clone of `main`, Austin's T-HJ4 ("every event has the fields the website reads, ids are unique") failed: `public/data/events.json` had duplicate ids, for example `utd-calendar-54603633191656-2026-12-15` four times. My collector built the id from the event id and the date, so one event with several showings on the same day got the same id. My T4 only tested showings on different days and passed. Fixed in `utd.js` by using the showing's own id (commit 2c4b490), and added T24; a fresh `npm run collect` then gave 353 events with 0 duplicate ids, and all 41 tests pass. Also found while building, not by a test: my first `mergeSources` dropped the events of any source with no collector yet, which would have deleted the 19 Nebula events on the first run; no test covers that case.
 - **Live check, not a test:** `npm run collect` against the real UTD API returned 323 events when I ran it on Dec 7. The hourly job's own run on `main` wrote 273 UTD and 19 Nebula events.
 
 ### 4.5 Two numbers, not one
 
-Coverage was measured over the files my tests target: `npx vitest run --coverage --coverage.include='scripts/collect/**' --coverage.include='src/lib/filter.ts' tests/unit/collector.test.ts tests/unit/filter.test.ts`.
+Coverage was measured over my four files (`utd.js`, `merge.js`, `run.js`, `filter.ts`; Austin's `changed.js` is covered by his own tests, so it is left out): `npx vitest run --coverage --coverage.include='scripts/collect/utd.js' --coverage.include='scripts/collect/merge.js' --coverage.include='scripts/collect/run.js' --coverage.include='src/lib/filter.ts' tests/unit/collector.test.ts tests/unit/filter.test.ts`.
 
 | Measure | Value | What it does and does not tell a reader |
 |---|---|---|
 | Statement or line coverage | 76.47% statements and lines (`utd.js` 97% statements and 100% of lines; `merge.js` and `filter.ts` do not appear in the report's list of partly covered files; `run.js` 0%) | Shows which code ran, not that anything was checked. `run.js`, which decides when a source counts as failed, is not run by any test |
-| Branch coverage | 85.18% | Most branches in `utd.js`, `merge.js` and `filter.ts` were taken on both sides; the branches in `run.js` (the 0-events check and the all-sources-failed check) were not |
-| Mutation score, or tests with no assertion | Mutation score not available: I ran Stryker, but it reported every mutant as surviving, even `return []`, so it was not detecting failures with Vitest 5.1.2, and I do not report that number. Instead: 0 of 23 tests have no assertion, and 0 only assert that nothing threw (35 `expect` calls across 23 tests) | Shows that every test checks a value. It does not show that the checks would fail on a wrong implementation; only a working mutation run would |
+| Branch coverage | 85.71% | Most branches in `utd.js`, `merge.js` and `filter.ts` were taken on both sides; the branches in `run.js` (the 0-events check and the all-sources-failed check) were not |
+| Mutation score, or tests with no assertion | Mutation score not available: I ran Stryker, but it reported every mutant as surviving, even `return []`, so it was not detecting failures with Vitest 5.1.2, and I do not report that number. Instead: 0 of 24 tests have no assertion, and 0 only assert that nothing threw (37 `expect` calls across 24 tests) | Shows that every test checks a value. It does not show that the checks would fail on a wrong implementation; only a working mutation run would |
 | Our one-sentence reading of the pair | | 76% coverage says how much of the collector and filter code the tests run, and 0 assertion-free tests says each one checks something, but neither tells us the checks are strong enough to fail on a wrong implementation, or that the live sources still look like our hand-made records. |
 
 ### 4.6 What this suite cannot catch
 
-The collector tests run on hand-made records shaped like the UTD Calendar API, so they cannot catch the source sites changing format. If UTD renames a field such as `localist_url` or `event_instances`, or Nebula Labs changes its markup, all 13 collector tests still pass while the live job returns events with missing fields, or none at all, which is risk R1 from P1. The one safeguard, in `run.js`, treats 0 events from a source as a failure and keeps the last good data, but `run.js` has 0% coverage and no test, so even that behaviour is unchecked, and a format change that returns some malformed events rather than none would slip past it. The expected values in T1–T4 come from my reading of the API shape, so a misreading (for example that `start` is already campus-local time, which T2 assumes) is built into both the code and the oracle. The filter tests check the filter functions only; the filter controls on the page were still a "Coming soon" placeholder, so nothing tests that a student can actually pick a tag or organizer and see the list change (FR-02, FR-08 as users meet them). The remaining NONE rows in §4.2 are also untested: the two-hour freshness limit (QR-03, which needs the real hourly job) and load time (QR-01, QR-02, which need a browser). Last, a design flaw would pass: the hourly refresh could be too slow for last-minute events, and the code would implement it faithfully.
+The collector tests run on hand-made records shaped like the UTD Calendar API, so they cannot catch the source sites changing format. If UTD renames a field such as `localist_url` or `event_instances`, or Nebula Labs changes its markup, all 14 collector tests still pass while the live job returns events with missing fields, or none at all, which is risk R1 from P1. The one safeguard, in `run.js`, treats 0 events from a source as a failure and keeps the last good data, but `run.js` has 0% coverage and no test, so even that behaviour is unchecked, and a format change that returns some malformed events rather than none would slip past it. T4 shows the same limit: it passed while the collector still produced duplicate ids, because I only tested showings on different days, and Austin's test on the real `events.json` found the collision. The expected values in T1–T4 come from my reading of the API shape, so a misreading (for example that `start` is already campus-local time, which T2 assumes) is built into both the code and the oracle. The filter tests check the filter functions only; the filter controls on the page were still a "Coming soon" placeholder, so nothing tests that a student can actually pick a tag or organizer and see the list change (FR-02, FR-08 as users meet them). The remaining NONE rows in §4.2 are also untested: the two-hour freshness limit (QR-03, which needs the real hourly job) and load time (QR-01, QR-02, which need a browser). Last, a design flaw would pass: the hourly refresh could be too slow for last-minute events, and the code would implement it faithfully.
 
 ### 8 Individual evidence (Jaiom Rola)
 
-I wrote the UTD Calendar collector (`scripts/collect/utd.js`), the last-good-data and duplicate-removal step (`scripts/collect/merge.js`), the collector runner (`scripts/collect/run.js`), the 13 collector tests in `tests/unit/collector.test.ts`, the 10 filter tests in `tests/unit/filter.test.ts`, and report sections 4.1–4.6, 8, 9 and Appendix B. A grader can verify this in commit c925f6c (PR #19) and 96a0f85 (PR #24) at https://github.com/AO2-Git/whoosh-events. One thing I got wrong and fixed: my first `mergeSources` kept only events from sources that had a result, so with the Nebula collector still missing, the first run would have deleted all Nebula events. I changed it to keep the previous events of any source with no collector. I also first tried to report a mutation score, but the tool I used marked every mutant as surviving, so I dropped that number rather than report it.
+I wrote the UTD Calendar collector (`scripts/collect/utd.js`), the last-good-data and duplicate-removal step (`scripts/collect/merge.js`), the collector runner (`scripts/collect/run.js`), the 14 collector tests in `tests/unit/collector.test.ts`, the 10 filter tests in `tests/unit/filter.test.ts`, and report sections 4.1–4.6, 8, 9 and Appendix B. A grader can verify this in commits c925f6c (PR #19), 96a0f85 (PR #24) and 2c4b490 (PR [PR# after opening]) at https://github.com/AO2-Git/whoosh-events. One thing I got wrong and fixed: my event ids were built from the event id and the date, so an event with several showings on the same day got duplicate ids. My test T4 passed because it only used different days; Austin's T-HJ4 failed on the real `events.json` and showed it. I changed the id to use the showing's own id (commit 2c4b490) and added T24. I also first tried to report a mutation score, but the tool I used marked every mutant as surviving, so I dropped that number rather than report it.
 
 ### 9 AI-use log (Jaiom's row)
 
 | Member | Tool and version | What it was used for | How the output was verified |
 |---|---|---|---|
-| Jaiom Rola | Claude Code (Sonnet 5.5), Dec 2026 | Read the P3 template and the P2 plan; wrote `utd.js`, `merge.js`, `run.js`, `collector.test.ts` and `filter.test.ts`; drafted the §4 text and §8–9 | Ran `npm test` (40 pass in 6 files), `npm run build`, and `npm run collect` against the live UTD API (323 events); checked each test's expected value against the requirement text, not against the code's output; read every line and can explain it |
+| Jaiom Rola | Claude Code (Sonnet 5.5), Dec 2026 | Read the P3 template and the P2 plan; wrote `utd.js`, `merge.js`, `run.js`, `collector.test.ts` and `filter.test.ts`; drafted the §4 text and §8–9 | Ran `npm test` (41 pass in 6 files), `npm run build`, and `npm run collect` against the live UTD API (323 events); checked each test's expected value against the requirement text, not against the code's output; read every line and can explain it |
 
 P2 already logged one Claude row for ADR-02 (P2 §10.5); this row is consistent with it.
 
@@ -145,7 +147,13 @@ P2 already logged one Claude row for ADR-02 (P2 §10.5); this row is consistent 
 
 **[Independent transcript: not yet run]** Still needed: a teammate who did not write §3.1, on a different machine.
 
-**Dry run (NOT the required independent run).** Run on Dec 10, 2026 by Jaiom's Claude Code session on the development machine (macOS, Node v20.20.0, npm 10.8.2), in an empty scratch directory. It shows the §3.1 steps work from a plain clone of `main`; it does not satisfy Appendix B and must not be presented as if a teammate ran it. At that moment `main` was `21da6f5`, so PRs #23 and #24 were not yet in it (26 tests, not 36). Two things it showed that a teammate may also hit: on Node 20, `npm ci` prints `EBADENGINE` warnings because Vitest 5.1.2 wants Node 22.12+ or 24 (the tests still ran), and `npm ci` ends with an `npm audit` notice of 4 moderate vulnerabilities, all from `cheerio` through `css-what` (the scraper dependency; `npm audit fix --force` would downgrade cheerio to 0.22.0, so we did not run it). Middle of the `npm ci` output is trimmed.
+**Dry run (NOT the required independent run).** Run on Dec 10, 2026 by Jaiom's Claude Code session on the development machine (macOS, Node v20.20.0, npm 10.8.2), in an empty scratch directory, from a plain clone of `main` at `47f1d52` (after PR #25 merged `preproduction` into `main`). It does not satisfy Appendix B and must not be presented as if a teammate ran it. It did find real problems:
+
+1. **`npm test` failed on `main`.** Austin's T-HJ4 failed because `public/data/events.json` had duplicate ids (for example `utd-calendar-54603633191656-2026-12-15` four times). The cause was my id scheme (event id plus date). I fixed it (commit 2c4b490, test T24); a fresh `npm run collect` then gave 353 events with no duplicate ids and all 41 tests pass. Until the fix is merged to `main` and the hourly job rewrites `events.json`, `npm test` on a clean clone of `main` fails.
+2. **On Node 20 the failure also crashed Vitest's own report** (`TypeError: Map.groupBy is not a function`), so the error message is hidden. §3.1 requires Node 22.12+ or 24; Node 20 also prints `EBADENGINE` warnings and the tests only report cleanly when they pass.
+3. `npm ci` ends with an `npm audit` notice of 4 moderate vulnerabilities, all from `cheerio` through `css-what`; `npm audit fix --force` would downgrade cheerio to 0.22.0, so we did not run it.
+
+Output trimmed where marked.
 
 ```
 $ node -v && npm -v
@@ -154,30 +162,34 @@ v20.20.0
 $ git clone https://github.com/AO2-Git/whoosh-events.git
 Cloning into 'whoosh-events'...
 $ git log --oneline -1
-21da6f5 chore(data): hourly events update
+47f1d52 Merge pull request #25 from AO2-Git/preproduction
 $ npm ci
-npm warn EBADENGINE Unsupported engine { package: 'vitest@5.1.2', required: { node: '^22.12.0 || ^24.0.0 || >=26.0.0' }, current: { node: 'v20.20.0', npm: '10.8.2' } }
+npm warn EBADENGINE Unsupported engine { package: 'vitest@5.1.2', required: { node: '^22.12.0 || ^24.0.0 || >=26.0.0' }, current: { node: 'v20.20.0' } }
 ...
-added 116 packages, and audited 117 packages
-4 moderate severity vulnerabilities
 $ npm test
-> whoosh-events@0.1.0 test
-> vitest run
- RUN  v5.1.2 <clone dir>
- Test Files  4 passed (4)
-      Tests  26 passed (26)
-   Start at  16:02:29
-   Duration  185ms (transform 63%, tests 19%, import 13%, worker 4%)
+ RUN  v5.1.2
+ ❯ tests/unit/hourlyJob.test.ts (4 tests | 1 failed)
+     × T-HJ4: every event has the fields the website reads, in the right format
+ Failed Tests 1
+ Unhandled Error
+ TypeError: Map.groupBy is not a function or its return value is not iterable
+ ❯ MinimalReporter.printTaskErrors node_modules/vitest/dist/chunks/cli-api.js
+$ npm run build
+✓ built in 491ms
 $ npm run dev   (started in background, then fetched)
-  VITE v7.3.7  ready in 108 ms
+  VITE v7.3.7  ready in 109 ms
   ➜  Local:   http://localhost:5173/
-$ curl -s http://localhost:5173/ | head -c 200
-<!doctype html>
-<html lang="en">
-  <head>
-    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
 $ curl -s http://localhost:5173/data/events.json | jq '.events|length'
 292
+```
+
+After the fix (run in the repo on branch `p3/jaiom-id-fix`, not a clean clone):
+```
+$ npm run collect
+Wrote 353 events          (0 duplicate ids)
+$ npm test
+ Test Files  6 passed (6)
+      Tests  41 passed (41)
 ```
 
 Not checked in the dry run: that the event list renders in a browser (only that the page and `events.json` are served).
@@ -194,7 +206,7 @@ Not checked in the dry run: that the event list renders in a browser (only that 
 - **Known weak spots:** `run.js` untested; tag mapping is a guess from UTD topic names; filter controls not on the page; Nebula collector not built (its 19 events are stale); `lastUpdated` does not advance when events are unchanged (the workflow compares events only).
 - **Zod:** planned in the README, not in `package.json`; Atharva's §5 should show it as not implemented.
 - **Repo name:** the cover table uses `AO2-Git/whoosh-events`; the local folder is `CS3354-Team05-Project`. They match (PR #19 is on `AO2-Git/whoosh-events`).
-- **Demo share:** see the 2-minute script in the chat history; update "13 collector tests, 71%" to "23 tests across collector and filter, 76%".
+- **Demo share:** see the 2-minute script in the chat history; say "24 tests across collector and filter, 76% coverage", and mention the duplicate-id bug Austin's test found.
 
 ---
 
@@ -219,13 +231,13 @@ This section is written so someone (or a Claude session in the browser) with onl
 - Local-only leftovers: branch `p3/jaiom-collector-tests` has 4 unpushed doc commits, all superseded by #24. Nothing else is unpushed.
 
 ### D4. Numbers (copy these exactly)
-- My tests: **23 written, 23 passing, 0 failing**: collector 13 (T1–T8, T13–T17), filter 10 (T9–T12, T18–T23).
-- Whole suite once PR #24 is merged into `preproduction` (checked by merging `origin/p3/jaiom-filter-tests` onto `origin/preproduction` at `0040137`): **40 tests in 6 files, all passing** (mine 23, Sinan 4: `ics.test.ts` 2 + `share.test.ts` 2, Ahmed 9: `eventList.test.ts` T-EL1–T-EL9, Austin 4: `hourlyJob.test.ts` T-HJ1–T-HJ4). On my branch alone (before #23) it was 36 in 5.
-- Coverage over `scripts/collect/**` and `src/lib/filter.ts` (command in §4.5): **76.47% statements and lines, 85.18% branches, 80.76% functions**. `utd.js` 97.14% statements, 100% lines, 87.09% branches; `run.js` 0%; `merge.js` and `filter.ts` appear as fully covered (not listed as partly covered).
+- My tests: **24 written, 24 passing, 0 failing**: collector 14 (T1–T8, T13–T17, T24), filter 10 (T9–T12, T18–T23).
+- Whole suite with the id fix on `main` (`47f1d52`): **41 tests in 6 files, all passing** (mine 24, Sinan 4: `ics.test.ts` 2 + `share.test.ts` 2, Ahmed 9: `eventList.test.ts` T-EL1–T-EL9, Austin 4: `hourlyJob.test.ts` T-HJ1–T-HJ4). Without the fix, T-HJ4 fails on `main` because of duplicate ids in `events.json`.
+- Coverage over my four files (`utd.js`, `merge.js`, `run.js`, `filter.ts`; command in §4.5): **76.47% statements and lines, 85.71% branches, 80.76% functions**. `utd.js` 97.14% statements, 100% lines, 87.87% branches; `run.js` 0%; `merge.js` and `filter.ts` appear as fully covered. (Austin's `changed.js` is left out because his tests cover it.)
 - Collector only (before filter tests): 71.01% statements, 69.23% lines, 79.48% branches.
-- Assertions: 35 `expect` calls across 23 tests (collector 19, filter 16); 0 tests with no assertion; 0 that only assert nothing threw.
+- Assertions: 37 `expect` calls across 24 tests (collector 21, filter 16); 0 tests with no assertion; 0 that only assert nothing threw.
 - Mutation score: not available. Stryker (`@stryker-mutator/core` + `vitest-runner`, Vitest 5.1.2) ran but reported every mutant as surviving, even `return []`, so it was not detecting failures; the result was discarded.
-- Live checks: `npm run collect` on Dec 7 returned 323 UTD events; the hourly job's committed `events.json` on Dec 10 had 292 events (273 UTD, 19 Nebula), last updated `2026-12-10T14:58:27Z`.
+- Live checks: `npm run collect` on Dec 7 returned 323 UTD events; after the id fix on Dec 10 it returned 353 events with 0 duplicate ids; the committed hourly `events.json` before the fix had 292 events (273 UTD, 19 Nebula) with duplicate ids.
 - Build: `npm run build` succeeds. Node used here: v20.20.0 (the template says 22.12+ or 24; it also worked on 20).
 
 ### D5. Commands
@@ -276,3 +288,13 @@ Compared `Team 05 – P3 Final Report (WORKING DOC).pdf` with section B above.
 **Not yours, still blank in the uploaded report** (tell the owners): §0.2 rows for Habib, Ahmed, Atharva and Sinan; §0.4 (Sinan); §1 (Ahmed); §2.1, 2.2, 5.1, 5.2 (Atharva); §3.1 "Verified by" (Austin plus the verifier); §3.2, 3.3, 4.7, 6 (Habib); §7 (Sinan); §8 and §9 rows for Habib, Ahmed, Atharva, Sinan. §3.3 must mention the UTD API switch; §4.7 should list Nebula stale and `run.js` untested.
 
 **Deadline:** the template says Dec 9, 11:59 PM, and the report is still unfinished on Dec 10. Confirm the status with the team.
+
+---
+
+## G. New since PR #25 merged (Dec 10): defect found and fix in progress
+
+- **Defect:** on a clean clone of `main` (`47f1d52`), `npm test` fails: Austin's T-HJ4 reports duplicate ids in `public/data/events.json`. My collector's id was `utd-calendar-<event id>-<date>`, so one event with several showings on one day collided.
+- **Fix:** commit `2c4b490` on local branch `p3/jaiom-id-fix` (from `main`): id now uses the showing's own id; new test T24; `events.json` regenerated (353 events, 0 duplicates). Suite 41/41, build OK.
+- **Not yet done:** push and open a PR (feature PRs go to `preproduction`; then another `preproduction` to `main` merge, otherwise the hourly job on `main` keeps the old collector). Replace `[PR# after opening]` in §0.2 and §8 once the PR exists.
+- **Report text updated for this:** §0.2, §4.2 (id row), §4.3 (T24), §4.4 (24 tests, 41 suite, defect found), §4.5, §4.6, §8 (new "got wrong and fixed"), §9 (41), Appendix B (dry run showing the failure).
+- **Tell the team:** Austin's test caught a real bug in the data; until the fix reaches `main` and the hourly job reruns, `npm test` on `main` fails, which affects the Appendix B clean-clone run and the video.
