@@ -36,9 +36,9 @@ jobs:
 
       - name: Commit events.json only if the events changed
         run: |
-          git show HEAD:public/data/events.json | jq -S '.events' > /tmp/old.json
-          jq -S '.events' public/data/events.json > /tmp/new.json
-          if cmp -s /tmp/old.json /tmp/new.json; then
+          git show HEAD:public/data/events.json > /tmp/old.json
+          status=$(node scripts/collect/changed.js /tmp/old.json public/data/events.json)
+          if [ "$status" = "unchanged" ]; then
             echo "Events unchanged, nothing to commit."
             exit 0
           fi
