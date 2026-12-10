@@ -44,7 +44,8 @@ export function normalizeUtdEvent(event) {
     // start is local time with offset ("2026-12-07T14:00:00-06:00"), so slicing keeps campus time
     const date = i.start.slice(0, 10)
     return [{
-      id: `utd-calendar-${event.id}-${date}`,
+      // instance id, not date: one event can run several times on the same day
+      id: `utd-calendar-${event.id}-${i.id ?? date}`,
       title,
       date,
       time: i.all_day ? '' : i.start.slice(11, 16),
