@@ -12,6 +12,7 @@ Seker does not accept Google Docs history as evidence, so this file records my r
 | 2 | Hourly job: GitHub Action that runs `npm run collect` and commits `events.json` to `main` only when the events change (ADR-02, ADR-03, QR-03) | `.github/workflows/collect.yml`, commit 207d9b6, PR #18 | Done, merged into `preproduction` |
 | 3 | Move `preproduction` into `main` (Habib merges) | PR #20 | Done, merged by Atharva, Dec 9 |
 | 4 | Evidence: screenshot of one successful run of the job and the commit it made | Actions run 48440432008 (scheduled, 33 s, green) → bot commit 6235420 on `main` (309 events: 290 UTD, 19 Nebula) | Run and commit exist; [FILL] screenshot |
+| 4b | Tests T-HJ1–T-HJ4: the job commits only when events change, and `events.json` matches the shared format | `scripts/collect/changed.js`, `tests/unit/hourlyJob.test.ts` | Open in this PR; [FILL] add to §4.3 and §0.2 after merge |
 | 5 | Review Habib's PR (one real comment) | GitHub | [FILL] Habib has not opened a PR yet |
 | 6 | Cover table, §0.1, §0.3, §3.1, Appendix A, Appendix C | report | Drafted below |
 | 7 | Own rows in §0.2, §8, §9 | report | Drafted below |
