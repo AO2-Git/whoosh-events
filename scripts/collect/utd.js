@@ -43,12 +43,16 @@ export function normalizeUtdEvent(event) {
     if (!i?.start) return []
     // start is local time with offset ("2026-12-07T14:00:00-06:00"), so slicing keeps campus time
     const date = i.start.slice(0, 10)
+    const time = i.all_day ? '' : i.start.slice(11, 16)
+    // end has the same form as start; kept only for a timed showing that ends later the same day
+    const endTime = time && i.end?.slice(0, 10) === date ? i.end.slice(11, 16) : ''
     return [{
       // instance id, not date: one event can run several times on the same day
       id: `utd-calendar-${event.id}-${i.id ?? date}`,
       title,
       date,
-      time: i.all_day ? '' : i.start.slice(11, 16),
+      time,
+      ...(endTime > time && { endTime }),
       location,
       organizer: clean(event.departments?.[0]?.name),
       ...(tags.length && { tags }),

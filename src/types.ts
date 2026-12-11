@@ -5,6 +5,7 @@ export type EventItem = {
   title: string
   date: string // "2026-12-07"
   time: string // "14:00", or "" if not listed
+  endTime?: string // "15:30", only when the source gives an end on the same day
   location: string | null
   organizer: string | null
   tags?: string[] // only our 7 tag names (P2 section 1.3)
