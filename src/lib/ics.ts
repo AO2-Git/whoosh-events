@@ -4,9 +4,11 @@ import type { EventItem } from '../types'
 // Builds an iCalendar (.ics) file, the format Google Calendar and Apple
 // Calendar open (RFC 5545).
 //
-// Our sources give a start time but no end time, so:
-// - an event with a time lasts DEFAULT_LENGTH_MINUTES (our choice, stated
-//   here and in the report, not something a source site tells us);
+// End time:
+// - a timed event uses the source's end time (endTime) when there is one;
+// - otherwise it lasts DEFAULT_LENGTH_MINUTES (our choice, stated here and in
+//   the report, not something a source site tells us). Nebula events and some
+//   UTD events give no end time.
 // - an event with no time ("") becomes an all-day event on its date.
 // Times are written as local "floating" times, so 14:00 stays 14:00 in the
 // student's own calendar (all our events are on the UTD campus).
@@ -74,8 +76,25 @@ function utcStamp(now: Date): string {
   )
 }
 
+const TIME = /^\d{1,2}:\d{2}$/
+
 function hasTime(event: EventItem): boolean {
-  return /^\d{1,2}:\d{2}$/.test(event.time)
+  return TIME.test(event.time)
+}
+
+function minutes(time: string): number {
+  const [hh, mm] = time.split(':').map(Number)
+  return hh * 60 + mm
+}
+
+// The source's end time if it is valid and after the start, otherwise the
+// default length (an end before the start would be rejected by calendars).
+function lengthMinutes(event: EventItem): number {
+  if (event.endTime && TIME.test(event.endTime)) {
+    const length = minutes(event.endTime) - minutes(event.time)
+    if (length > 0) return length
+  }
+  return DEFAULT_LENGTH_MINUTES
 }
 
 export function buildIcs(event: EventItem, now: Date = new Date()): string {
@@ -93,7 +112,7 @@ export function buildIcs(event: EventItem, now: Date = new Date()): string {
   if (hasTime(event)) {
     const [hh, mm] = event.time.split(':')
     const start = `${compactDate(event.date)}T${pad(Number(hh))}${mm}00`
-    const end = shift(event.date, event.time, DEFAULT_LENGTH_MINUTES)
+    const end = shift(event.date, event.time, lengthMinutes(event))
     lines.push(`DTSTART:${start}`)
     lines.push(`DTEND:${compactDate(end.date)}T${end.time.replace(':', '')}00`)
   } else {
