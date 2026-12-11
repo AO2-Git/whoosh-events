@@ -27,7 +27,7 @@ Seker does not accept Google Docs history as evidence, so this file records my r
 | Field | Value |
 |---|---|
 | Project title | Whoosh Events |
-| Team number and section | Team 05, section [FILL] |
+| Team number and section | Team 05, section .003 |
 | Team members (name · net ID) | Austin Ou Yang (axo240008) · Habib Mashhood (hxm240043) · Jaiom Rola (jmr230006) · Ahmed Fouad (amm230041) · Atharva Thombare (axt230126) · Sinan Can Demir (dal715992) |
 | Repository URL | https://github.com/AO2-Git/whoosh-events |
 | Release tag or final commit hash | `p3`, tag on the final commit of `main`: [FILL] hash at submission |
