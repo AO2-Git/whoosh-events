@@ -11,6 +11,26 @@
   justify-content: space-between;
 }
 
+/* The count stays on screen while scrolling, so 20 -> 40 is easy to see. */
+.event-list__head {
+  background: #f4f6fb;
+  border-bottom: 1px solid #e1e5ef;
+  padding: 0.75rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.event-list__head h2,
+.event-list__meta {
+  margin: 0;
+}
+
+.event-list__meta strong {
+  color: #5b42d8;
+  font-size: 1.15rem;
+}
+
 .event-list__meta,
 .event-list__empty {
   color: #526078;
@@ -33,6 +53,22 @@
   flex-direction: column;
   margin: 0;
   padding: 1.1rem 1.2rem;
+}
+
+.event-card__top {
+  align-items: flex-start;
+  display: flex;
+  gap: 0.75rem;
+  justify-content: space-between;
+}
+
+.event-card__number {
+  background: #eeebfc;
+  border-radius: 999px;
+  color: #5b42d8;
+  font-size: 0.85rem;
+  font-weight: 800;
+  padding: 0.1rem 0.6rem;
 }
 
 .event-card__source {
