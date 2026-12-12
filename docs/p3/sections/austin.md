@@ -13,7 +13,7 @@ Seker does not accept Google Docs history as evidence, so this file records my r
 | 3 | Move `preproduction` into `main` | PR #20 | Done, merged by Atharva on Dec 9 |
 | 4 | Evidence of the job running on `main` | Actions run 48440432008 → bot commit 6235420; Actions run 48574293982 → bot commit 21da6f5 | Done, shown in the video clip |
 | 5 | Tests T-HJ1–T-HJ4: the job commits only when events change, and `events.json` matches the shared format | `scripts/collect/changed.js`, `tests/unit/hourlyJob.test.ts`, commits 24fcbba, c4d9248, PR #23 | Done, merged; in §4.3 |
-| 6 | 6.3 component diagram updated to match what we built | `docs/p3/diagrams/6.3_components.png`, commit 657015a, PR #30 | Done |
+| 6 | 6.3 component diagram updated to match what we built | `docs/p3/diagrams/6.3_components.png`, commits 657015a, 8cadd88, PR #30 | Done |
 | 7 | Cover table, §0.1, §0.3, §3.1, Appendix A, Appendix C; own rows in §0.2, §8, §9 | report | Done, text below |
 | 8 | Video clips: "the system in one picture + the hourly job" and Part 2 | `02-austin-system.mp4`, `P2-austin.mp4` | Recorded |
 | 9 | Final submission: tag the final `main` commit `p3`, upload one PDF | Canvas, GitHub | Last step, Fri Dec 11 |
@@ -46,7 +46,7 @@ Seker does not accept Google Docs history as evidence, so this file records my r
 
 | Team member | What this person produced for P3 | Evidence | Verifiable at |
 |---|---|---|---|
-| Austin Ou Yang | Generated sample events, Vitest, per-person files, App.tsx, change check script, tests for the hourly job, created collect.yml, and updated the 6.3 component diagram. Appendix C. | Commits: 8b13ce7, 207d9b6, 24fcbba, c4d9248, 657015a · PRs: #16, #18, #20, #23, #30 · Sections: cover, 0.1, 0.3, 3.1, Appendix A, Appendix C | https://github.com/AO2-Git/whoosh-events |
+| Austin Ou Yang | Generated sample events, Vitest, per-person files, App.tsx, change check script, tests for the hourly job, created collect.yml, and updated the 6.3 component diagram. Appendix C. | Commits: 8b13ce7, 207d9b6, 24fcbba, c4d9248, 657015a, bbb4c5a, 8cadd88 · PRs: #16, #18, #20, #23, #30 · Sections: cover, 0.1, 0.3, 3.1, Appendix A, Appendix C | https://github.com/AO2-Git/whoosh-events |
 
 ### 0.3 Where your evidence lives
 
