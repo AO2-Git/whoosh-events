@@ -47,7 +47,10 @@ export default function EventList({ events, lastUpdated, onSelect }: Props) {
       <div className="event-list__head">
         <h2 id="event-list-title">Events</h2>
         <p className="event-list__meta">
-          Showing {shown.length} of {sorted.length} · {formatUpdated(lastUpdated)}
+          <strong>
+            Showing {shown.length} of {sorted.length}
+          </strong>{' '}
+          · {formatUpdated(lastUpdated)}
         </p>
       </div>
 
@@ -55,11 +58,14 @@ export default function EventList({ events, lastUpdated, onSelect }: Props) {
         <p className="event-list__empty">No upcoming events match. Try another tag or organizer.</p>
       ) : (
         <ul className="event-list__grid">
-          {shown.map((event) => {
+          {shown.map((event, index) => {
             const card = cardFields(event)
             return (
               <li key={event.id} className="event-card">
-                <p className="event-card__source">{card.source}</p>
+                <div className="event-card__top">
+                  <p className="event-card__source">{card.source}</p>
+                  <span className="event-card__number">#{index + 1}</span>
+                </div>
                 <h3 className="event-card__title">{card.title}</h3>
                 <dl className="event-card__fields">
                   <dt>Date</dt>

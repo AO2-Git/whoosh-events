@@ -1,0 +1,83 @@
+/* Atharva: Tag (FR-02) & Organizer (FR-08) Event Filters */ 
+.filters {
+    background: #ffffff;
+    border: 1px solid #e1e5ee;
+    border-radius: 1rem;
+    padding: 1.25rem 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.filters-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+    align-items: flex-end;
+}
+
+.filters-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 200px;
+    min-width: 0;
+}
+
+.filters-label {
+    color: #17213a;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+}
+
+.filters-select {
+    appearance: none;
+    background-color: #ffffff;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%20%23526078'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 1rem;
+    border: 1px solid #c9d0de;
+    border-radius: 0.5rem;
+    color: #17213a;
+    font: inherit;
+    font-size: 0.95rem;
+    padding: 0.55rem 2.25rem 0.55rem 0.85rem;
+    width: 100%;
+}
+
+.filters-select:focus-visible {
+    outline: 3px solid #f2a900;
+    outline-offset: 2px;
+}
+
+.filters-clear {
+    background: transparent;
+    border: 1px solid #c9d0de;
+    border-radius: 999px;
+    color: #5b42d8;
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 0.55rem 1.1rem;
+    transition: background-color 0.15s ease;
+}
+
+.filters-clear:hover {
+    background: #ece8fd;
+}
+
+.filters-clear:focus-visible {
+    outline: 3px solid #f2a900;
+    outline-offset: 2px;
+}
+
+/* Phone width (QR-05): inputs stack vertically so nothing scrolls sideways at 375px */ @media (max-width: 420px) {
+    .filters-group {
+        flex: 1 1 100%;
+    }
+
+    .filters-clear {
+        width: 100%;
+    }
+}
