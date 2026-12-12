@@ -1,146 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T01:03:40.493Z",
+  "lastUpdated": "2026-12-12T03:28:01.775Z",
   "events": [
-    {
-      "id": "nebula-labs-club-calendar-events-4li8vblmtfhg3njfdaveegdmbl-20261107t140000z",
-      "title": "Heroes United Games",
-      "date": "2026-11-07",
-      "time": "08:00",
-      "location": null,
-      "organizer": "Heroes United FC",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/4li8vblmtfhg3njfdaveegdmbl_20261107T140000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-6opj8eb271i3ibb565gj0b9k6kq36b9pc8rj0b9p68qm2o9pccom8dj5ck",
-      "title": "AOE Dress Rehearsal 1",
-      "date": "2026-11-07",
-      "time": "13:00",
-      "location": null,
-      "organizer": "Anime Orchestra Ensemble",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/6opj8eb271i3ibb565gj0b9k6kq36b9pc8rj0b9p68qm2o9pccom8dj5ck"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-miqnls9yva2ibgjwj4pb",
-      "title": "Pancakes and Pontification",
-      "date": "2026-11-07",
-      "time": "19:00",
-      "location": null,
-      "organizer": "Reasonable Faith",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/MIqNls9yVA2IbGjWj4Pb"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-4plorj1of6trb4in9f6950uo6k",
-      "title": "BMES Fundraiser",
-      "date": "2026-11-09",
-      "time": "11:00",
-      "location": null,
-      "organizer": "Biomedical Engineering Society",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/4plorj1of6trb4in9f6950uo6k"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-4rkn93c4a0dg7mf80h0vgq5lhg",
-      "title": "Chapter Meeting",
-      "date": "2026-11-09",
-      "time": "14:00",
-      "location": null,
-      "organizer": "Out in STEM @ UT Dallas",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/4rkn93c4a0dg7mf80h0vgq5lhg"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-b5epi1jenbqgasd3nfdit72cqd-20261109t230000z",
-      "title": "Heroes United Practices",
-      "date": "2026-11-09",
-      "time": "17:00",
-      "location": null,
-      "organizer": "Heroes United FC",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/b5epi1jenbqgasd3nfdit72cqd_20261109T230000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-7hhg6bk8cn5lu2opbk2b5ko375-20261109t230000z",
-      "title": "PATCH meeting",
-      "date": "2026-11-09",
-      "time": "17:00",
-      "location": null,
-      "organizer": "People Advocating Through Creative Hands",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/7hhg6bk8cn5lu2opbk2b5ko375_20261109T230000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-3o96d0kqvniesep45d76q4e6oe-20261109t233000z",
-      "title": "Monday IN-PERSON Mahjong Club Meet",
-      "date": "2026-11-09",
-      "time": "17:30",
-      "location": null,
-      "organizer": "The Riichi Mahjong Club",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/3o96d0kqvniesep45d76q4e6oe_20261109T233000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20261110t010000z",
-      "title": "CA General Meeting",
-      "date": "2026-11-09",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20261110T010000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-127cb8ei7cdmf316mpvchh5ppd",
-      "title": "Study Social!",
-      "date": "2026-11-09",
-      "time": "19:00",
-      "location": null,
-      "organizer": "Women Mentoring Women In Engineering",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/127cb8ei7cdmf316mpvchh5ppd"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-54cgucuabfpnh8esj8no2m7ul6-20261110t010000z",
-      "title": "Division Meeting - Product",
-      "date": "2026-11-09",
-      "time": "19:00",
-      "location": null,
-      "organizer": "Nebula Labs",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/54cgucuabfpnh8esj8no2m7ul6_20261110T010000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-6sp3cpj6cksj6b9g6dim8b9kcgs68b9pclh66b9pcks62d1o61hm6e9n68",
-      "title": "GraphQL Workshop",
-      "date": "2026-11-09",
-      "time": "19:00",
-      "location": null,
-      "organizer": "Nebula Labs",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/6sp3cpj6cksj6b9g6dim8b9kcgs68b9pclh66b9pcks62d1o61hm6e9n68"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-63nbrasponpuugu487n9o28muv-20261110t010000z",
-      "title": "Comet Robotics General Meeting",
-      "date": "2026-11-09",
-      "time": "19:00",
-      "location": null,
-      "organizer": "Comet Robotics at UT Dallas",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/63nbrasponpuugu487n9o28muv_20261110T010000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-11ujtspdc25f7356eclkbc7k7t-20261110t010000z",
-      "title": "ML Mondays",
-      "date": "2026-11-09",
-      "time": "19:00",
-      "location": null,
-      "organizer": "Artificial Intelligence Society",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/11ujtspdc25f7356eclkbc7k7t_20261110T010000Z"
-    },
     {
       "id": "utd-calendar-54744336607874-54744336619140",
       "title": "Airwaves: Communication and Aviation Technology from the Archives",
@@ -194,6 +54,7 @@
       "title": "S.T.A.R.S. – Supportive Tabletop Alliance for Recreation and Socialization",
       "date": "2026-12-11",
       "time": "00:01",
+      "endTime": "23:50",
       "location": "Student Services Building (SSB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Student Counseling Center",
       "description": "Join us for a growing initiative from the UTD Student Counseling Center and Center for Students in Recovery: the S.T.A.R.S. (Supportive Tabletop Alliance for Recreation and Socialization) gaming community! Since Spring 2025, we have been offering students the chance to join in fun, connection, and adventure through the world of Dungeons & Dragons and other tabletop role-playing games. We have multiple groups running through the semester in a wide variety of times and days! Students: Are you ready to become part of a team and embark on epic adventures with your fellow students? Through S.T.A.R.S., we have created a safe, supportive space for students to explore new identities, share experiences and have fun together without any pressure or agenda. No, this isn’t a sneaky therapy session! It’s all about building community through fun. Faculty and Staff: We’re seeking staff and faculty members who are interested in volunteering as Dungeon Masters to lead our game campaigns. No prior experience is required - just a passion for storytelling and a willingness to help create a fun and inclusive experience. We will provide all the training and orientation you need to lead adventures! If you’re interested in joining, we encourage you to fill out this brief survey to share your availability and help grow and shape this exciting new community. Survey Link: https://utd.link/STARS If you’d like to get involved or have any questions, please reach out to us at supportivegamers@utdallas.edu.",
@@ -205,6 +66,7 @@
       "title": "SPARK Femmes (Sex and Pornography Addiction Recovery Kit)",
       "date": "2026-12-11",
       "time": "00:01",
+      "endTime": "23:50",
       "location": "Student Services Building (SSB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Student Counseling Center",
       "description": "We are collecting interest to choose a time/date for this semester. If you are interested, please reach out to sccgroups@utdallas.edu with your availability, and group will begin once we have enough students and a time/day is chosen. SPARK Femmes is a supportive, nonjudgmental space for women and femmes who are questioning or struggling with the ways they engage with sex and/or pornography. Because these concerns can carry especially intense shame, stigma, and isolation for women and femmes, the group is designed to offer a private, affirming space where students can speak openly without fear of judgment. Participants will have opportunities to process their experiences, explore what healthy sexuality means for them, and build practical tools for navigating urges, distress, shame, relationships, and recovery. Whether this is an issue that has only recently become concerning or something you have been navigating for a long time, SPARK Femmes will meet you where you are. Process groups are focused on the exploration and open processing and discussion of participants. Process groups are led by one of our therapists and typically more open-ended and less structured around a specific lesson or topic for the day. Clients are required to complete a group screening to assess whether the group matches their needs and interest. For process groups, if you are not a current or recent client, please make an appointment to get started and note your interest in group therapy. You’ll complete intake paperwork and have a 30-minute “IC” (individual consultation) with one of our therapists, and then get scheduled for a brief screening meeting with the group’s leader. If you are a current or recent client, reach out to our Groups & Workshops Coordinator at sccgroups@utdallas.edu to schedule a screening meeting.",
@@ -216,6 +78,7 @@
       "title": "Unraveling Perfectionsim Skills Group",
       "date": "2026-12-11",
       "time": "10:00",
+      "endTime": "10:50",
       "location": "Student Services Building (SSB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Student Counseling Center",
       "description": "Take a step toward self-acceptance and let go of the pressure to be perfect. If perfectionism is holding you back, join our skills-based group to explore how it shows up in your life and learn more adaptive ways of managing it. Through open conversation, supportive connection, and engaging activities, you’ll have space to practice new skills and grow in a welcoming environment. Skills-based groups are focused on building skills to help improve one’s life and tend to be based around a theme or topic (e.g., learning coping skills, distress management, improved self-compassion, etc.). This type of group is led by one of our therapists and includes a combination of both learning skills and sharing about personal experiences. For skills-based groups, if you are not a current or recent client of the SCC, please make an appointment to get started and note your interest in group therapy. You’ll complete intake paperwork and have a 30-minute “IC” (individual consultation) with one of our therapists, and then you’ll be added to the group roster. If you are a current or recent client of the SCC, reach out to our Groups & Workshops Coordinator at sccgroups@utdallas.edu to be added to the group roster.",
@@ -227,6 +90,7 @@
       "title": "Spirit Friday Lunch @ DHW",
       "date": "2026-12-11",
       "time": "11:00",
+      "endTime": "15:00",
       "location": "Dining Hall West, 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Auxiliary Services",
       "description": "Wear your orange and green UTD spirit wear every Friday and eat lunch at Dining Hall West for only $7 (tax included). Admission to the event requires a swipe or a purchased meal at Dining Hall West.",
@@ -249,6 +113,7 @@
       "title": "Stress Management & Beverage Break, 12/7 - 12/11",
       "date": "2026-12-11",
       "time": "12:00",
+      "endTime": "13:00",
       "location": "AD 3.418Q",
       "organizer": "Employee Wellness",
       "description": "Take a Breath! Stress Management & Beverage Break Step away from your desk, enjoy a warm drink and a sweet treat, and unwind with a hands-on stress-relief activity (while supplies last). When & Where: Dates: Monday, December 7 – Friday, December 11Time: 12:00 pm – 1:00 pmLocation: HR Live Oak Conference Room, AD 3.418Q Build a Self-Care Kit: UTD Camp MugWarm Drinks – hot chocolate or a chai/tea packetSweet Treats – Biscoff or wafer cookiesStress Management Activity Kit – clay animals or Lego flowersStress Management Resources – flyers and pamphlets to take with you All employees are welcome! Take a few minutes for yourself and stop by any day during the lunch hour for a quick self-care break. See flyer for more information. Please see below for additional digital stress management resources: Try these stress management techniques to lower your stress. Practique estas técnicas para disminuir el estrés – Tecnicas Para Controlar El Estres Find your calm with this mindful breathing podcast.",
@@ -260,6 +125,7 @@
       "title": "Anxiety Management 1x Workshop #8",
       "date": "2026-12-11",
       "time": "13:00",
+      "endTime": "13:50",
       "location": null,
       "organizer": "Student Counseling Center",
       "description": "Feeling overwhelmed, stressed, or stuck in cycles of worry? This one-time workshop offers practical tools to help you better understand anxiety, stay grounded, and navigate stress with greater calm and clarity. In this one-hour workshop, you will: • Understand the stress and anxiety cycle • Learn strategies to stay grounded and focused • Practice quick, effective relaxation techniques • Leave with practical tools to manage anxiety and feel more confident coping with stress in daily life! To join, simply click the Comet Calendar link at the start time. If you’d like reminders and an easier check-in, you can also message us at sccgroups@utdallas.edu to be added to the roster. Our workshops provide education and practical tools for managing common mental health concerns, similar to a training or class. Even thought they are led by one of our therapists, workshops are not the same as therapy groups, as they are focused on learning and practicing skills rather than in-depth therapeutic process. All workshops are open to UTD students, and no group screening is required.",
@@ -271,6 +137,7 @@
       "title": "SPARK (Sex and Pornography Addiction Recovery Kit) #2",
       "date": "2026-12-11",
       "time": "14:00",
+      "endTime": "15:20",
       "location": "Student Services Building (SSB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Student Counseling Center",
       "description": "SPARK is a supportive and nonjudgmental meeting place for students who are questioning or struggling with the ways they engage with sex and/or pornography. This group will hold space for students to process their concerns, define healthy sex for themselves, and build tools to help navigate distress. Whether this is an issue that’s recently come up or is something you have navigated for a long time, this group can help meet you where you are. Process groups are focused on the exploration and open processing and discussion of participants. Process groups are led by one of our therapists and typically more open-ended and less structured around a specific lesson or topic for the day. Clients are required to complete a group screening to assess whether the group matches their needs and interest. For process groups, if you are not a current or recent client, please make an appointment to get started and note your interest in group therapy. You’ll complete intake paperwork and have a 30-minute “IC” (individual consultation) with one of our therapists, and then get scheduled for a brief screening meeting with the group’s leader. If you are a current or recent client, reach out to our Groups & Workshops Coordinator at sccgroups@utdallas.edu to schedule a screening meeting.",
@@ -282,6 +149,7 @@
       "title": "UTD MBA Virtual Q&A Information Session",
       "date": "2026-12-11",
       "time": "14:00",
+      "endTime": "15:00",
       "location": null,
       "organizer": "Naveen Jindal School of Management",
       "description": "Join members of our Admissions team for a virtual information session to learn more about the UTD MBA Program. This is a great opportunity to get your questions answered and learn more about the admissions process, program options and what to expect as a UTD MBA student. Click HERE to register for this Information Session!",
@@ -293,6 +161,7 @@
       "title": "Graduating Students Exhibition",
       "date": "2026-12-11",
       "time": "18:30",
+      "endTime": "20:30",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -307,6 +176,7 @@
       "title": "Listening Field - A Concert for Plants",
       "date": "2026-12-11",
       "time": "18:30",
+      "endTime": "20:30",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -369,6 +239,7 @@
       "title": "Graduating Students Exhibition",
       "date": "2026-12-12",
       "time": "11:00",
+      "endTime": "16:00",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -383,6 +254,7 @@
       "title": "Listening Field - A Concert for Plants",
       "date": "2026-12-12",
       "time": "11:00",
+      "endTime": "16:00",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -397,6 +269,7 @@
       "title": "ECE Holiday Party",
       "date": "2026-12-12",
       "time": "18:00",
+      "endTime": "22:00",
       "location": "Davidson-Gundy Alumni Center (DGA), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Erik Jonsson School of Engineering and Computer Science",
       "description": "ECE Holiday Party",
@@ -518,6 +391,7 @@
       "title": "Mindfulness and Belonging for International Students",
       "date": "2026-12-14",
       "time": "11:00",
+      "endTime": "12:00",
       "location": null,
       "organizer": "Student Wellness",
       "description": "Join Intercultural Programs (ICP) live on Instagram for a conversation on cultivating mindfulness and fostering a sense of belonging at UT Dallas. Our guest with the Student Wellness Center (SWC) will share practical strategies students can use to manage stress, stay grounded during transitions, and connect meaningfully with the campus community. This session will help you to develop and strengthen your intercultural awareness and skills. Be Globally Engaged! Image by jplenio from Pixabay",
@@ -529,11 +403,22 @@
       "title": "EAP Stress Management Webinar Series",
       "date": "2026-12-14",
       "time": "13:00",
+      "endTime": "14:00",
       "location": null,
       "organizer": "Employee Wellness",
       "description": "AllOne Health EAP Services is offering quarterly Stress Management webinar series designed to provide employees with the knowledge and skills necessary to cope more effectively with stress so they can live healthier and more productive lives. Please see attached flyer for detailed information and join us for the live sessions. March 30, 1:00pm – 2:00pm: Preventing & Overcoming Burnout: This important workshop will take a practical look at the causes of burnout and provide several life management strategies that can help individuals to improve their health, regain motivation, increase life satisfaction, etc. These strategies will include building resilience, time and stress management, & identifying and pursuing our life’s purpose. Register for Preventing & Overcoming Burnout. June 22, 1:00pm – 2:00pm: How to Better Manage Stress at Work: The demands of the 21st century workplace create stress for most of us. This practical session will teach individuals to better manage stress by reframing their perceptions of workplace challenges, developing healthier self-talk, avoiding overreacting to situations, and reducing self-defeating behaviors. Register Register for How to Better Manage Stress at Work. September 28, 1:00pm – 2:00pm: How to More Effectively Respond to Stressful Situations: During these difficult times, stress levels have been higher than ever for many of us. This practical session will provide several suggestions for managing our reaction to stressful situations, including being more intentional about stress management, increasing our emotional intelligence, and more effectively utilizing our personal and professional support system. Register Register for How to More Effectively Respond to Stressful Situations. December 14, 1:00pm – 2:00pm: Managing the Stress of Change & Uncertainty: During these difficult times, many individuals are facing significant stress, changing circumstances, and uncertainty about the future. This important session will discuss several practical strategies for managing stress, adjusting to change, and coping with a future that may seem unclear. Register Register for Managing the Stress of Change & Uncertainty. Employees will also have unlimited access to the session recordings.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/eap-stress-management-webinar-series-9389"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20261215t010000z",
+      "title": "CA General Meeting",
+      "date": "2026-12-14",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20261215T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336640648",
@@ -599,6 +484,7 @@
       "title": "Graduate Regalia Photoshoot",
       "date": "2026-12-15",
       "time": "10:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": null,
       "description": "Free graduation regalia photos for graduating UT Dallas graduate students, taken by The UTD Mercury. Please sign up for a time slot and arrive 10 minutes early in your cap and gown. https://www.signupgenius.com/go/20F0D4EAAAD2AA3F8C25-68024162-gsagraduate",
@@ -621,6 +507,7 @@
       "title": "Graduating Students Exhibition",
       "date": "2026-12-15",
       "time": "11:00",
+      "endTime": "16:00",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -635,6 +522,7 @@
       "title": "Listening Field - A Concert for Plants",
       "date": "2026-12-15",
       "time": "11:00",
+      "endTime": "16:00",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -649,6 +537,7 @@
       "title": "Comet Voice Suicide Prevention Training for Human Subjects Protections – Fall 2026",
       "date": "2026-12-15",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": "Office of Research and Innovation",
       "description": "The Student Wellness Center and Office of Human Subjects Protections invite you to attend the Comet Voice Suicide Prevention Training for Human Subjects Protections. This training aims to equip attendees with essential knowledge and skills to effectively identify and respond to individuals at risk of suicide. You will learn the SAFER model for intervention, a structured approach designed to facilitate meaningful conversations and provide support to individuals in crisis. This model emphasizes understanding risk factors and warning signs of someone experiencing suicide ideation. By the end of this training, you will be better prepared to engage with and support individuals at risk, contributing to a community that prioritizes mental health and well-being. Fall 2026 Tuesday, September 8th, 2026 – 12PM to 1PM ·Watch live from any browser at noon here Wednesday, October 7th, 2026 – 12PM to 1PM ·Watch live from any browser at noon here Thursday, November 12th, 2026 – 12PM to 1PM ·Watch live from any browser at noon here Tuesday, December 15th, 2026 – 12PM to 1PM ·Watch live from any browser at noon here",
@@ -671,6 +560,7 @@
       "title": "Celebrate Christmas with the Intercultural Programs (ICP) Team",
       "date": "2026-12-15",
       "time": "13:30",
+      "endTime": "14:30",
       "location": null,
       "organizer": "Intercultural Programs",
       "tags": [
@@ -696,11 +586,22 @@
       "title": "Faculty and Staff Holiday Reception",
       "date": "2026-12-15",
       "time": "15:30",
+      "endTime": "17:00",
       "location": "Davidson-Gundy Alumni Center (DGA), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": null,
       "description": "Faculty and staff are invited to attend the annual Holiday Reception to enjoy good food, music, and socializing.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/holiday-reception"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20261216t010000z",
+      "title": "CR General Meeting",
+      "date": "2026-12-15",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20261216T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336644745",
@@ -755,6 +656,7 @@
       "title": "Monthly Community Service Day at Prairie Creek Marsh & Wildscape",
       "date": "2026-12-16",
       "time": "08:00",
+      "endTime": "10:00",
       "location": "Prairie Creek Marsh & Wildscape, 1001 George Bush Frwy, Richardson, TX, 75080",
       "organizer": "Office of Sustainability",
       "tags": [
@@ -769,6 +671,7 @@
       "title": "Meet the UTD Admissions Team for Coffee and Pastries at Paris Baguette Bakery Café",
       "date": "2026-12-16",
       "time": "08:30",
+      "endTime": "09:30",
       "location": "Paris Baguette Bakery Cafe, 7615 Campbell Rd., Ste 106, Dallas, TX 75248",
       "organizer": "Naveen Jindal School of Management",
       "description": "Join members of our Admissions Team on Wednesday, December 16h from 8:30am to 9:30am at Paris Baguette Bakery Cafe to learn more about the UTD MBA program. Address- 7615 Campbell Rd., Ste 106, Dallas, TX 75248 Click HERE to register for this event. We look forward to seeing you there!",
@@ -780,6 +683,7 @@
       "title": "Graduate Regalia Photoshoot",
       "date": "2026-12-16",
       "time": "10:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": null,
       "description": "Free graduation regalia photos for graduating UT Dallas graduate students, taken by The UTD Mercury. Please sign up for a time slot and arrive 10 minutes early in your cap and gown. https://www.signupgenius.com/go/20F0D4EAAAD2AA3F8C25-68024162-gsagraduate",
@@ -791,6 +695,7 @@
       "title": "Graduating Students Exhibition",
       "date": "2026-12-16",
       "time": "11:00",
+      "endTime": "16:00",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -805,6 +710,7 @@
       "title": "Listening Field - A Concert for Plants",
       "date": "2026-12-16",
       "time": "11:00",
+      "endTime": "16:00",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -830,6 +736,7 @@
       "title": "MS Supply Chain Management and MS Management Science Info Session",
       "date": "2026-12-16",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": "Naveen Jindal School of Management",
       "description": "Info Session: Let us address your questions about the MS Supply Chain Management and MS Management Science programs, as well as the application process. This FREE virtual Microsoft Teams info session is open to all prospective students, including those nearing completion of their undergraduate degrees. This session will cover application procedures, program curriculum, and various degree requirements. All times are U.S. Central Time. The program also includes a question-and-answer period. You may visit the program webpage for more information: MS SCM: https://om.utdallas.edu/ms-scm/ or email SCM@utdallas.edu MS MSc: https://om.utdallas.edu/ms-management/ or email MSc@utdallas.edu JOIN INFO SESSION HERE: MS SCM and MSc Info Session",
@@ -841,6 +748,7 @@
       "title": "You Are Closer to a Master's Degree Than You Think!",
       "date": "2026-12-16",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": null,
       "description": "You may be closer to earning a master's degree at UT Dallas than you think! Join our graduate information session to explore two pathways that could make earning your master's degree easier and faster. Quick Admit: Eligible current and recent UT Dallas undergraduate students may qualify for a simplified graduate application process, including automatic admission or expedited review. Fast-Track: Qualified UT Dallas undergraduate students may begin taking graduate courses before completing their bachelor's degree, potentially earning up to 12 graduate credit hours that count toward both degrees. Explore two STEM-designated master's programs at the Naveen Jindal School of Management: MS in Supply Chain Management MS in Management Science Learn about program requirements, academic opportunities, career preparation, and graduate admission. Who Should Attend? Current UT Dallas undergraduate students, recent graduates, and prospective master's students interested in advancing their education. Cost: Free For upcoming information sessions and details, visit: https://jindal.utdallas.edu/calendar/ms-management-science Questions? Email scm@utdallas.edu.",
@@ -890,6 +798,7 @@
       "title": "Graduating Students Exhibition",
       "date": "2026-12-17",
       "time": "13:00",
+      "endTime": "18:00",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -904,6 +813,7 @@
       "title": "Listening Field - A Concert for Plants",
       "date": "2026-12-17",
       "time": "13:00",
+      "endTime": "18:00",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -918,6 +828,7 @@
       "title": "MetLife Pet Insurance Webinars",
       "date": "2026-12-17",
       "time": "13:00",
+      "endTime": "13:30",
       "location": null,
       "organizer": "Employee Wellness",
       "description": "New Plan Offering! Join MetLife for a FREE pet insurance webinar. Get your pet insurance questions answered at the free webinar with live Q&A. You’ll learn more about how pet insurance works, what it covers and how to customize a policy to meet your needs. Plus, get a free personalized ID tag for your pal! Choose the date that works for you below. Each monthly webinar will feature the same content. If you're unable to attend this month, feel free to register for a future session — the information will be the same. QR Code for MetLife Pet Insurance Custom Quotes: Get a free custom quote— you could save up to 30% Scan or visit metlifepetinsurance.com/ut; Or call 800-GET-MET8",
@@ -968,6 +879,7 @@
       "title": "Graduating Students Exhibition",
       "date": "2026-12-18",
       "time": "13:00",
+      "endTime": "18:00",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -982,6 +894,7 @@
       "title": "Listening Field - A Concert for Plants",
       "date": "2026-12-18",
       "time": "13:00",
+      "endTime": "18:00",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -996,6 +909,7 @@
       "title": "Precision Capacitively-Coupled Programmable-Gain Amplifiers by Professor Randall Geiger (from Iowa State University)",
       "date": "2026-12-18",
       "time": "13:00",
+      "endTime": "14:00",
       "location": "UT Dallas, 800 W. Campbell Road, Richardson, TX 75080",
       "organizer": "Texas Analog Center of Excellence",
       "description": "Abstract: Strategies for designing programmable gain amplifiers suitable for on-chip applications will be reviewed. Tradeoffs between different approaches for managing signal swing, offset voltage, as well as thermal and flicker noise will be discussed. Chopper stabilization techniques will be reviewed. Application of chopper stabilization to capacitive-feedback programmable-gain amplifiers will be discussed. New chopper stabilized capacitively coupled programmable finite gain amplifiers will be presented. Brief Bio: Randall Geiger has been a Professor in the Department of Electrical and Computer Engineering at Iowa State University since 1991. From 1977 to 1990 he was a faculty member at Texas A&M University. His research interests are primarily in the analog and mixed-signal area with a focus on precision circuit design, data converter design and testing, and more recently on analog hardware security. He is a past president of the IEEE Circuits and Systems Society and a past chair of the Transactions Committee of the IEEE Periodicals Council. He more recently served as a co-chair of the 2022 IEEE International Symposium on Circuits and Systems, the 2024 IEEE Midwest Symposium on Circuits and Systems, and will be co-chair of the 2028 IEEE International Symposium on Circuits and Systems which will meet in Minneapolis in May 2028. He is a recipient of the IEEE Millennium Medal and a Life Fellow of IEEE.",
@@ -1035,6 +949,7 @@
       "title": "Listening Field - A Concert for Plants",
       "date": "2026-12-19",
       "time": "11:00",
+      "endTime": "16:00",
       "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -1135,6 +1050,16 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
     },
     {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20261222t010000z",
+      "title": "CA General Meeting",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20261222T010000Z"
+    },
+    {
       "id": "utd-calendar-54744336607874-54744336671375",
       "title": "Airwaves: Communication and Aviation Technology from the Archives",
       "date": "2026-12-22",
@@ -1171,6 +1096,16 @@
       "description": "Inspired by the 90th anniversary of the New Deal (1933-1943), the exhibition New Deal Texas and the West features federally funded art produced by American artists during the Great Depression (1929-1941) and collected by The Dallas Museum of Art. Focusing especially on New Deal art produced in and about Texas, the exhibition also includes images and objects of scenes and subjects in the Western states of New Mexico and Oklahoma, and work made across the nation in media ranging from murals and prints to sculptures and textiles. This exhibition is organized by The University of Texas at Dallas in collaboration with The Dallas Museum of Art. On view at the Edith and Peter O'Donnell Jr. Athenaeum. Athenaeum hours: 11 a.m. to 5 p.m. Tuesday through Sunday. Free admission. Image: Blanche McVeigh, Men Working on West Lancaster, c. 1933–1934, aquatint, Dallas Museum of Art, gift of the Public Works of Art Project.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20261223t010000z",
+      "title": "CR General Meeting",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20261223T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336674448",
@@ -1215,6 +1150,7 @@
       "title": "MS Supply Chain Management and MS Management Science Info Session",
       "date": "2026-12-23",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": "Naveen Jindal School of Management",
       "description": "Info Session: Let us address your questions about the MS Supply Chain Management and MS Management Science programs, as well as the application process. This FREE virtual Microsoft Teams info session is open to all prospective students, including those nearing completion of their undergraduate degrees. This session will cover application procedures, program curriculum, and various degree requirements. All times are U.S. Central Time. The program also includes a question-and-answer period. You may visit the program webpage for more information: MS SCM: https://om.utdallas.edu/ms-scm/ or email SCM@utdallas.edu MS MSc: https://om.utdallas.edu/ms-management/ or email MSc@utdallas.edu JOIN INFO SESSION HERE: MS SCM and MSc Info Session",
@@ -1226,6 +1162,7 @@
       "title": "You Are Closer to a Master's Degree Than You Think!",
       "date": "2026-12-23",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": null,
       "description": "You may be closer to earning a master's degree at UT Dallas than you think! Join our graduate information session to explore two pathways that could make earning your master's degree easier and faster. Quick Admit: Eligible current and recent UT Dallas undergraduate students may qualify for a simplified graduate application process, including automatic admission or expedited review. Fast-Track: Qualified UT Dallas undergraduate students may begin taking graduate courses before completing their bachelor's degree, potentially earning up to 12 graduate credit hours that count toward both degrees. Explore two STEM-designated master's programs at the Naveen Jindal School of Management: MS in Supply Chain Management MS in Management Science Learn about program requirements, academic opportunities, career preparation, and graduate admission. Who Should Attend? Current UT Dallas undergraduate students, recent graduates, and prospective master's students interested in advancing their education. Cost: Free For upcoming information sessions and details, visit: https://jindal.utdallas.edu/calendar/ms-management-science Questions? Email scm@utdallas.edu.",
@@ -1433,6 +1370,16 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
     },
     {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20261229t010000z",
+      "title": "CA General Meeting",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20261229T010000Z"
+    },
+    {
       "id": "utd-calendar-54744336607874-54744336695958",
       "title": "Airwaves: Communication and Aviation Technology from the Archives",
       "date": "2026-12-29",
@@ -1469,6 +1416,16 @@
       "description": "Inspired by the 90th anniversary of the New Deal (1933-1943), the exhibition New Deal Texas and the West features federally funded art produced by American artists during the Great Depression (1929-1941) and collected by The Dallas Museum of Art. Focusing especially on New Deal art produced in and about Texas, the exhibition also includes images and objects of scenes and subjects in the Western states of New Mexico and Oklahoma, and work made across the nation in media ranging from murals and prints to sculptures and textiles. This exhibition is organized by The University of Texas at Dallas in collaboration with The Dallas Museum of Art. On view at the Edith and Peter O'Donnell Jr. Athenaeum. Athenaeum hours: 11 a.m. to 5 p.m. Tuesday through Sunday. Free admission. Image: Blanche McVeigh, Men Working on West Lancaster, c. 1933–1934, aquatint, Dallas Museum of Art, gift of the Public Works of Art Project.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20261230t010000z",
+      "title": "CR General Meeting",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20261230T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336702103",
@@ -1513,6 +1470,7 @@
       "title": "MS Supply Chain Management and MS Management Science Info Session",
       "date": "2026-12-30",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": "Naveen Jindal School of Management",
       "description": "Info Session: Let us address your questions about the MS Supply Chain Management and MS Management Science programs, as well as the application process. This FREE virtual Microsoft Teams info session is open to all prospective students, including those nearing completion of their undergraduate degrees. This session will cover application procedures, program curriculum, and various degree requirements. All times are U.S. Central Time. The program also includes a question-and-answer period. You may visit the program webpage for more information: MS SCM: https://om.utdallas.edu/ms-scm/ or email SCM@utdallas.edu MS MSc: https://om.utdallas.edu/ms-management/ or email MSc@utdallas.edu JOIN INFO SESSION HERE: MS SCM and MSc Info Session",
@@ -1524,6 +1482,7 @@
       "title": "You Are Closer to a Master's Degree Than You Think!",
       "date": "2026-12-30",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": null,
       "description": "You may be closer to earning a master's degree at UT Dallas than you think! Join our graduate information session to explore two pathways that could make earning your master's degree easier and faster. Quick Admit: Eligible current and recent UT Dallas undergraduate students may qualify for a simplified graduate application process, including automatic admission or expedited review. Fast-Track: Qualified UT Dallas undergraduate students may begin taking graduate courses before completing their bachelor's degree, potentially earning up to 12 graduate credit hours that count toward both degrees. Explore two STEM-designated master's programs at the Naveen Jindal School of Management: MS in Supply Chain Management MS in Management Science Learn about program requirements, academic opportunities, career preparation, and graduate admission. Who Should Attend? Current UT Dallas undergraduate students, recent graduates, and prospective master's students interested in advancing their education. Cost: Free For upcoming information sessions and details, visit: https://jindal.utdallas.edu/calendar/ms-management-science Questions? Email scm@utdallas.edu.",
@@ -1639,6 +1598,7 @@
       "title": "Christmas Bird Count",
       "date": "2027-01-02",
       "time": "07:00",
+      "endTime": "14:30",
       "location": "Trinity River Audubon Center, 6500 S Great Trinity Forest Way, Dallas, TX 75217",
       "organizer": "Office of Sustainability",
       "tags": [
@@ -1653,6 +1613,7 @@
       "title": "Comet Men's Basketball",
       "date": "2027-01-02",
       "time": "15:00",
+      "endTime": "18:00",
       "location": "Activity Center (AB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Intercollegiate Athletics",
       "tags": [
@@ -1719,6 +1680,16 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
     },
     {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270105t010000z",
+      "title": "CA General Meeting",
+      "date": "2027-01-04",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270105T010000Z"
+    },
+    {
       "id": "utd-calendar-54744336607874-54744336754333",
       "title": "Airwaves: Communication and Aviation Technology from the Archives",
       "date": "2027-01-05",
@@ -1745,6 +1716,16 @@
       "description": "Inspired by the 90th anniversary of the New Deal (1933-1943), the exhibition New Deal Texas and the West features federally funded art produced by American artists during the Great Depression (1929-1941) and collected by The Dallas Museum of Art. Focusing especially on New Deal art produced in and about Texas, the exhibition also includes images and objects of scenes and subjects in the Western states of New Mexico and Oklahoma, and work made across the nation in media ranging from murals and prints to sculptures and textiles. This exhibition is organized by The University of Texas at Dallas in collaboration with The Dallas Museum of Art. On view at the Edith and Peter O'Donnell Jr. Athenaeum. Athenaeum hours: 11 a.m. to 5 p.m. Tuesday through Sunday. Free admission. Image: Blanche McVeigh, Men Working on West Lancaster, c. 1933–1934, aquatint, Dallas Museum of Art, gift of the Public Works of Art Project.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270106t010000z",
+      "title": "CR General Meeting",
+      "date": "2027-01-05",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270106T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336759454",
@@ -1779,6 +1760,7 @@
       "title": "New Year, New Opportunities: Your Path to a UTD MBA Virtual Info Session",
       "date": "2027-01-06",
       "time": "11:00",
+      "endTime": "12:00",
       "location": null,
       "organizer": "Naveen Jindal School of Management",
       "description": "Kick off the year by investing in yourself. Join us for a virtual MBA information session designed for prospective students interested in applying to the Full-Time MBA and Professional MBA programs. The Full-Time MBA Round 2 deadline is on January 8th, so this is a perfect opportunity to have any last minute questions answered. This is a great opportunity to get your questions answered and learn more about the admissions process, program options and what to expect as a UTD MBA student. Click HERE to register for this Information Session!",
@@ -1790,6 +1772,7 @@
       "title": "MS Supply Chain Management and MS Management Science Info Session",
       "date": "2027-01-06",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": "Naveen Jindal School of Management",
       "description": "Info Session: Let us address your questions about the MS Supply Chain Management and MS Management Science programs, as well as the application process. This FREE virtual Microsoft Teams info session is open to all prospective students, including those nearing completion of their undergraduate degrees. This session will cover application procedures, program curriculum, and various degree requirements. All times are U.S. Central Time. The program also includes a question-and-answer period. You may visit the program webpage for more information: MS SCM: https://om.utdallas.edu/ms-scm/ or email SCM@utdallas.edu MS MSc: https://om.utdallas.edu/ms-management/ or email MSc@utdallas.edu JOIN INFO SESSION HERE: MS SCM and MSc Info Session",
@@ -1801,11 +1784,22 @@
       "title": "You Are Closer to a Master's Degree Than You Think!",
       "date": "2027-01-06",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": null,
       "description": "You may be closer to earning a master's degree at UT Dallas than you think! Join our graduate information session to explore two pathways that could make earning your master's degree easier and faster. Quick Admit: Eligible current and recent UT Dallas undergraduate students may qualify for a simplified graduate application process, including automatic admission or expedited review. Fast-Track: Qualified UT Dallas undergraduate students may begin taking graduate courses before completing their bachelor's degree, potentially earning up to 12 graduate credit hours that count toward both degrees. Explore two STEM-designated master's programs at the Naveen Jindal School of Management: MS in Supply Chain Management MS in Management Science Learn about program requirements, academic opportunities, career preparation, and graduate admission. Who Should Attend? Current UT Dallas undergraduate students, recent graduates, and prospective master's students interested in advancing their education. Cost: Free For upcoming information sessions and details, visit: https://jindal.utdallas.edu/calendar/ms-management-science Questions? Email scm@utdallas.edu.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/you-are-closer-to-a-masters-degree-than-you-think"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-2cvabb51rvftd4n9oooqefmtn6-20270106t210000z",
+      "title": "UREC x BHC Yoga Workshop",
+      "date": "2027-01-06",
+      "time": "15:00",
+      "location": null,
+      "organizer": "BrainHealth Champions",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/2cvabb51rvftd4n9oooqefmtn6_20270106T210000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336765599",
@@ -1834,6 +1828,16 @@
       "description": "Inspired by the 90th anniversary of the New Deal (1933-1943), the exhibition New Deal Texas and the West features federally funded art produced by American artists during the Great Depression (1929-1941) and collected by The Dallas Museum of Art. Focusing especially on New Deal art produced in and about Texas, the exhibition also includes images and objects of scenes and subjects in the Western states of New Mexico and Oklahoma, and work made across the nation in media ranging from murals and prints to sculptures and textiles. This exhibition is organized by The University of Texas at Dallas in collaboration with The Dallas Museum of Art. On view at the Edith and Peter O'Donnell Jr. Athenaeum. Athenaeum hours: 11 a.m. to 5 p.m. Tuesday through Sunday. Free admission. Image: Blanche McVeigh, Men Working on West Lancaster, c. 1933–1934, aquatint, Dallas Museum of Art, gift of the Public Works of Art Project.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6f8p719s00s4hmcvs90t6rtkmp-20270108t003000z",
+      "title": "General Meeting",
+      "date": "2027-01-07",
+      "time": "18:30",
+      "location": null,
+      "organizer": "League of Legends at UTD",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6f8p719s00s4hmcvs90t6rtkmp_20270108T003000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336770720",
@@ -1934,6 +1938,7 @@
       "title": "Mochitsuki",
       "date": "2027-01-10",
       "time": "10:00",
+      "endTime": "12:00",
       "location": "Edith and Peter O’Donnell Jr. Athenaeum, Phase I (APC1), 777 Loop Road SW, Building 1, Richardson, TX 75080",
       "organizer": "Crow Museum of Asian Art",
       "tags": [
@@ -1948,6 +1953,7 @@
       "title": "Mochitsuki",
       "date": "2027-01-10",
       "time": "13:00",
+      "endTime": "15:00",
       "location": "Edith and Peter O’Donnell Jr. Athenaeum, Phase I (APC1), 777 Loop Road SW, Building 1, Richardson, TX 75080",
       "organizer": "Crow Museum of Asian Art",
       "tags": [
@@ -1986,6 +1992,16 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
     },
     {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270112t010000z",
+      "title": "CA General Meeting",
+      "date": "2027-01-11",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270112T010000Z"
+    },
+    {
       "id": "utd-calendar-54744336607874-54744336797348",
       "title": "Airwaves: Communication and Aviation Technology from the Archives",
       "date": "2027-01-12",
@@ -2018,6 +2034,7 @@
       "title": "Spring 2027 New Graduate Student Orientation (In Person)",
       "date": "2027-01-12",
       "time": "10:00",
+      "endTime": "13:00",
       "location": "Texas Instruments Auditorium (ECSS 2.102), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Erik Jonsson School of Engineering and Computer Science",
       "description": "Tuesday, January 12, 2027 10:00–11:30 a.m. – Introduction to the graduate programs, UTD resources, and a welcome from the Department Head11:30 a.m.–12:00 p.m. – In-person course registration and academic advising12:00–1:00 p.m. – Lunch and informal social gathering",
@@ -2029,6 +2046,7 @@
       "title": "JSOM Alumni Dallas, Seattle & San Jose Chapters Launch and Leadership Induction Ceremony",
       "date": "2027-01-12",
       "time": "18:00",
+      "endTime": "20:00",
       "location": null,
       "organizer": "Naveen Jindal School of Management",
       "description": "Join us for the official launch of the JSOM Alumni Dallas, Seattle, and San Jose Chapters and the induction of our newly appointed chapter officers and board members. This special virtual event celebrates alumni leadership, service, and community as we welcome our new chapter leaders and strengthen connections within the JSOM alumni network. Event Highlights: Official launch of the Dallas, Seattle, and San Jose Alumni ChaptersInduction of Chapter Officers and Board MembersRecognition of Alumni LeadershipOpportunities to connect with fellow alumni and university leadershipInduction Ceremony Conducted By: Dr. Hasan Pirkul, Dean, Naveen Jindal School of ManagementDr. Gaurav Shekhar, Associate Dean, Administration, Student Success, and Alumni RelationsEvent Details: Date: Tuesday, January 12, 2027Time: 6:00 PM CSTLocation: Virtual Event (Microsoft Teams)We look forward to celebrating this exciting milestone with our JSOM alumni community! Registration: Click here to register",
@@ -2040,11 +2058,22 @@
       "title": "Online Information Session | Professional Certificate in Mediation and Dispute Resolution",
       "date": "2027-01-12",
       "time": "18:00",
+      "endTime": "19:00",
       "location": null,
       "organizer": "Executive Education",
       "description": "Join us for a one-hour online information session to learn how the Professional Certificate in Mediation and Dispute Resolution can support your professional goals. You’ll meet the program instructor, learn more about the curriculum and learning experience, and have the opportunity to ask questions about the program and application process.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/online-information-session-professional-certificate-in-mediation-and-dispute-resolution-127"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270113t010000z",
+      "title": "CR General Meeting",
+      "date": "2027-01-12",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270113T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336801445",
@@ -2079,6 +2108,7 @@
       "title": "MS Supply Chain Management and MS Management Science Info Session",
       "date": "2027-01-13",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": "Naveen Jindal School of Management",
       "description": "Info Session: Let us address your questions about the MS Supply Chain Management and MS Management Science programs, as well as the application process. This FREE virtual Microsoft Teams info session is open to all prospective students, including those nearing completion of their undergraduate degrees. This session will cover application procedures, program curriculum, and various degree requirements. All times are U.S. Central Time. The program also includes a question-and-answer period. You may visit the program webpage for more information: MS SCM: https://om.utdallas.edu/ms-scm/ or email SCM@utdallas.edu MS MSc: https://om.utdallas.edu/ms-management/ or email MSc@utdallas.edu JOIN INFO SESSION HERE: MS SCM and MSc Info Session",
@@ -2090,6 +2120,7 @@
       "title": "You Are Closer to a Master's Degree Than You Think!",
       "date": "2027-01-13",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": null,
       "description": "You may be closer to earning a master's degree at UT Dallas than you think! Join our graduate information session to explore two pathways that could make earning your master's degree easier and faster. Quick Admit: Eligible current and recent UT Dallas undergraduate students may qualify for a simplified graduate application process, including automatic admission or expedited review. Fast-Track: Qualified UT Dallas undergraduate students may begin taking graduate courses before completing their bachelor's degree, potentially earning up to 12 graduate credit hours that count toward both degrees. Explore two STEM-designated master's programs at the Naveen Jindal School of Management: MS in Supply Chain Management MS in Management Science Learn about program requirements, academic opportunities, career preparation, and graduate admission. Who Should Attend? Current UT Dallas undergraduate students, recent graduates, and prospective master's students interested in advancing their education. Cost: Free For upcoming information sessions and details, visit: https://jindal.utdallas.edu/calendar/ms-management-science Questions? Email scm@utdallas.edu.",
@@ -2101,6 +2132,7 @@
       "title": "Customized Online MBA Webinar",
       "date": "2027-01-13",
       "time": "13:00",
+      "endTime": "14:00",
       "location": null,
       "organizer": "Executive Education",
       "description": "Explore a 100% Online MBA at The University of Texas at Dallas! Register for the event by clicking here👉 Customized Online MBA Information Session Join our upcoming virtual information session to learn more about the Customized Online MBA designed for busy professionals seeking flexibility and impact. Hear directly from the Program Director as she shares how our flexible elective options make this program truly customizable to your career goals. What you’ll gain from the session: Learn how to tailor your MBA to your career goalsGet insights into elective tracks and program structureUnderstand the admissions process and eligibilityParticipate in a live Q&A with the Program DirectorEligibility: A bachelor’s degree and a minimum of three years of professional work experience are required. Register for the event by clicking here👉 Customized Online MBA Information Session",
@@ -2112,6 +2144,7 @@
       "title": "International Student Orientation- Spring 2027",
       "date": "2027-01-13",
       "time": "14:00",
+      "endTime": "19:00",
       "location": "Edith O'Donnell Arts & Technology Building (ATC), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Intercultural Programs",
       "description": "The International Student Orientation is mandatory for 1) F and J Graduate International Students and 2) Exchange Students. New International Students will learn about USA academic culture, health, wellness, and safety, UT Dallas Code of Conduct, payment of tuition and fees, and more. Please consult the International Student Orientation webpage for registration instructions and additional information. Be Globally Engaged! Photo by Monstera Production in Pexels",
@@ -2182,6 +2215,7 @@
       "title": "Comet Women's/Men's Basketball",
       "date": "2027-01-14",
       "time": "17:30",
+      "endTime": "22:30",
       "location": "Activity Center (AB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Intercollegiate Athletics",
       "tags": [
@@ -2254,6 +2288,7 @@
       "title": "F-1 Status Workshop & Immigration Resource Expo",
       "date": "2027-01-15",
       "time": "09:00",
+      "endTime": "12:00",
       "location": "Davidson Auditorium (JSOM 1.118)",
       "organizer": "International Center",
       "description": "Mandatory workshop for all new incoming F-1 status international students to complete DHS immigration reporting requirements. Workshop will be followed by a Resource Expo in the JSOM Atrium, where the ISSO and other offices will provide students information about campus / local resources while studying at UTD. Register at: https://bookings.cloud.microsoft/book/ISSOAdvisingTeam@utdallas.edu/s/9Dt1cDOqPEyTmJYMlDwD6Q2?ismsaljsauthenabled",
@@ -2265,6 +2300,7 @@
       "title": "McDermott Library Tour for New International Students",
       "date": "2027-01-15",
       "time": "10:00",
+      "endTime": "11:00",
       "location": "Eugene McDermott Library (MC), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Intercultural Programs",
       "description": "The Eugene McDermott Library supports students with resources such as interlibrary loans, multimedia services, computing, streaming media, and technology to enhance their academic success at UT Dallas. Join Intercultural Programs (ICP) and UT Dallas Library staff to tour McDermott Library's facilities, learning about its many programs and services. Note: This event is exclusively for new Spring 2027 international students to complements International Student Orientation. Be Globally Engaged!",
@@ -2276,6 +2312,7 @@
       "title": "Learn How to Get a Texas Driver License or Texas ID",
       "date": "2027-01-15",
       "time": "11:30",
+      "endTime": "12:30",
       "location": "SU 2.602 (Galaxy Rooms)",
       "organizer": "Intercultural Programs",
       "description": "Learn the A-B-C process to obtain a Texas Driver License or Texas ID. Texas Department of Public Safety (DPS) officers will present helpful information to international students, sharing requirements, responsibilities, privileges, and safety tips. Packages with resources will be provided. Be Globally Engaged! Image by JayMantri from Pixabay",
@@ -2287,6 +2324,7 @@
       "title": "Luncheon: Health and Wellness for New International Students",
       "date": "2027-01-15",
       "time": "12:30",
+      "endTime": "13:30",
       "location": "SU 2.602 (Galaxy Rooms)",
       "organizer": "Intercultural Programs",
       "description": "Are you a Spring 2027 new international student? Do you have questions and/or doubts about your health or wellness during your academic journey at UT Dallas? This session is for YOU! UT Dallas Student Affairs Officers will explain the basics of staying healthy, including best practices and institutional resources to strengthen your wellness. Free luncheon included Brought to you by Student Health Center, Student Wellness Center, Student Counseling Center, Basic Needs Resource Center, and Intercultural Programs. Note: This event is exclusively for new Spring 2027 international students to complement International Student Orientation. Be Globally Engaged! Photo by cottonbro studio on Pexels.",
@@ -2298,6 +2336,7 @@
       "title": "Office of Information Technology (OIT) Presentation",
       "date": "2027-01-15",
       "time": "13:30",
+      "endTime": "14:30",
       "location": "SU 2.602 (Galaxy Rooms)",
       "organizer": "Intercultural Programs",
       "description": "New to UT Dallas? Join the Office of Information Technology (OIT) to learn about the essential technology resources available to support your academic success. Whether you're a new or returning student, this session is a great opportunity to learn how to navigate UT Dallas technology systems and get your questions answered by OIT staff. Join us to discover the digital resources that will help you stay connected, informed, and successful at UT Dallas. Brought to you by the Office of Intercultural Programs (ICP) and the Office of Information Technology (OIT)",
@@ -2309,6 +2348,7 @@
       "title": "University Recreation Tour for New International Students",
       "date": "2027-01-15",
       "time": "15:00",
+      "endTime": "16:00",
       "location": "Activity Center (AB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Intercultural Programs",
       "tags": [
@@ -2371,6 +2411,7 @@
       "title": "Comet Women's/Men's Basketball",
       "date": "2027-01-16",
       "time": "13:00",
+      "endTime": "18:00",
       "location": "Activity Center (AB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Intercollegiate Athletics",
       "tags": [
@@ -2487,6 +2528,16 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-university-closings-martin-luther-king-day"
     },
     {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270119t010000z",
+      "title": "CA General Meeting",
+      "date": "2027-01-18",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270119T010000Z"
+    },
+    {
       "id": "utd-calendar-54744336607874-54744336825003",
       "title": "Airwaves: Communication and Aviation Technology from the Archives",
       "date": "2027-01-19",
@@ -2559,6 +2610,7 @@
       "title": "Global Family Cafe",
       "date": "2027-01-19",
       "time": "09:30",
+      "endTime": "11:30",
       "location": "SU",
       "organizer": "Intercultural Programs",
       "tags": [
@@ -2568,6 +2620,16 @@
       "description": "Global Family Cafe is a welcoming space for everyone, including F2 and J2 spouses and families of all ages. Join us in a warm, intercultural environment where family members can gather and share their cultures and experiences in conversation. These gatherings are offered weekly only in the fall and spring semesters. Registration is not required. You are welcome to attend anytime! A collaboration between International Christian Fellowship (ICF) and Intercultural Programs (ICP). Be Globally Engaged! Disclaimer: The University of Texas at Dallas Intercultural Programs and International Christian Fellowship will not take custodial responsibility of minors while participating in Global Family Cafe. Custodial responsibility will remain with teachers K-12, parents, legal guardians, and chaperones. Photo by RDNE Stock project | Pexels.com",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/global-family-cafe-2311"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270120t010000z",
+      "title": "CR General Meeting",
+      "date": "2027-01-19",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270120T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336829100",
@@ -2622,6 +2684,7 @@
       "title": "Master of Science in Finance Online Information Session",
       "date": "2027-01-20",
       "time": "11:00",
+      "endTime": "12:00",
       "location": null,
       "organizer": "Naveen Jindal School of Management",
       "description": "Ready to Take Your Future in Finance to the Next Level? Join our upcoming MS in Finance Information Session to get an inside look at our curriculum, program options, admission requirements, application process, and career opportunities. Plus, connect directly with our team during a live Q&A session to get answers to your questions. Explore Our Program: MS in Finance at UT Dallas Questions? Contact us at msfinance@utdallas.edu. Click here to sign up for a session, or access the info session here using Microsoft Teams.",
@@ -2633,6 +2696,7 @@
       "title": "MS Supply Chain Management and MS Management Science Info Session",
       "date": "2027-01-20",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": "Naveen Jindal School of Management",
       "description": "Info Session: Let us address your questions about the MS Supply Chain Management and MS Management Science programs, as well as the application process. This FREE virtual Microsoft Teams info session is open to all prospective students, including those nearing completion of their undergraduate degrees. This session will cover application procedures, program curriculum, and various degree requirements. All times are U.S. Central Time. The program also includes a question-and-answer period. You may visit the program webpage for more information: MS SCM: https://om.utdallas.edu/ms-scm/ or email SCM@utdallas.edu MS MSc: https://om.utdallas.edu/ms-management/ or email MSc@utdallas.edu JOIN INFO SESSION HERE: MS SCM and MSc Info Session",
@@ -2644,6 +2708,7 @@
       "title": "You Are Closer to a Master's Degree Than You Think!",
       "date": "2027-01-20",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": null,
       "description": "You may be closer to earning a master's degree at UT Dallas than you think! Join our graduate information session to explore two pathways that could make earning your master's degree easier and faster. Quick Admit: Eligible current and recent UT Dallas undergraduate students may qualify for a simplified graduate application process, including automatic admission or expedited review. Fast-Track: Qualified UT Dallas undergraduate students may begin taking graduate courses before completing their bachelor's degree, potentially earning up to 12 graduate credit hours that count toward both degrees. Explore two STEM-designated master's programs at the Naveen Jindal School of Management: MS in Supply Chain Management MS in Management Science Learn about program requirements, academic opportunities, career preparation, and graduate admission. Who Should Attend? Current UT Dallas undergraduate students, recent graduates, and prospective master's students interested in advancing their education. Cost: Free For upcoming information sessions and details, visit: https://jindal.utdallas.edu/calendar/ms-management-science Questions? Email scm@utdallas.edu.",
@@ -2655,6 +2720,7 @@
       "title": "Spring Play Auditions: A Midsummer Night’s Dream",
       "date": "2027-01-20",
       "time": "19:00",
+      "endTime": "22:00",
       "location": "University Theatre (TH), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
       "tags": [
@@ -2728,6 +2794,7 @@
       "title": "Clery 101: Understanding Campus Safety, Reporting, & Resources",
       "date": "2027-01-21",
       "time": "11:00",
+      "endTime": "12:00",
       "location": null,
       "organizer": "Office of Institutional Compliance",
       "description": "A safe and informed campus community starts with awareness, communication, and shared responsibility. Join us for Clery 101, an introductory session designed to provide practical information about the Jeanne Clery Campus Safety Act (Clery Act), its role in promoting campus safety, and the resources available to support the UT Dallas community. Participants will learn about Clery Act requirements, the types of crimes and incidents covered by the Clery Act, Campus Security Authority (CSA) responsibilities, reporting options, timely warnings and emergency notifications, and campus resources that support safety, prevention, and awareness. The session will also explore how accurate reporting helps the university identify safety concerns, meet reporting obligations, and provide important information to the campus community. Whether you're new to UT Dallas or looking to refresh your knowledge, this training will provide a strong foundation for understanding Clery requirements, recognizing when and how reporting may be necessary, and accessing available resources with confidence. We hope to see you there. UTD Starts with YOU!",
@@ -2739,6 +2806,7 @@
       "title": "Comet Women's/Men's Basketball",
       "date": "2027-01-21",
       "time": "17:30",
+      "endTime": "22:30",
       "location": "Activity Center (AB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Intercollegiate Athletics",
       "tags": [
@@ -2863,6 +2931,7 @@
       "title": "EMBA Open House",
       "date": "2027-01-23",
       "time": "10:15",
+      "endTime": "13:30",
       "location": "Naveen Jindal School of Management (JSOM), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Executive Education",
       "description": "Join us on campus for a preview day where you’ll connect with our community and experience the learning environment that makes the UT Dallas EMBA distinctive. What to expect: • Program overview + alumni panel • Lunch with current students • Sit in on a live class • Funding your education Q&A Register Now Pursuing an EMBA is a big decision, so you’re welcome to bring someone from your support system who’s part of the conversation. Just add their name to the Open House Guest form so we can prepare. Campus location and parking details will be shared with all registrants prior to the event.",
@@ -2874,6 +2943,7 @@
       "title": "Comet Women's/Men's Basketball",
       "date": "2027-01-23",
       "time": "13:00",
+      "endTime": "18:00",
       "location": "Activity Center (AB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Intercollegiate Athletics",
       "tags": [
@@ -2984,6 +3054,7 @@
       "title": "Conversational English Class and US Culture",
       "date": "2027-01-25",
       "time": "12:00",
+      "endTime": "14:00",
       "location": "SSB 2.400",
       "organizer": "Intercultural Programs",
       "tags": [
@@ -2998,11 +3069,22 @@
       "title": "Science Luncheon Series with Andrew Egale, PhD, The University of Texas at Dallas",
       "date": "2027-01-25",
       "time": "12:00",
+      "endTime": "13:00",
       "location": "Center for Vital Longevity, 1600 Viceroy Drive, Suite 800 Dallas, TX 75235",
       "organizer": "Behavioral and Brain Sciences",
       "description": "Dr. Andrew Eagle, The University of Texas at Dallas, presents An Entorhinal Cortex Circuit in Cocaine Memories. JOIN EVENT All events are streamed via Microsoft Teams. RSVP is only required to reserve lunch, and is due no later than three business days prior to the lecture. Lunch will be provided to a maximum of 30 individuals.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/science-luncheon-series-with-andrew-egale-phd-the-university-of-texas-at-dallas"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270126t010000z",
+      "title": "CA General Meeting",
+      "date": "2027-01-25",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270126T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336858803",
@@ -3107,6 +3189,7 @@
       "title": "Global Family Cafe",
       "date": "2027-01-26",
       "time": "09:30",
+      "endTime": "11:30",
       "location": "SU",
       "organizer": "Intercultural Programs",
       "tags": [
@@ -3122,11 +3205,22 @@
       "title": "EMBA Webinar",
       "date": "2027-01-26",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": "Executive Education",
       "description": "This conversation is designed for candidates considering UTD’s Executive MBA who want honest insight, practical advice, and firsthand perspective. Current students will share what drew them to the program, what has surprised them, what they wish they had known before starting, and how they balance the program with demanding careers. You’ll also have the opportunity to ask candid questions about workload, cohort dynamics, leadership development, executive coaching, and how the program fits into real life, directly from those experiencing it now. Register",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/copy-of-ask-us-anything-a-candid-conversation-with-current-emba-students"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270127t010000z",
+      "title": "CR General Meeting",
+      "date": "2027-01-26",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270127T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336861876",
@@ -3191,6 +3285,7 @@
       "title": "Free STI Screenings",
       "date": "2027-01-27",
       "time": "11:00",
+      "endTime": "15:00",
       "location": "Activity Center (AB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Student Health Center",
       "description": "Sexually transmitted infections (STIs) are common and many have no symptoms. Testing is the only way to know for sure. Dallas County STI Medical Mobile Unit will offer FREE testing for Syphilis, HIV, Chlamydia, Gonorrhea and Trichomoniasis.",
@@ -3202,6 +3297,7 @@
       "title": "MS Supply Chain Management and MS Management Science Info Session",
       "date": "2027-01-27",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": "Naveen Jindal School of Management",
       "description": "Info Session: Let us address your questions about the MS Supply Chain Management and MS Management Science programs, as well as the application process. This FREE virtual Microsoft Teams info session is open to all prospective students, including those nearing completion of their undergraduate degrees. This session will cover application procedures, program curriculum, and various degree requirements. All times are U.S. Central Time. The program also includes a question-and-answer period. You may visit the program webpage for more information: MS SCM: https://om.utdallas.edu/ms-scm/ or email SCM@utdallas.edu MS MSc: https://om.utdallas.edu/ms-management/ or email MSc@utdallas.edu JOIN INFO SESSION HERE: MS SCM and MSc Info Session",
@@ -3213,6 +3309,7 @@
       "title": "You Are Closer to a Master's Degree Than You Think!",
       "date": "2027-01-27",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": null,
       "description": "You may be closer to earning a master's degree at UT Dallas than you think! Join our graduate information session to explore two pathways that could make earning your master's degree easier and faster. Quick Admit: Eligible current and recent UT Dallas undergraduate students may qualify for a simplified graduate application process, including automatic admission or expedited review. Fast-Track: Qualified UT Dallas undergraduate students may begin taking graduate courses before completing their bachelor's degree, potentially earning up to 12 graduate credit hours that count toward both degrees. Explore two STEM-designated master's programs at the Naveen Jindal School of Management: MS in Supply Chain Management MS in Management Science Learn about program requirements, academic opportunities, career preparation, and graduate admission. Who Should Attend? Current UT Dallas undergraduate students, recent graduates, and prospective master's students interested in advancing their education. Cost: Free For upcoming information sessions and details, visit: https://jindal.utdallas.edu/calendar/ms-management-science Questions? Email scm@utdallas.edu.",
@@ -3224,11 +3321,22 @@
       "title": "Customized Online MBA Webinar",
       "date": "2027-01-27",
       "time": "13:00",
+      "endTime": "14:00",
       "location": null,
       "organizer": "Executive Education",
       "description": "Explore a 100% Online MBA at The University of Texas at Dallas! Register for the event by clicking here👉 Customized Online MBA Information Session Join our upcoming virtual information session to learn more about the Customized Online MBA designed for busy professionals seeking flexibility and impact. Hear directly from the Program Director as she shares how our flexible elective options make this program truly customizable to your career goals. What you’ll gain from the session: Learn how to tailor your MBA to your career goalsGet insights into elective tracks and program structureUnderstand the admissions process and eligibilityParticipate in a live Q&A with the Program DirectorEligibility: A bachelor’s degree and a minimum of three years of professional work experience are required. Register for the event by clicking here👉 Customized Online MBA Information Session",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/copy-of-copy-of-customized-online-mba-webinar"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-750j6ga36gsj8b9l6cq30b9k752j2b9o8p33gba470sk4ga674rjah1k70",
+      "title": "Research + Projects Interest Session",
+      "date": "2027-01-27",
+      "time": "19:30",
+      "location": null,
+      "organizer": "Association for Computing Machinery",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/_750j6ga36gsj8b9l6cq30b9k752j2b9o8p33gba470sk4ga674rjah1k70"
     },
     {
       "id": "utd-calendar-54744336607874-54744336863925",
@@ -3273,6 +3381,7 @@
       "title": "Comet Women's/Men's Basketball",
       "date": "2027-01-28",
       "time": "17:30",
+      "endTime": "22:30",
       "location": "Activity Center (AB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Intercollegiate Athletics",
       "tags": [
@@ -3325,6 +3434,7 @@
       "title": "Comet Student Center Dedication Ceremony",
       "date": "2027-01-29",
       "time": "11:00",
+      "endTime": "12:00",
       "location": "Comet Student Center, 800 W Campbell Road",
       "organizer": "Office of Advancement",
       "description": "Opening celebration for the Comet Student Center.",
@@ -3336,6 +3446,7 @@
       "title": "Liberty Bankers Insurance Group -- Actuarial Information Session -- January 29, 2027",
       "date": "2027-01-29",
       "time": "12:30",
+      "endTime": "14:30",
       "location": "JO 3.601 (Erik Jonsson Academic Center)",
       "organizer": "Natural Sciences & Mathematics",
       "description": "Dear Actuarial Students and all interested in Actuarial Science, The UT Dallas Actuarial Program is pleased to host an Actuarial Career Day with Liberty Bankers Insurance Group (LBIG) on Friday, January 29, 2027, from 12:30–2:30 p.m. in JO 3.601, Erik Jonsson Academic Center. Register here: https://forms.gle/Y1VQuCtRzx1aApat7 Registration is free and helps us estimate the number of participants. Refreshments will be provided. This is a great opportunity to: Learn more about LBIG and actuarial career opportunities. Meet and network with practicing actuaries. Ask questions about actuarial careers and recruiting. Introduce yourself to the employer and discuss your actuarial studies and career goals. Please bring your resume and be prepared to talk about your experiences at UT Dallas and your future career plans. We look forward to seeing you there! Kind regards, Natalia Humphreys",
@@ -3385,6 +3496,7 @@
       "title": "Comet Women's/Men's Basketball",
       "date": "2027-01-30",
       "time": "13:00",
+      "endTime": "18:00",
       "location": "Activity Center (AB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Intercollegiate Athletics",
       "tags": [
@@ -3399,6 +3511,7 @@
       "title": "Jonsson School Night at UTD Basketball Games",
       "date": "2027-01-30",
       "time": "13:00",
+      "endTime": "17:00",
       "location": "Activity Center (AB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "Erik Jonsson School of Engineering and Computer Science",
       "description": "Jonsson School faculty, staff, students, and families are invited to the Jonsson School Tailgating Party at HOMEFEST and celebrate the UTD Comets for Homecoming & Family Day! Join us for food, fun, and festivities!",
@@ -3500,6 +3613,7 @@
       "title": "Conversational English Class and US Culture",
       "date": "2027-02-01",
       "time": "12:00",
+      "endTime": "14:00",
       "location": "SSB 2.400",
       "organizer": "Intercultural Programs",
       "tags": [
@@ -3514,11 +3628,22 @@
       "title": "Science Luncheon Series with Leehyun Yoon, PhD, The University of Texas at Dallas",
       "date": "2027-02-01",
       "time": "12:00",
+      "endTime": "13:00",
       "location": "Center for Vital Longevity, 1600 Viceroy Drive, Suite 800 Dallas, TX 75235",
       "organizer": "Behavioral and Brain Sciences",
       "description": "Dr. Leehyun Yoon, The University of Texas at Dallas, presents How Performance Success and Failure Shape the Adolescent Self in Relational Contexts. JOIN EVENT All events are streamed via Microsoft Teams. RSVP is only required to reserve lunch, and is due no later than three business days prior to the lecture. Lunch will be provided to a maximum of 30 individuals.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/copy-of-science-luncheon-series-with-andrew-egale-phd-the-university-of-texas-at-dallas"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270202t010000z",
+      "title": "CA General Meeting",
+      "date": "2027-02-01",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270202T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336887482",
@@ -3563,6 +3688,7 @@
       "title": "Tips for Academic Success for International Graduate Students",
       "date": "2027-02-02",
       "time": "13:00",
+      "endTime": "14:00",
       "location": null,
       "organizer": "Intercultural Programs",
       "description": "Academic culture and classroom expectations can vary greatly around the world. Join Graduate Education and Intercultural Programs on Instagram Live (@UTDICP) for tips from an academic professional on how to succeed in the American classroom. Be Globally Engaged!",
@@ -3574,6 +3700,7 @@
       "title": "Einspruch Lecture: \"The Holocaust as a European Project\"",
       "date": "2027-02-02",
       "time": "17:30",
+      "endTime": "18:45",
       "location": "Davidson-Gundy Alumni Center (DGA), 800 W. Campbell Road, Richardson, Texas 75080-3021",
       "organizer": "The Ackerman Center",
       "tags": [
@@ -3588,11 +3715,32 @@
       "title": "Online Information Session | Advanced Family Mediation Certificate",
       "date": "2027-02-02",
       "time": "18:00",
+      "endTime": "19:00",
       "location": null,
       "organizer": "Executive Education",
       "description": "Join us for a one-hour online information session to learn how the Advanced Family Mediation Certificate can support your professional goals. You’ll meet the program instructor, learn more about the curriculum and learning experience, and have the opportunity to ask questions about the program and application process.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/information-session-advanced-mediation-certificate"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-cg22vgsr57rg67jn428kffkpg8-20270203",
+      "title": "Happy birthday!",
+      "date": "2027-02-02",
+      "time": "18:00",
+      "location": null,
+      "organizer": "BrainHealth Champions",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/cg22vgsr57rg67jn428kffkpg8_20270203"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270203t010000z",
+      "title": "CR General Meeting",
+      "date": "2027-02-02",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270203T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336891579",
@@ -3657,6 +3805,7 @@
       "title": "Career Fair Prep Day",
       "date": "2027-02-03",
       "time": "10:00",
+      "endTime": "15:00",
       "location": "ACB Atrium",
       "organizer": "Basic Needs Resource Center",
       "description": "The University Career Center and the Basic Needs Resource Center invite you to join us as we prepare for the career fairs in the spring 2027 semester! At this event, students can practice their elevator pitch, have their resume reviewed, receive advice on interviews, and plan to make the most out of the upcoming job and internship fairs. Professional attire from Temoc's Closet will be available for students, free-of-charge and free to keep! Free haircuts will also be offered on a first-come, first-served basis. This event is come-and-go. More details to come as we get closer to this event!",
@@ -3668,6 +3817,7 @@
       "title": "MS Supply Chain Management and MS Management Science Info Session",
       "date": "2027-02-03",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": "Naveen Jindal School of Management",
       "description": "Info Session: Let us address your questions about the MS Supply Chain Management and MS Management Science programs, as well as the application process. This FREE virtual Microsoft Teams info session is open to all prospective students, including those nearing completion of their undergraduate degrees. This session will cover application procedures, program curriculum, and various degree requirements. All times are U.S. Central Time. The program also includes a question-and-answer period. You may visit the program webpage for more information: MS SCM: https://om.utdallas.edu/ms-scm/ or email SCM@utdallas.edu MS MSc: https://om.utdallas.edu/ms-management/ or email MSc@utdallas.edu JOIN INFO SESSION HERE: MS SCM and MSc Info Session",
@@ -3679,11 +3829,22 @@
       "title": "You Are Closer to a Master's Degree Than You Think!",
       "date": "2027-02-03",
       "time": "12:00",
+      "endTime": "13:00",
       "location": null,
       "organizer": null,
       "description": "You may be closer to earning a master's degree at UT Dallas than you think! Join our graduate information session to explore two pathways that could make earning your master's degree easier and faster. Quick Admit: Eligible current and recent UT Dallas undergraduate students may qualify for a simplified graduate application process, including automatic admission or expedited review. Fast-Track: Qualified UT Dallas undergraduate students may begin taking graduate courses before completing their bachelor's degree, potentially earning up to 12 graduate credit hours that count toward both degrees. Explore two STEM-designated master's programs at the Naveen Jindal School of Management: MS in Supply Chain Management MS in Management Science Learn about program requirements, academic opportunities, career preparation, and graduate admission. Who Should Attend? Current UT Dallas undergraduate students, recent graduates, and prospective master's students interested in advancing their education. Cost: Free For upcoming information sessions and details, visit: https://jindal.utdallas.edu/calendar/ms-management-science Questions? Email scm@utdallas.edu.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/you-are-closer-to-a-masters-degree-than-you-think"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-2cvabb51rvftd4n9oooqefmtn6-20270203t210000z",
+      "title": "UREC x BHC Yoga Workshop",
+      "date": "2027-02-03",
+      "time": "15:00",
+      "location": null,
+      "organizer": "BrainHealth Champions",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/2cvabb51rvftd4n9oooqefmtn6_20270203T210000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336897724",
@@ -3732,6 +3893,16 @@
       "organizer": "Office of the Registrar",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-signature-required-period-to-withdraw-from-ug-courses-full-term-session"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6f8p719s00s4hmcvs90t6rtkmp-20270205t003000z",
+      "title": "General Meeting",
+      "date": "2027-02-04",
+      "time": "18:30",
+      "location": null,
+      "organizer": "League of Legends at UTD",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6f8p719s00s4hmcvs90t6rtkmp_20270205T003000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336901821",
@@ -3786,6 +3957,7 @@
       "title": "CCF Margaret Tresch Owen Lecture Series with Dr. Ioulia Kovelman",
       "date": "2027-02-05",
       "time": "09:30",
+      "endTime": "10:30",
       "location": "Callier Center Richardson Addition (CRA), 2895 Facilities Way, Richardson, TX 75080",
       "organizer": "Center for Children and Families",
       "description": "The Margaret Tresch Owen Lecture Series is a series of developmental science talks by center-affiliated researchers. All lectures are free and open to the public. “The Reading Brain: Bilingual Learners” Most of the world’s children are growing up learning to speak and to read two or more languages. On the one hand, we often marvel at the ease with which young children learn languages. On the other hand, we worry that speaking multiple languages might delay or otherwise alter the course of “normative” development. In this talk, we will discuss learning and brain evidence on how bilingual children learn to read. The discussion will include a conversation about dyslexia and strategies for improving literacy outcomes in all learners. RSVP to attend here",
@@ -3811,6 +3983,7 @@
       "title": "UTD Student Lunar New Year",
       "date": "2027-02-05",
       "time": "15:00",
+      "endTime": "17:30",
       "location": "Edith and Peter O’Donnell Jr. Athenaeum, Phase I (APC1), 777 Loop Road SW, Building 1, Richardson, TX 75080",
       "organizer": "Crow Museum of Asian Art",
       "tags": [
@@ -3887,6 +4060,7 @@
       "title": "Lunar New Year Festival",
       "date": "2027-02-06",
       "time": "10:00",
+      "endTime": "13:00",
       "location": "Northpark Center, 8687 N Central Expy, Dallas, TX 75225",
       "organizer": "Crow Museum of Asian Art",
       "tags": [
@@ -4011,6 +4185,7 @@
       "title": "Conversational English Class and US Culture",
       "date": "2027-02-08",
       "time": "12:00",
+      "endTime": "14:00",
       "location": "SSB 2.400",
       "organizer": "Intercultural Programs",
       "tags": [
@@ -4025,6 +4200,7 @@
       "title": "Science Luncheon Series with Nora Newcombe, PhD, Temple University",
       "date": "2027-02-08",
       "time": "12:00",
+      "endTime": "13:00",
       "location": "Center for Vital Longevity, 1600 Viceroy Drive, Suite 800 Dallas, TX 75235",
       "organizer": "Behavioral and Brain Sciences",
       "description": "Dr. Nora Newcombe, Temple University, presents What We Learn, What We Know, What We Remember. JOIN EVENT All events are streamed via Microsoft Teams. RSVP is only required to reserve lunch, and is due no later than three business days prior to the lecture. Lunch will be provided to a maximum of 30 individuals.",
@@ -4032,54 +4208,374 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/copy-of-science-luncheon-series-with-leehyun-yoon-phd-the-university-of-texas-at-dallas"
     },
     {
-      "id": "nebula-labs-club-calendar-events-vk3pae-waj7xqypwthxc",
-      "title": "Weekly Group Meetup",
-      "date": "2027-08-27",
-      "time": "16:00",
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270209t010000z",
+      "title": "CA General Meeting",
+      "date": "2027-02-08",
+      "time": "19:00",
       "location": null,
-      "organizer": "Nontraditional Student Organization at UTD",
+      "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/VK3paE_WAj7XqYPWtHXC"
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270209T010000Z"
     },
     {
-      "id": "nebula-labs-club-calendar-events-4haf2jwaz4jijmdaesih",
-      "title": "Weekly Rehearsals 8pm-9:30pm",
-      "date": "2027-09-01",
-      "time": "20:00",
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270210t010000z",
+      "title": "CR General Meeting",
+      "date": "2027-02-09",
+      "time": "19:00",
       "location": null,
-      "organizer": "Melisma Classical Vocal Ensemble",
+      "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/4haF2JwAz4JIJmDAESiH"
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270210T010000Z"
     },
     {
-      "id": "nebula-labs-club-calendar-events-wwjq5slsils0biiqdqbb",
-      "title": "Toy Drive",
-      "date": "2027-10-01",
-      "time": "14:00",
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270216t010000z",
+      "title": "CA General Meeting",
+      "date": "2027-02-15",
+      "time": "19:00",
       "location": null,
-      "organizer": "Criminology Graduate Student Association",
+      "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/WWjQ5slsILS0BiIQDQbB"
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270216T010000Z"
     },
     {
-      "id": "nebula-labs-club-calendar-events-we2uqjfhyzs2gwr2j5dj",
-      "title": "Winter Donation Drive",
-      "date": "2027-11-01",
-      "time": "12:00",
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270217t010000z",
+      "title": "CR General Meeting",
+      "date": "2027-02-16",
+      "time": "19:00",
       "location": null,
-      "organizer": "Chi Alpha Iota Diaternity",
+      "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/WE2uqJfHYzs2GWR2J5dJ"
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270217T010000Z"
     },
     {
-      "id": "nebula-labs-club-calendar-events-rothrgc6o3iafseos4ia",
-      "title": "UTD's Biggest No Code Hackathon",
-      "date": "2027-11-06",
-      "time": "13:00",
+      "id": "nebula-labs-club-calendar-events-n6cedffp5gpjld35t4f78c3qpk",
+      "title": "RoboBoat 2027",
+      "date": "2027-02-17",
+      "time": "18:00",
       "location": null,
-      "organizer": "AI Biz Club",
+      "organizer": "RoboSub",
       "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/RoThrGC6o3iaFSeOs4iA"
+      "sourceUrl": "https://clubs.utdnebula.com/events/n6cedffp5gpjld35t4f78c3qpk"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270223t010000z",
+      "title": "CA General Meeting",
+      "date": "2027-02-22",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270223T010000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270224t010000z",
+      "title": "CR General Meeting",
+      "date": "2027-02-23",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270224T010000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270302t010000z",
+      "title": "CA General Meeting",
+      "date": "2027-03-01",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270302T010000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270303t010000z",
+      "title": "CR General Meeting",
+      "date": "2027-03-02",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270303T010000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-2cvabb51rvftd4n9oooqefmtn6-20270303t210000z",
+      "title": "UREC x BHC Yoga Workshop",
+      "date": "2027-03-03",
+      "time": "15:00",
+      "location": null,
+      "organizer": "BrainHealth Champions",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/2cvabb51rvftd4n9oooqefmtn6_20270303T210000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6f8p719s00s4hmcvs90t6rtkmp-20270305t003000z",
+      "title": "General Meeting",
+      "date": "2027-03-04",
+      "time": "18:30",
+      "location": null,
+      "organizer": "League of Legends at UTD",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6f8p719s00s4hmcvs90t6rtkmp_20270305T003000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-aqpdpq33cryzastevpx",
+      "title": "HackDSC Hackathon",
+      "date": "2027-03-06",
+      "time": "08:00",
+      "location": null,
+      "organizer": "Google Developer Group",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/AQpDPQ33CryZastevPx_"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270309t010000z",
+      "title": "CA General Meeting",
+      "date": "2027-03-08",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270309T010000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270310t010000z",
+      "title": "CR General Meeting",
+      "date": "2027-03-09",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270310T010000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270316t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-03-15",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270316T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270317t000000z",
+      "title": "CR General Meeting",
+      "date": "2027-03-16",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270317T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270323t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-03-22",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270323T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270324t000000z",
+      "title": "CR General Meeting",
+      "date": "2027-03-23",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270324T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270330t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-03-29",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270330T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270331t000000z",
+      "title": "CR General Meeting",
+      "date": "2027-03-30",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270331T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6f8p719s00s4hmcvs90t6rtkmp-20270401t233000z",
+      "title": "General Meeting",
+      "date": "2027-04-01",
+      "time": "18:30",
+      "location": null,
+      "organizer": "League of Legends at UTD",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6f8p719s00s4hmcvs90t6rtkmp_20270401T233000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270406t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-04-05",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270406T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270407t000000z",
+      "title": "CR General Meeting",
+      "date": "2027-04-06",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270407T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-2cvabb51rvftd4n9oooqefmtn6-20270407t200000z",
+      "title": "UREC x BHC Yoga Workshop",
+      "date": "2027-04-07",
+      "time": "15:00",
+      "location": null,
+      "organizer": "BrainHealth Champions",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/2cvabb51rvftd4n9oooqefmtn6_20270407T200000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270413t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-04-12",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270413T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270414t000000z",
+      "title": "CR General Meeting",
+      "date": "2027-04-13",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270414T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270420t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-04-19",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270420T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270421t000000z",
+      "title": "CR General Meeting",
+      "date": "2027-04-20",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270421T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270427t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-04-26",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270427T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270428t000000z",
+      "title": "CR General Meeting",
+      "date": "2027-04-27",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270428T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-60r32dho68o3ab9l8cqjgb9k6l33aba28l1j4b9k8d2jagpi8524cc1m70",
+      "title": "ACM Research S27 Symposium",
+      "date": "2027-04-29",
+      "time": "18:15",
+      "location": null,
+      "organizer": "Association for Computing Machinery",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/_60r32dho68o3ab9l8cqjgb9k6l33aba28l1j4b9k8d2jagpi8524cc1m70"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270504t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-05-03",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270504T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270505t000000z",
+      "title": "CR General Meeting",
+      "date": "2027-05-04",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270505T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-2cvabb51rvftd4n9oooqefmtn6-20270505t200000z",
+      "title": "UREC x BHC Yoga Workshop",
+      "date": "2027-05-05",
+      "time": "15:00",
+      "location": null,
+      "organizer": "BrainHealth Champions",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/2cvabb51rvftd4n9oooqefmtn6_20270505T200000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6f8p719s00s4hmcvs90t6rtkmp-20270506t233000z",
+      "title": "General Meeting",
+      "date": "2027-05-06",
+      "time": "18:30",
+      "location": null,
+      "organizer": "League of Legends at UTD",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6f8p719s00s4hmcvs90t6rtkmp_20270506T233000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270511t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-05-10",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270511T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270512t000000z",
+      "title": "CR General Meeting",
+      "date": "2027-05-11",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270512T000000Z"
     }
   ]
 }
