@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T15:44:48.287Z",
+  "lastUpdated": "2026-12-16T22:51:15.106Z",
   "events": [
     {
       "id": "utd-calendar-54744336607874-54744336644745",
@@ -1350,6 +1350,18 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
     },
     {
+      "id": "utd-calendar-54098053287395-54797940303980",
+      "title": "Blackboard to Canvas: Setting up your Migrated courses",
+      "date": "2027-01-06",
+      "time": "10:00",
+      "endTime": "11:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "Have your Blackboard courses been migrated to Canvas, but you’re not sure where to begin? Join us for a walkthrough designed to help you organize, optimize, and launch your newly converted course with confidence. In this practical session, you will learn how to quickly locate and audit your migrated Blackboard content within your new Canvas course shell, how to transform legacy content areas and folders into structured, student-friendly Canvas Modules, how to verify and adjust imported assessments, due dates, and Gradebook weighting settings, how to clean up broken links, unused files, and formatting quirks using built-in course validation tools, and how to preview your course using Student View to ensure everything is ready for students. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/232115187282946?p=XXwmQW8vtyMBdL9G2M",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/blackboard-to-canvas-setting-up-your-migrated-courses"
+    },
+    {
       "id": "utd-calendar-54426175980921-54426201131735",
       "title": "New Year, New Opportunities: Your Path to a UTD MBA Virtual Info Session",
       "date": "2027-01-06",
@@ -1436,6 +1448,30 @@
       "description": "Inspired by the 90th anniversary of the New Deal (1933-1943), the exhibition New Deal Texas and the West features federally funded art produced by American artists during the Great Depression (1929-1941) and collected by The Dallas Museum of Art. Focusing especially on New Deal art produced in and about Texas, the exhibition also includes images and objects of scenes and subjects in the Western states of New Mexico and Oklahoma, and work made across the nation in media ranging from murals and prints to sculptures and textiles. This exhibition is organized by The University of Texas at Dallas in collaboration with The Dallas Museum of Art. On view at the Edith and Peter O'Donnell Jr. Athenaeum. Athenaeum hours: 11 a.m. to 5 p.m. Tuesday through Sunday. Free admission. Image: Blanche McVeigh, Men Working on West Lancaster, c. 1933–1934, aquatint, Dallas Museum of Art, gift of the Public Works of Art Project.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
+    },
+    {
+      "id": "utd-calendar-54098130615412-54797943952303",
+      "title": "Canvas Training: Content Creation and Course Flow",
+      "date": "2027-01-07",
+      "time": "10:00",
+      "endTime": "11:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "The Rich Content Editor (RCE) and Modules form the foundational framework of course design in Canvas, shaping both how content looks and how students navigate through it. This hands-on workshop introduces instructors to designing visually engaging learning materials and structuring logical learning pathways that guide students seamlessly through the semester. Key topics include Rich Content Editor (RCE), building structured modules, directing student pacing, and best practices for layout consistency to minimize student confusion and cognitive overload. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/215807947949276?p=HuqNox680xFAaH4Ab4",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/canvas-training-content-creation-and-course-flow"
+    },
+    {
+      "id": "utd-calendar-54098272416010-54797946607703",
+      "title": "Canvas Training: Gradebook",
+      "date": "2027-01-07",
+      "time": "13:00",
+      "endTime": "14:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "The Canvas Gradebook offers powerful tools to streamline evaluation, track student progress, and manage course data efficiently. This hands-on session provides an in-depth exploration of core Gradebook features, customizable settings, and advanced grading workflows to save instructors valuable time throughout the semester. Key topics covered include gradebook setup & global settings, customizing views & filters, and grading workflows & communication. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/242056764942349?p=wOcdbzpWbKdzA3uAD8",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/canvas-training-gradebook"
     },
     {
       "id": "nebula-labs-club-calendar-events-6f8p719s00s4hmcvs90t6rtkmp-20270108t003000z",
@@ -1768,6 +1804,18 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
     },
     {
+      "id": "utd-calendar-54098167063107-54797952583899",
+      "title": "Canvas Training: Communication and Discussion",
+      "date": "2027-01-13",
+      "time": "10:00",
+      "endTime": "11:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "Looking to boost student engagement, reduce repetitive inbox questions, and foster a connected class culture? Join us to discover how to use the versatile communication tools built right into Canvas. In this session, you will learn how to keep students informed and on track using strategic Announcements and shared Calendar schedules, how to facilitate meaningful peer-to-peer dialogue and collaboration through structured Discussion Boards, how to connect with students efficiently using the Canvas Inbox without cluttering your personal email, and how to leverage powerful, data-informed Gradebook features like \"Message Students Who...\" to intervene early with struggling learners or acknowledge outstanding work. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/225105554700483?p=7btDDOwX1NPDzFopFY",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/canvas-training-communication-and-discussion"
+    },
+    {
       "id": "utd-calendar-52118180250222-53931930422950",
       "title": "MS Supply Chain Management and MS Management Science Info Session",
       "date": "2027-01-13",
@@ -1878,6 +1926,29 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-last-day-for-regular-registration-full-term-session"
     },
     {
+      "id": "utd-calendar-54098145994633-54797955122537",
+      "title": "Training: Canvas Studio",
+      "date": "2027-01-14",
+      "time": "10:00",
+      "endTime": "11:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "Video is one of the most effective tools for boosting engagement, humanizing online content, and facilitating active learning. This workshop introduces faculty to Canvas Studio, an all-in-one media management platform built directly into your Canvas environment. Studio makes sharing video seamless and accessible while preserving your course file storage limits. Key topics include media Creation & Management, Accessibility & Compliance, integrating videos into Canvas courses, and designing video-based student submissions. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/213725712582822?p=OySoYnBdLVOKdq0lKk",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/training-canvas-studio"
+    },
+    {
+      "id": "utd-calendar-54383998485893-54383998486918",
+      "title": "Eugene McDermott Library Tour",
+      "date": "2027-01-14",
+      "time": "12:00",
+      "location": "Eugene McDermott Library (MC), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "McDermott Library",
+      "description": "Learn more about Eugene McDermott Library! Want to learn more about the library? Join library staff on a 30-40 min. guided tour of the building and learn more about library resources available to you.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/eugene-mcdermott-library-tour-1083"
+    },
+    {
       "id": "utd-calendar-54780235103777-54780235106850",
       "title": "International Peer Support",
       "date": "2027-01-14",
@@ -1888,6 +1959,18 @@
       "description": "Moving to a new country can feel overwhelming. From finding a place to stay and shopping for groceries to navigating campus, our international students are managing so much all at once. But you are not alone on this journey. To help international students transition smoothly to life at UT Dallas, Intercultural Programs (ICP) is hosting International Peer Support Sessions. These sessions offer a relaxed, welcoming space to have informal conversations with our International Peer Advocates - fellow international students at UT Dallas who have navigated the same path. They are here to answer your questions and share their experiences. Sessions take place in the comfortable Intercultural Programs Lounge (SSB 2.4), where light refreshments are available. No appointment or registration is required. Just stop by. Brought to you by Intercultural Programs (ICP). Be Globally Engaged!",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/international-peer-support-8802"
+    },
+    {
+      "id": "utd-calendar-54098219739463-54797958443449",
+      "title": "Canvas Training: New Quizzes (Basic)",
+      "date": "2027-01-14",
+      "time": "13:00",
+      "endTime": "14:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "Transitioning to Canvas New Quizzes or looking to build your first digital assessment? Join us for an essential walkthrough of the core tools and workflows needed to design, deliver, and evaluate student quizzes with confidence. In this introductory session, you will learn how to create assessments and author popular question types like Multiple Choice, Matching, and Fill-in-the-Blank, how to configure essential quiz parameters, including time limits, allowed attempts, and immediate or delayed answer feedback, how to implement student accommodations (such as time-and-a-half or extra attempts) easily using the Moderate settings, and how to review, grade, and leave personalized feedback on student submissions using SpeedGrader. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/277895058483194?p=iNQiJWA7INxZhCojvY",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/canvas-training-new-quizzes-basic"
     },
     {
       "id": "utd-calendar-54674041635251-54674066516978",
@@ -2282,6 +2365,20 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
     },
     {
+      "id": "utd-calendar-54797522902896-54797522903921",
+      "title": "iFriend Registration (Runs Jan 19 - Jan 29)",
+      "date": "2027-01-19",
+      "time": "",
+      "location": null,
+      "organizer": "Intercultural Programs",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "iFriend is a cultural exchange program where you can get involved and make new friends. International and American students are paired or grouped together to make new friends, learn from each other, and take part in cultural activities. Whether you plan to work in or lead multicultural workspaces or even study abroad, the iFriend program is a great place to start! The registration link will be available on January 19. Be Globally Engaged!",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-registration-runs-jan-19-jan-29"
+    },
+    {
       "id": "utd-calendar-54797332936153-54797333002736",
       "title": "Medieval Marvels at McDermott Library",
       "date": "2027-01-19",
@@ -2366,6 +2463,53 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/global-family-cafe-2311"
     },
     {
+      "id": "utd-calendar-54098130615412-54797963651782",
+      "title": "Canvas Training: Content Creation and Course Flow",
+      "date": "2027-01-19",
+      "time": "10:00",
+      "endTime": "11:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "The Rich Content Editor (RCE) and Modules form the foundational framework of course design in Canvas, shaping both how content looks and how students navigate through it. This hands-on workshop introduces instructors to designing visually engaging learning materials and structuring logical learning pathways that guide students seamlessly through the semester. Key topics include Rich Content Editor (RCE), building structured modules, directing student pacing, and best practices for layout consistency to minimize student confusion and cognitive overload. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/215807947949276?p=HuqNox680xFAaH4Ab4",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/canvas-training-content-creation-and-course-flow"
+    },
+    {
+      "id": "utd-calendar-44944193850825-54797679620411",
+      "title": "Info Session: Dean of Grad Edu Dissertation Research",
+      "date": "2027-01-19",
+      "time": "10:00",
+      "endTime": "11:00",
+      "location": null,
+      "organizer": "Graduate Education",
+      "description": "Just as the application opens, learn about the Dean of Graduate Education Dissertation Research Award, its eligibility, deadlines, and get your questions answered. About the award: Funds for up to $5,000 may be requested to support research during the dissertation year. Funds may be requested for equipment, supplies, paying participants, research-related travel, limited support for research assistants, or other related expenses (these funds cannot be used to pay your salary). Awards will be announced in May 2027. Register to get both the recording and the Teams link for this session at https://calendly.com/keithly/dean-of-grad-edu-dissertation-research-award",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/dean_of_grad_edu_dissertation_research_award_qa"
+    },
+    {
+      "id": "utd-calendar-54098197610101-54797966674999",
+      "title": "Canvas Training: Assignments",
+      "date": "2027-01-19",
+      "time": "13:00",
+      "endTime": "14:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "This session dives into the Canvas Assignments tool, demonstrating how to structure varied assessment tasks, establish transparent expectations, and significantly reduce evaluation time. In this workshop, you will learn how to create and organize assignments with flexible submission types, deadlines, and group weighting, how to build clear, transparent Rubrics that simplify grading and communicate expectations directly to students before they submit, how to leverage SpeedGrader markup tools, inline comments, and voice feedback to evaluate student submissions quickly without downloading files, and how to track grading progress and manage submission statuses with minimal administrative overhead. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/221075991456341?p=OxFIha3f2pw25S21SC",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/canvas-training-assignments"
+    },
+    {
+      "id": "utd-calendar-54383998485893-54383998488967",
+      "title": "Eugene McDermott Library Tour",
+      "date": "2027-01-19",
+      "time": "15:00",
+      "location": "Eugene McDermott Library (MC), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "McDermott Library",
+      "description": "Learn more about Eugene McDermott Library! Want to learn more about the library? Join library staff on a 30-40 min. guided tour of the building and learn more about library resources available to you.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/eugene-mcdermott-library-tour-1083"
+    },
+    {
       "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270120t010000z",
       "title": "CR General Meeting",
       "date": "2027-01-19",
@@ -2388,6 +2532,20 @@
       "description": "Airwaves: Communication and Aviation Technology from the Archives How do you know a loved one has landed safely after a flight? Today, a text message or app notification can provide an update in seconds. But before modern communication technologies, pilots, engineers, military personnel, and others relied on flags, pigeons, radio codes, and other methods to exchange information across the skies. Airwaves is the first student-curated exhibition featuring materials from the History of Aviation Archive in Special Collections and Archives. Developed by Dr. Adam Quinn's students in HIST 2330: History of U.S. Technology Since 1865, the exhibit explores how advances in communication technology transformed aviation, from the earliest days of flight to global air travel. Visitors can view archival materials from the History of Aviation Archive on display in the Special Collections exhibit cases in the Nebula Gallery at the Eugene McDermott Library and discover the experiences of the people who helped navigate the early age of flight.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
+    },
+    {
+      "id": "utd-calendar-54797522902896-54797522920306",
+      "title": "iFriend Registration (Runs Jan 19 - Jan 29)",
+      "date": "2027-01-20",
+      "time": "",
+      "location": null,
+      "organizer": "Intercultural Programs",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "iFriend is a cultural exchange program where you can get involved and make new friends. International and American students are paired or grouped together to make new friends, learn from each other, and take part in cultural activities. Whether you plan to work in or lead multicultural workspaces or even study abroad, the iFriend program is a great place to start! The registration link will be available on January 19. Be Globally Engaged!",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-registration-runs-jan-19-jan-29"
     },
     {
       "id": "utd-calendar-54797332936153-54797333004785",
@@ -2436,6 +2594,30 @@
       "organizer": "Office of the Registrar",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-late-registration-full-term-session"
+    },
+    {
+      "id": "utd-calendar-54798044544588-54798052910666",
+      "title": "Canvas Training: Making your course accessible",
+      "date": "2027-01-20",
+      "time": "10:00",
+      "endTime": "11:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "This session demonstrates several strategies to make course contents accessible within Canvas. Participants will learn how to apply the SILT framework and leverage the Canvas Inbuilt Accessibility Checker to create accessible content within pages and modules. We will also demonstrate how to utilize Ally, a third-party tool integrated within Canvas courses, to automatically check course files and get targeted guidance on how to fix potential accessibility issues. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/263018665527153?p=MGUFkt9pHg9DOgsvQ7",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/canvas-training-accessibility"
+    },
+    {
+      "id": "utd-calendar-54797838089810-54797863213637",
+      "title": "Welcome In Wednesdays @ Basic Needs Resource Center",
+      "date": "2027-01-20",
+      "time": "10:00",
+      "endTime": "16:00",
+      "location": "Student Services Building (SSB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "Basic Needs Resource Center",
+      "description": "Welcome In Wednesdays are a weekly event for Comets to visit the Basic Needs Resource Center (BNRC) and learn about our resources and services! Everyone is invited to visit the BNRC lounge to relax, socialize, study, play board games or Nintendo Switch, visit Temoc’s Closet, and learn about the newest office in the Health and Wellness Initiatives in Student Affairs! Stop by each Wednesday from 10 a.m.- 4 p.m. On select Welcome In Wednesdays, the BNRC invites on-campus departments, student organizations, and community partners to host workshops and events to support students' health and wellness. Stay tuned for our spring 2027 calendar! --- For more information about the BNRC, please visit our website and follow us on Instagram @utdbasicneeds. Please reach out to our team via email with any questions at basicneeds@utdallas.edu.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/welcome-in-wednesdays-basic-needs-resource-center-spring-2027"
     },
     {
       "id": "utd-calendar-53612714147034-53612714151137",
@@ -2515,6 +2697,20 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
     },
     {
+      "id": "utd-calendar-54797522902896-54797522932595",
+      "title": "iFriend Registration (Runs Jan 19 - Jan 29)",
+      "date": "2027-01-21",
+      "time": "",
+      "location": null,
+      "organizer": "Intercultural Programs",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "iFriend is a cultural exchange program where you can get involved and make new friends. International and American students are paired or grouped together to make new friends, learn from each other, and take part in cultural activities. Whether you plan to work in or lead multicultural workspaces or even study abroad, the iFriend program is a great place to start! The registration link will be available on January 19. Be Globally Engaged!",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-registration-runs-jan-19-jan-29"
+    },
+    {
       "id": "utd-calendar-54797332936153-54797333007858",
       "title": "Medieval Marvels at McDermott Library",
       "date": "2027-01-21",
@@ -2574,6 +2770,18 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/TechCon-Southwest-2027-Conference"
     },
     {
+      "id": "utd-calendar-54098210175255-54797984533190",
+      "title": "Training: Turnitin Assignments",
+      "date": "2027-01-21",
+      "time": "10:00",
+      "endTime": "11:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "Discover how to uphold academic integrity and enhance your grading workflow using Turnitin, directly embedded within Canvas. This session moves beyond basic plagiarism detection to show you how to use Turnitin as a powerful instructional tool. In this workshop, you will learn how to create and configure Turnitin-enabled assignments directly in Canvas., how to navigate and critically assess Similarity Reports to identify meaningful pattern matches versus standard formatting, and how to utilize the Feedback Studio to provide rich, targeted evaluations using drag-and-drop QuickMarks, rubric grading, and personalized voice comments. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/230945679133999?p=rTVFJmygUJyF1pEJ0z",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/training-turnitin-assignments"
+    },
+    {
       "id": "utd-calendar-53498458457045-53498458458070",
       "title": "Clery 101: Understanding Campus Safety, Reporting, & Resources",
       "date": "2027-01-21",
@@ -2584,6 +2792,29 @@
       "description": "A safe and informed campus community starts with awareness, communication, and shared responsibility. Join us for Clery 101, an introductory session designed to provide practical information about the Jeanne Clery Campus Safety Act (Clery Act), its role in promoting campus safety, and the resources available to support the UT Dallas community. Participants will learn about Clery Act requirements, the types of crimes and incidents covered by the Clery Act, Campus Security Authority (CSA) responsibilities, reporting options, timely warnings and emergency notifications, and campus resources that support safety, prevention, and awareness. The session will also explore how accurate reporting helps the university identify safety concerns, meet reporting obligations, and provide important information to the campus community. Whether you're new to UT Dallas or looking to refresh your knowledge, this training will provide a strong foundation for understanding Clery requirements, recognizing when and how reporting may be necessary, and accessing available resources with confidence. We hope to see you there. UTD Starts with YOU!",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/clery-101-understanding-campus-safety-reporting-resources"
+    },
+    {
+      "id": "utd-calendar-54383998485893-54383998491016",
+      "title": "Eugene McDermott Library Tour",
+      "date": "2027-01-21",
+      "time": "11:00",
+      "location": "Eugene McDermott Library (MC), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "McDermott Library",
+      "description": "Learn more about Eugene McDermott Library! Want to learn more about the library? Join library staff on a 30-40 min. guided tour of the building and learn more about library resources available to you.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/eugene-mcdermott-library-tour-1083"
+    },
+    {
+      "id": "utd-calendar-54098183563274-54797987889537",
+      "title": "Canvas Training: Group Work",
+      "date": "2027-01-21",
+      "time": "13:00",
+      "endTime": "14:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "Looking to incorporate teamwork, peer discussions, and team projects into your Canvas course? Join us to learn how Canvas simplifies the logistics of collaborative learning. In this practical session, you will learn how to build and organize Group Sets with automatic, manual, or student-selected enrollments, how to guide students through their private Group Workspaces for collaborating on documents, pages, and peer discussions, how to design engaging Group Discussions and team-based Assignments, and how to grade team submissions efficiently using SpeedGrader, with the flexibility to grade the entire team together or evaluate students individually. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/244907599655442?p=xttpqo6TtPegNlhWnv",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/canvas-training-group-work"
     },
     {
       "id": "utd-calendar-54474629830257-54474629830258",
@@ -2613,6 +2844,20 @@
       "description": "Airwaves: Communication and Aviation Technology from the Archives How do you know a loved one has landed safely after a flight? Today, a text message or app notification can provide an update in seconds. But before modern communication technologies, pilots, engineers, military personnel, and others relied on flags, pigeons, radio codes, and other methods to exchange information across the skies. Airwaves is the first student-curated exhibition featuring materials from the History of Aviation Archive in Special Collections and Archives. Developed by Dr. Adam Quinn's students in HIST 2330: History of U.S. Technology Since 1865, the exhibit explores how advances in communication technology transformed aviation, from the earliest days of flight to global air travel. Visitors can view archival materials from the History of Aviation Archive on display in the Special Collections exhibit cases in the Nebula Gallery at the Eugene McDermott Library and discover the experiences of the people who helped navigate the early age of flight.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
+    },
+    {
+      "id": "utd-calendar-54797522902896-54797522976628",
+      "title": "iFriend Registration (Runs Jan 19 - Jan 29)",
+      "date": "2027-01-22",
+      "time": "",
+      "location": null,
+      "organizer": "Intercultural Programs",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "iFriend is a cultural exchange program where you can get involved and make new friends. International and American students are paired or grouped together to make new friends, learn from each other, and take part in cultural activities. Whether you plan to work in or lead multicultural workspaces or even study abroad, the iFriend program is a great place to start! The registration link will be available on January 19. Be Globally Engaged!",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-registration-runs-jan-19-jan-29"
     },
     {
       "id": "utd-calendar-54797332936153-54797333011955",
@@ -2691,6 +2936,20 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
     },
     {
+      "id": "utd-calendar-54797522902896-54797522993013",
+      "title": "iFriend Registration (Runs Jan 19 - Jan 29)",
+      "date": "2027-01-23",
+      "time": "",
+      "location": null,
+      "organizer": "Intercultural Programs",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "iFriend is a cultural exchange program where you can get involved and make new friends. International and American students are paired or grouped together to make new friends, learn from each other, and take part in cultural activities. Whether you plan to work in or lead multicultural workspaces or even study abroad, the iFriend program is a great place to start! The registration link will be available on January 19. Be Globally Engaged!",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-registration-runs-jan-19-jan-29"
+    },
+    {
       "id": "utd-calendar-53452646878841-53452647077631",
       "title": "New Deal Texas and the West",
       "date": "2027-01-23",
@@ -2766,6 +3025,20 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
     },
     {
+      "id": "utd-calendar-54797522902896-54797523000182",
+      "title": "iFriend Registration (Runs Jan 19 - Jan 29)",
+      "date": "2027-01-24",
+      "time": "",
+      "location": null,
+      "organizer": "Intercultural Programs",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "iFriend is a cultural exchange program where you can get involved and make new friends. International and American students are paired or grouped together to make new friends, learn from each other, and take part in cultural activities. Whether you plan to work in or lead multicultural workspaces or even study abroad, the iFriend program is a great place to start! The registration link will be available on January 19. Be Globally Engaged!",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-registration-runs-jan-19-jan-29"
+    },
+    {
       "id": "utd-calendar-53452646878841-53452647078656",
       "title": "New Deal Texas and the West",
       "date": "2027-01-24",
@@ -2812,6 +3085,20 @@
       "description": "Airwaves: Communication and Aviation Technology from the Archives How do you know a loved one has landed safely after a flight? Today, a text message or app notification can provide an update in seconds. But before modern communication technologies, pilots, engineers, military personnel, and others relied on flags, pigeons, radio codes, and other methods to exchange information across the skies. Airwaves is the first student-curated exhibition featuring materials from the History of Aviation Archive in Special Collections and Archives. Developed by Dr. Adam Quinn's students in HIST 2330: History of U.S. Technology Since 1865, the exhibit explores how advances in communication technology transformed aviation, from the earliest days of flight to global air travel. Visitors can view archival materials from the History of Aviation Archive on display in the Special Collections exhibit cases in the Nebula Gallery at the Eugene McDermott Library and discover the experiences of the people who helped navigate the early age of flight.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
+    },
+    {
+      "id": "utd-calendar-54797522902896-54797523009399",
+      "title": "iFriend Registration (Runs Jan 19 - Jan 29)",
+      "date": "2027-01-25",
+      "time": "",
+      "location": null,
+      "organizer": "Intercultural Programs",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "iFriend is a cultural exchange program where you can get involved and make new friends. International and American students are paired or grouped together to make new friends, learn from each other, and take part in cultural activities. Whether you plan to work in or lead multicultural workspaces or even study abroad, the iFriend program is a great place to start! The registration link will be available on January 19. Be Globally Engaged!",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-registration-runs-jan-19-jan-29"
     },
     {
       "id": "utd-calendar-54797332936153-54797333015028",
@@ -2889,6 +3176,17 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/science-luncheon-series-with-andrew-egale-phd-the-university-of-texas-at-dallas"
     },
     {
+      "id": "utd-calendar-54383998485893-54383998493065",
+      "title": "Eugene McDermott Library Tour",
+      "date": "2027-01-25",
+      "time": "13:00",
+      "location": "Eugene McDermott Library (MC), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "McDermott Library",
+      "description": "Learn more about Eugene McDermott Library! Want to learn more about the library? Join library staff on a 30-40 min. guided tour of the building and learn more about library resources available to you.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/eugene-mcdermott-library-tour-1083"
+    },
+    {
       "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270126t010000z",
       "title": "CA General Meeting",
       "date": "2027-01-25",
@@ -2911,6 +3209,20 @@
       "description": "Airwaves: Communication and Aviation Technology from the Archives How do you know a loved one has landed safely after a flight? Today, a text message or app notification can provide an update in seconds. But before modern communication technologies, pilots, engineers, military personnel, and others relied on flags, pigeons, radio codes, and other methods to exchange information across the skies. Airwaves is the first student-curated exhibition featuring materials from the History of Aviation Archive in Special Collections and Archives. Developed by Dr. Adam Quinn's students in HIST 2330: History of U.S. Technology Since 1865, the exhibit explores how advances in communication technology transformed aviation, from the earliest days of flight to global air travel. Visitors can view archival materials from the History of Aviation Archive on display in the Special Collections exhibit cases in the Nebula Gallery at the Eugene McDermott Library and discover the experiences of the people who helped navigate the early age of flight.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
+    },
+    {
+      "id": "utd-calendar-54797522902896-54797523018616",
+      "title": "iFriend Registration (Runs Jan 19 - Jan 29)",
+      "date": "2027-01-26",
+      "time": "",
+      "location": null,
+      "organizer": "Intercultural Programs",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "iFriend is a cultural exchange program where you can get involved and make new friends. International and American students are paired or grouped together to make new friends, learn from each other, and take part in cultural activities. Whether you plan to work in or lead multicultural workspaces or even study abroad, the iFriend program is a great place to start! The registration link will be available on January 19. Be Globally Engaged!",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-registration-runs-jan-19-jan-29"
     },
     {
       "id": "utd-calendar-54797332936153-54797333018101",
@@ -3027,6 +3339,18 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/global-family-cafe-2311"
     },
     {
+      "id": "utd-calendar-54797996172742-54798019523366",
+      "title": "Canvas Training: Analytics and Reports",
+      "date": "2027-01-26",
+      "time": "10:00",
+      "endTime": "11:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "This workshop provides an overview on using Canvas LMS analytics and reporting tools to monitor student engagement and measure course effectiveness. Participants will learn how to interpret course-level data, identify at-risk students early, and generate actionable reports to inform instructional adjustments. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/2998037597695690?p=E5UgARkAlH4CNH65rt",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/canvas-analytics-and-reports"
+    },
+    {
       "id": "utd-calendar-53922155131412-53922161715227",
       "title": "EMBA Webinar",
       "date": "2027-01-26",
@@ -3073,6 +3397,20 @@
       "description": "Airwaves: Communication and Aviation Technology from the Archives How do you know a loved one has landed safely after a flight? Today, a text message or app notification can provide an update in seconds. But before modern communication technologies, pilots, engineers, military personnel, and others relied on flags, pigeons, radio codes, and other methods to exchange information across the skies. Airwaves is the first student-curated exhibition featuring materials from the History of Aviation Archive in Special Collections and Archives. Developed by Dr. Adam Quinn's students in HIST 2330: History of U.S. Technology Since 1865, the exhibit explores how advances in communication technology transformed aviation, from the earliest days of flight to global air travel. Visitors can view archival materials from the History of Aviation Archive on display in the Special Collections exhibit cases in the Nebula Gallery at the Eugene McDermott Library and discover the experiences of the people who helped navigate the early age of flight.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
+    },
+    {
+      "id": "utd-calendar-54797522902896-54797523023737",
+      "title": "iFriend Registration (Runs Jan 19 - Jan 29)",
+      "date": "2027-01-27",
+      "time": "",
+      "location": null,
+      "organizer": "Intercultural Programs",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "iFriend is a cultural exchange program where you can get involved and make new friends. International and American students are paired or grouped together to make new friends, learn from each other, and take part in cultural activities. Whether you plan to work in or lead multicultural workspaces or even study abroad, the iFriend program is a great place to start! The registration link will be available on January 19. Be Globally Engaged!",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-registration-runs-jan-19-jan-29"
     },
     {
       "id": "utd-calendar-54797332936153-54797333021174",
@@ -3131,6 +3469,18 @@
       "organizer": "Office of the Registrar",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-doctoral-deadline"
+    },
+    {
+      "id": "utd-calendar-54797838089810-54797863248454",
+      "title": "Welcome In Wednesdays @ Basic Needs Resource Center",
+      "date": "2027-01-27",
+      "time": "10:00",
+      "endTime": "16:00",
+      "location": "Student Services Building (SSB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "Basic Needs Resource Center",
+      "description": "Welcome In Wednesdays are a weekly event for Comets to visit the Basic Needs Resource Center (BNRC) and learn about our resources and services! Everyone is invited to visit the BNRC lounge to relax, socialize, study, play board games or Nintendo Switch, visit Temoc’s Closet, and learn about the newest office in the Health and Wellness Initiatives in Student Affairs! Stop by each Wednesday from 10 a.m.- 4 p.m. On select Welcome In Wednesdays, the BNRC invites on-campus departments, student organizations, and community partners to host workshops and events to support students' health and wellness. Stay tuned for our spring 2027 calendar! --- For more information about the BNRC, please visit our website and follow us on Instagram @utdbasicneeds. Please reach out to our team via email with any questions at basicneeds@utdallas.edu.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/welcome-in-wednesdays-basic-needs-resource-center-spring-2027"
     },
     {
       "id": "utd-calendar-53136426014061-53136426017137",
@@ -3193,6 +3543,17 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/copy-of-copy-of-customized-online-mba-webinar"
     },
     {
+      "id": "utd-calendar-54383998485893-54383998496138",
+      "title": "Eugene McDermott Library Tour",
+      "date": "2027-01-27",
+      "time": "14:00",
+      "location": "Eugene McDermott Library (MC), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "McDermott Library",
+      "description": "Learn more about Eugene McDermott Library! Want to learn more about the library? Join library staff on a 30-40 min. guided tour of the building and learn more about library resources available to you.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/eugene-mcdermott-library-tour-1083"
+    },
+    {
       "id": "nebula-labs-club-calendar-events-750j6ga36gsj8b9l6cq30b9k752j2b9o8p33gba470sk4ga674rjah1k70",
       "title": "Research + Projects Interest Session",
       "date": "2027-01-27",
@@ -3215,6 +3576,20 @@
       "description": "Airwaves: Communication and Aviation Technology from the Archives How do you know a loved one has landed safely after a flight? Today, a text message or app notification can provide an update in seconds. But before modern communication technologies, pilots, engineers, military personnel, and others relied on flags, pigeons, radio codes, and other methods to exchange information across the skies. Airwaves is the first student-curated exhibition featuring materials from the History of Aviation Archive in Special Collections and Archives. Developed by Dr. Adam Quinn's students in HIST 2330: History of U.S. Technology Since 1865, the exhibit explores how advances in communication technology transformed aviation, from the earliest days of flight to global air travel. Visitors can view archival materials from the History of Aviation Archive on display in the Special Collections exhibit cases in the Nebula Gallery at the Eugene McDermott Library and discover the experiences of the people who helped navigate the early age of flight.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
+    },
+    {
+      "id": "utd-calendar-54797522902896-54797523029882",
+      "title": "iFriend Registration (Runs Jan 19 - Jan 29)",
+      "date": "2027-01-28",
+      "time": "",
+      "location": null,
+      "organizer": "Intercultural Programs",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "iFriend is a cultural exchange program where you can get involved and make new friends. International and American students are paired or grouped together to make new friends, learn from each other, and take part in cultural activities. Whether you plan to work in or lead multicultural workspaces or even study abroad, the iFriend program is a great place to start! The registration link will be available on January 19. Be Globally Engaged!",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-registration-runs-jan-19-jan-29"
     },
     {
       "id": "utd-calendar-54797332936153-54797333025271",
@@ -3255,6 +3630,18 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-signature-required-period-to-withdraw-from-ug-courses-1st-8-week-session"
     },
     {
+      "id": "utd-calendar-54098272416010-54797992835364",
+      "title": "Canvas Training: Gradebook",
+      "date": "2027-01-28",
+      "time": "10:00",
+      "endTime": "11:00",
+      "location": null,
+      "organizer": "Center for Digital Learning",
+      "description": "The Canvas Gradebook offers powerful tools to streamline evaluation, track student progress, and manage course data efficiently. This hands-on session provides an in-depth exploration of core Gradebook features, customizable settings, and advanced grading workflows to save instructors valuable time throughout the semester. Key topics covered include gradebook setup & global settings, customizing views & filters, and grading workflows & communication. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/242056764942349?p=wOcdbzpWbKdzA3uAD8",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/canvas-training-gradebook"
+    },
+    {
       "id": "utd-calendar-54780504763469-54780504767566",
       "title": "Watering Hole: Unseen Histories: Art, Memory, and Ways of Knowing",
       "date": "2027-01-28",
@@ -3268,6 +3655,21 @@
       "description": "Exploring How Art Reveals, Preserves, and Reimagines Cultural Knowledge, Memory, and Histories Join the UT Dallas ArtSciLab and the Crow Museum of Asian Art for Unseen Histories: Art, Memory, and Ways of Knowing, an interdisciplinary Watering Hole Seminar exploring the powerful role of art in preserving cultural memory, uncovering overlooked histories, and connecting generations through artistic expression. Building on the annual collaboration between ArtSciLab and the Crow Museum, this year's program draws inspiration from two exhibitions: Unseen Worlds: Southeast Asian Textiles from the Spancake Collection and The Hedge of Halomancy. Through textiles, material culture, historical research, and contemporary artistic interpretation, these exhibitions invite audiences to consider how cultural knowledge is preserved, transmitted, and reimagined across time and geography. The event begins with guided exhibition tours led by UT Dallas students, offering participants an opportunity to explore the artistic, historical, and cultural narratives presented in both exhibitions. Following the tours, attendees will experience a special recorded presentation by Dr. Rafia Tahir, a Lahore-based art historian and educator, exploring Pakistan's ancient Gandharan Buddhist heritage, its distinctive artistic traditions, and the representation of textiles and drapery in Gandharan sculpture. Her presentation will highlight connections between South Asian Buddhist artistic traditions, cultural exchange, and the broader themes of memory and material culture explored in the museum's exhibitions. The program will continue with an engaging Watering Hole-style panel discussion featuring UT Dallas students and moderated by Omer Ahmed, a South Asian singer and UT Dallas alumnus. Bringing together perspectives from art, history, culture, and interdisciplinary scholarship, the conversation will explore how artistic traditions preserve cultural knowledge, how overlooked histories can be rediscovered, and how contemporary interpretations create new connections between the past and present. Students, faculty, artists, scholars, and community members are invited to participate in this exploration of art, identity, memory, and the many ways we understand and preserve cultural histories. Networking, pizza, and refreshments following the program RSVP UT Dallas Campus 777 Loop Rd SW Richardson, TX 75080",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/watering-hole-unseen-histories-art-memory-and-ways-of-knowing"
+    },
+    {
+      "id": "utd-calendar-54799343372457-54799343373482",
+      "title": "Graphic Narratives of Survival: Using Art and Literature to Teach about the Holocaust",
+      "date": "2027-01-28",
+      "time": "17:00",
+      "endTime": "18:30",
+      "location": null,
+      "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "Register for an engaging, survivor–centered workshop exploring how graphic narratives and survivor testimony can deepen Holocaust and antisemitism education. This free virtual educator workshop is presented jointly by The Ackerman Center for Holocaust Studies at The University of Texas at Dallas and Survivor–Centred Visual Narratives. Workshop Instructors: Dr. Mark Celinscak, Director of the Ackerman Center for Holocaust Studies and Leah and Paul Lewis Chair of Holocaust Studies at The University of Texas at Dallas. Dr. Andrea Webb, Professor of Teaching and Interim Department Head in the Department of Curriculum & Pedagogy at the University of British Columbia in Vancouver, and Project Co–Director of Survivor–Centred Visual Narratives. About the Workshop: Through arts–based activities and humanities–focused teaching approaches, participants will engage with Two Roses: A Story of Deception and Determination in Nazi Germany and A Kind of Resistance, discover ready–to–use educational resources, and explore connections to historical thinking, human rights, global citizenship, and 21st–century learning while building confidence in tecahing this complex history.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/graphic-narratives-of-survival-using-art-and-literature-to-teach-about-the-holocaust"
     },
     {
       "id": "utd-calendar-54474655353888-54474655354913",
@@ -3297,6 +3699,20 @@
       "description": "Airwaves: Communication and Aviation Technology from the Archives How do you know a loved one has landed safely after a flight? Today, a text message or app notification can provide an update in seconds. But before modern communication technologies, pilots, engineers, military personnel, and others relied on flags, pigeons, radio codes, and other methods to exchange information across the skies. Airwaves is the first student-curated exhibition featuring materials from the History of Aviation Archive in Special Collections and Archives. Developed by Dr. Adam Quinn's students in HIST 2330: History of U.S. Technology Since 1865, the exhibit explores how advances in communication technology transformed aviation, from the earliest days of flight to global air travel. Visitors can view archival materials from the History of Aviation Archive on display in the Special Collections exhibit cases in the Nebula Gallery at the Eugene McDermott Library and discover the experiences of the people who helped navigate the early age of flight.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
+    },
+    {
+      "id": "utd-calendar-54797522902896-54797523036027",
+      "title": "iFriend Registration (Runs Jan 19 - Jan 29)",
+      "date": "2027-01-29",
+      "time": "",
+      "location": null,
+      "organizer": "Intercultural Programs",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "iFriend is a cultural exchange program where you can get involved and make new friends. International and American students are paired or grouped together to make new friends, learn from each other, and take part in cultural activities. Whether you plan to work in or lead multicultural workspaces or even study abroad, the iFriend program is a great place to start! The registration link will be available on January 19. Be Globally Engaged!",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-registration-runs-jan-19-jan-29"
     },
     {
       "id": "utd-calendar-54797332936153-54797333027320",
@@ -3335,6 +3751,18 @@
       "organizer": "Office of the Registrar",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-signature-required-period-to-withdraw-from-ug-courses-1st-8-week-session"
+    },
+    {
+      "id": "utd-calendar-54797737521637-54797737521638",
+      "title": "OSIM Research Seminar Series - Dr. Gurneeta Singh",
+      "date": "2027-01-29",
+      "time": "10:00",
+      "endTime": "11:30",
+      "location": "Naveen Jindal School of Management (JSOM), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": null,
+      "description": "OSIM Research Seminar Series lecture by Dr. Gurneeta Singh",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/osim-research-seminar-series-dr-gurneeta-singh"
     },
     {
       "id": "utd-calendar-54543099170137-54543099171162",
@@ -3643,6 +4071,17 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/msbaai-flex-information-session-for-prospective-students-9785"
     },
     {
+      "id": "utd-calendar-54383998485893-54383998498187",
+      "title": "Eugene McDermott Library Tour",
+      "date": "2027-02-02",
+      "time": "12:00",
+      "location": "Eugene McDermott Library (MC), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "McDermott Library",
+      "description": "Learn more about Eugene McDermott Library! Want to learn more about the library? Join library staff on a 30-40 min. guided tour of the building and learn more about library resources available to you.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/eugene-mcdermott-library-tour-1083"
+    },
+    {
       "id": "utd-calendar-50605698757868-54789253798124",
       "title": "MS in International Management Information Session",
       "date": "2027-02-02",
@@ -3797,6 +4236,18 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/career-fair-prep-day-spring-2027"
     },
     {
+      "id": "utd-calendar-54797838089810-54797863340615",
+      "title": "Welcome In Wednesdays @ Basic Needs Resource Center",
+      "date": "2027-02-03",
+      "time": "10:00",
+      "endTime": "16:00",
+      "location": "Student Services Building (SSB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "Basic Needs Resource Center",
+      "description": "Welcome In Wednesdays are a weekly event for Comets to visit the Basic Needs Resource Center (BNRC) and learn about our resources and services! Everyone is invited to visit the BNRC lounge to relax, socialize, study, play board games or Nintendo Switch, visit Temoc’s Closet, and learn about the newest office in the Health and Wellness Initiatives in Student Affairs! Stop by each Wednesday from 10 a.m.- 4 p.m. On select Welcome In Wednesdays, the BNRC invites on-campus departments, student organizations, and community partners to host workshops and events to support students' health and wellness. Stay tuned for our spring 2027 calendar! --- For more information about the BNRC, please visit our website and follow us on Instagram @utdbasicneeds. Please reach out to our team via email with any questions at basicneeds@utdallas.edu.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/welcome-in-wednesdays-basic-needs-resource-center-spring-2027"
+    },
+    {
       "id": "utd-calendar-52118180250222-54120230341579",
       "title": "MS Supply Chain Management and MS Management Science Info Session",
       "date": "2027-02-03",
@@ -3819,6 +4270,17 @@
       "description": "You may be closer to earning a master's degree at UT Dallas than you think! Join our graduate information session to explore two pathways that could make earning your master's degree easier and faster. Quick Admit: Eligible current and recent UT Dallas undergraduate students may qualify for a simplified graduate application process, including automatic admission or expedited review. Fast-Track: Qualified UT Dallas undergraduate students may begin taking graduate courses before completing their bachelor's degree, potentially earning up to 12 graduate credit hours that count toward both degrees. Explore two STEM-designated master's programs at the Naveen Jindal School of Management: MS in Supply Chain Management MS in Management Science Learn about program requirements, academic opportunities, career preparation, and graduate admission. Who Should Attend? Current UT Dallas undergraduate students, recent graduates, and prospective master's students interested in advancing their education. Cost: Free For upcoming information sessions and details, visit: https://jindal.utdallas.edu/calendar/ms-management-science Questions? Email scm@utdallas.edu.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/you-are-closer-to-a-masters-degree-than-you-think"
+    },
+    {
+      "id": "utd-calendar-54383998485893-54383998500236",
+      "title": "Eugene McDermott Library Tour",
+      "date": "2027-02-03",
+      "time": "13:00",
+      "location": "Eugene McDermott Library (MC), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "McDermott Library",
+      "description": "Learn more about Eugene McDermott Library! Want to learn more about the library? Join library staff on a 30-40 min. guided tour of the building and learn more about library resources available to you.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/eugene-mcdermott-library-tour-1083"
     },
     {
       "id": "nebula-labs-club-calendar-events-2cvabb51rvftd4n9oooqefmtn6-20270203t210000z",
@@ -4001,6 +4463,20 @@
       "description": "First Year graduate students in the Art History MA program will give short talks about objects in the DMA collections. This event is in-person only.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/eodiah-gallery-talks-at-the-dma"
+    },
+    {
+      "id": "utd-calendar-54799778751019-54799778752044",
+      "title": "Chopin in Vienna",
+      "date": "2027-02-05",
+      "time": "14:00",
+      "location": "Jonsson Performance Hall (JO 2.604), Jonsson Performance Hall is on the north mall inside Erik Jonsson Academic Center (JO) in room number JO 2.604.",
+      "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "Concert pianist Mila Wu presents a solo recital with commentary exploring Chopin’s 10 months in Vienna, where high hopes, homesickness and Poland’s unfolding fate found expression in some of his most remarkable early masterpieces.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/chopin-in-vienna"
     },
     {
       "id": "utd-calendar-54657414070292-54657414071317",
@@ -4246,6 +4722,17 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/copy-of-science-luncheon-series-with-leehyun-yoon-phd-the-university-of-texas-at-dallas"
     },
     {
+      "id": "utd-calendar-54383998485893-54383998502285",
+      "title": "Eugene McDermott Library Tour",
+      "date": "2027-02-08",
+      "time": "15:00",
+      "location": "Eugene McDermott Library (MC), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "McDermott Library",
+      "description": "Learn more about Eugene McDermott Library! Want to learn more about the library? Join library staff on a 30-40 min. guided tour of the building and learn more about library resources available to you.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/eugene-mcdermott-library-tour-1083"
+    },
+    {
       "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270209t010000z",
       "title": "CA General Meeting",
       "date": "2027-02-08",
@@ -4455,6 +4942,18 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/ms-in-international-management-studies-information-session"
     },
     {
+      "id": "utd-calendar-54797838089810-54797863400008",
+      "title": "Welcome In Wednesdays @ Basic Needs Resource Center",
+      "date": "2027-02-10",
+      "time": "10:00",
+      "endTime": "16:00",
+      "location": "Student Services Building (SSB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "Basic Needs Resource Center",
+      "description": "Welcome In Wednesdays are a weekly event for Comets to visit the Basic Needs Resource Center (BNRC) and learn about our resources and services! Everyone is invited to visit the BNRC lounge to relax, socialize, study, play board games or Nintendo Switch, visit Temoc’s Closet, and learn about the newest office in the Health and Wellness Initiatives in Student Affairs! Stop by each Wednesday from 10 a.m.- 4 p.m. On select Welcome In Wednesdays, the BNRC invites on-campus departments, student organizations, and community partners to host workshops and events to support students' health and wellness. Stay tuned for our spring 2027 calendar! --- For more information about the BNRC, please visit our website and follow us on Instagram @utdbasicneeds. Please reach out to our team via email with any questions at basicneeds@utdallas.edu.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/welcome-in-wednesdays-basic-needs-resource-center-spring-2027"
+    },
+    {
       "id": "utd-calendar-53612714147034-53612714152162",
       "title": "Master of Science in Finance Online Information Session",
       "date": "2027-02-10",
@@ -4465,6 +4964,18 @@
       "description": "Ready to Take Your Future in Finance to the Next Level? Join our upcoming MS in Finance Information Session to get an inside look at our curriculum, program options, admission requirements, application process, and career opportunities. Plus, connect directly with our team during a live Q&A session to get answers to your questions. Explore Our Program: MS in Finance at UT Dallas Questions? Contact us at msfinance@utdallas.edu. Click here to sign up for a session, or access the info session here using Microsoft Teams.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/master-of-science-in-finance-online-information-session-2030"
+    },
+    {
+      "id": "utd-calendar-54799462631960-54799462632985",
+      "title": "MSBA&AI Flex Internship Panel",
+      "date": "2027-02-10",
+      "time": "11:30",
+      "endTime": "12:30",
+      "location": "Naveen Jindal School of Management (JSOM), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "Naveen Jindal School of Management",
+      "description": "Take the next step in your professional journey with insights from those who have experienced it firsthand! Join us for an engaging Internship Panel featuring current interns from the MSBA&AI Flex Program. Panelists will share their experiences navigating the internship search, application process, and transition into the professional world, along with practical advice and lessons learned throughout their journeys. Whether you're actively applying or preparing for future opportunities, this panel is designed to help you approach your internship journey with greater clarity and confidence.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/msbaai-flex-internship-panel-8268"
     },
     {
       "id": "utd-calendar-52118180250222-53931930431146",
@@ -4513,6 +5024,21 @@
       "description": "Explore a 100% Online MBA at The University of Texas at Dallas! Register for the event by clicking here👉 Customized Online MBA Information Session Join our upcoming virtual information session to learn more about the Customized Online MBA designed for busy professionals seeking flexibility and impact. Hear directly from the Program Director as she shares how our flexible elective options make this program truly customizable to your career goals. What you’ll gain from the session: Learn how to tailor your MBA to your career goalsGet insights into elective tracks and program structureUnderstand the admissions process and eligibilityParticipate in a live Q&A with the Program DirectorEligibility: A bachelor’s degree and a minimum of three years of professional work experience are required. Register for the event by clicking here👉 Customized Online MBA Information Session",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/copy-of-customized-online-mba-webinar-6322"
+    },
+    {
+      "id": "utd-calendar-54797600874836-54797600875861",
+      "title": "iFriend Kick-Off & Welcome Party (iFriends Only)",
+      "date": "2027-02-10",
+      "time": "15:00",
+      "endTime": "17:00",
+      "location": "SU 2.602 (Galaxy Rooms)",
+      "organizer": "Intercultural Programs",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "The Intercultural Programs Team welcomes the Spring 2027 iFriend group! Meet your iFriend(s), introduce yourself, and laugh with us. Please note that this is an exclusive event for iFriends ONLY and it requires registration. The registration link will be provided shortly! Be Globally Engaged!",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-kick-off-welcome-party-ifriends-only-2356"
     },
     {
       "id": "utd-calendar-54744336607874-54744336927427",
@@ -4601,6 +5127,17 @@
       "description": "Celebrate Valentine's Day with a lunch-hour program of songs filled with love, laughter and longing, featuring favorites from across genres including classical voice, contemporary musical theater and jazz standards arranged for voice and harp.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/valentines-day-concert"
+    },
+    {
+      "id": "utd-calendar-54383998485893-54383998504334",
+      "title": "Eugene McDermott Library Tour",
+      "date": "2027-02-11",
+      "time": "14:00",
+      "location": "Eugene McDermott Library (MC), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "McDermott Library",
+      "description": "Learn more about Eugene McDermott Library! Want to learn more about the library? Join library staff on a 30-40 min. guided tour of the building and learn more about library resources available to you.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/eugene-mcdermott-library-tour-1083"
     },
     {
       "id": "utd-calendar-54657261388572-54657261389597",
