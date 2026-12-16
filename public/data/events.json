@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T08:11:31.875Z",
+  "lastUpdated": "2026-12-16T04:02:02.647Z",
   "events": [
     {
       "id": "utd-calendar-54744336607874-54744336640648",
@@ -173,16 +173,6 @@
       "description": "Faculty and staff are invited to attend the annual Holiday Reception to enjoy good food, music, and socializing.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/holiday-reception"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20261216t010000z",
-      "title": "CR General Meeting",
-      "date": "2026-12-15",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20261216T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336644745",
@@ -1793,6 +1783,18 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/international-peer-support-8802"
     },
     {
+      "id": "utd-calendar-54674041635251-54674066516978",
+      "title": "UT System Webinar Series 2026-2027",
+      "date": "2027-01-14",
+      "time": "13:00",
+      "endTime": "14:00",
+      "location": null,
+      "organizer": "Center for Teaching and Learning",
+      "description": "UT System Webinar Series 2026-2027: Assessment, Reimagined: Learning Beyond the AI Answer Thursday, January 14, 1 to 2 pm: Learning by Teaching: Content Co-creation as a Constructive Learning Strategy for Greater Engagement AI challenges us to rethink what truly demonstrates learning. With generative AI making it easy for learners to disengage, this session, led by Richard Dunks, Graduate Student at the University of Texas at Dallas, will explore bringing students in as co-creators of course content alongside the instructor. Grounded in constructivist learning, content co-creation turns students from passive recipients into active creators, an approach linked to higher academic achievement. Attendees will get a summary of key research, lessons learned from a recent online undergraduate course, and preliminary evaluation findings to help them design their own strategies for engaging and motivating learners. You must register to attend meeting held via Zoom. Register once for the entire series. Sessions are offered the second Thursday of the month, from 1:00 pm to 2:00 pm via Zoom. View schedule below: 2/11/2027 – Human(e) Learning in Digital Spaces3/11/2027 – Igniting Curiosity: Assessing Learning for a Lifetime4/8/2027 – Beyond the AI Answer: Designing Assessment with StudentsParticipating in this session may fulfill part of the requirements for the CTL Teaching Certificate program.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/copy-of-ut-system-webinar-series-2026-2027-3146"
+    },
+    {
       "id": "utd-calendar-54558292352480-54558375579097",
       "title": "Scholars and Sips",
       "date": "2027-01-14",
@@ -2671,7 +2673,7 @@
     },
     {
       "id": "utd-calendar-54302545676363-54302545680460",
-      "title": "Science Luncheon Series with Andrew Egale, PhD, The University of Texas at Dallas",
+      "title": "Science Luncheon Series with Andrew Eagle, PhD, The University of Texas at Dallas",
       "date": "2027-01-25",
       "time": "12:00",
       "endTime": "13:00",
@@ -3340,6 +3342,17 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/msbaai-flex-information-session-for-prospective-students-9785"
     },
     {
+      "id": "utd-calendar-50605698757868-54789253798124",
+      "title": "MS in International Management Information Session",
+      "date": "2027-02-02",
+      "time": "12:00",
+      "location": null,
+      "organizer": "Naveen Jindal School of Management",
+      "description": "Would you like to know more about our Master of Science in International Management program? Please join our program during these live, virtual sessions to learn about what these programs at UTD have to offer you, and to get your questions answered! Every First and Third Tuesday of the Month at 12PM CT. Every Second and Fourth Wednesday of the Month at 8:30AM CT. REGISTER HERE: https://forms.cloud.microsoft/r/kruGeeiYA7 Access the info session here using Microsoft Teams. SP27 Dates: Tuesday, 2/2 @ 12PM Wednesday, 2/10 @ 8:30AM Tuesday, 2/16 @ 12PM Wednesday, 2/24 @ 8:30AM Tuesday, 3/2 @ 12PM Wednesday, 3/10 @ 8:30AM Wednesday, 3/24 @ 8:30AM Tuesday, 4/6 @ 12PM Wednesday, 4/14 @ 8:30AM Tuesday, 4/20 @ 12PM Wednesday, 4/28 @ 8:30AM Tuesday, 5/4 @ 12PM Do you have a question that you need answered before the next information session? Email our program support team anytime! MS IMS questions can be sent to MSInternational@utdallas.edu",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ms-in-international-management-studies-information-session"
+    },
+    {
       "id": "utd-calendar-54656581696398-54656581697423",
       "title": "Tips for Academic Success for International Graduate Students",
       "date": "2027-02-02",
@@ -3549,6 +3562,18 @@
       "organizer": "Office of the Registrar",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-signature-required-period-to-withdraw-from-ug-courses-full-term-session"
+    },
+    {
+      "id": "utd-calendar-54789037663484-54789049144835",
+      "title": "Connect with the MSITM Program Director - Get to Know ITM",
+      "date": "2027-02-04",
+      "time": "08:30",
+      "endTime": "10:00",
+      "location": null,
+      "organizer": "Naveen Jindal School of Management",
+      "description": "Join us to learn more about the registration process, available classes, prerequisites, submitting official documents, internships, and more. You'll also have an opportunity to meet the program director, Michelle Bellamy, and ask questions. Click here to register A confirmation email will be sent to you with the link to the MS Teams event. We look forward to you joining us for this online session.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/copy-of-connect-with-the-msitm-program-director-1245"
     },
     {
       "id": "nebula-labs-club-calendar-events-6f8p719s00s4hmcvs90t6rtkmp-20270205t003000z",
@@ -4032,6 +4057,17 @@
       "organizer": "Office of the Registrar",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-signature-required-period-to-withdraw-from-ug-courses-full-term-session"
+    },
+    {
+      "id": "utd-calendar-50605698757868-54789253804269",
+      "title": "MS in International Management Information Session",
+      "date": "2027-02-10",
+      "time": "08:30",
+      "location": null,
+      "organizer": "Naveen Jindal School of Management",
+      "description": "Would you like to know more about our Master of Science in International Management program? Please join our program during these live, virtual sessions to learn about what these programs at UTD have to offer you, and to get your questions answered! Every First and Third Tuesday of the Month at 12PM CT. Every Second and Fourth Wednesday of the Month at 8:30AM CT. REGISTER HERE: https://forms.cloud.microsoft/r/kruGeeiYA7 Access the info session here using Microsoft Teams. SP27 Dates: Tuesday, 2/2 @ 12PM Wednesday, 2/10 @ 8:30AM Tuesday, 2/16 @ 12PM Wednesday, 2/24 @ 8:30AM Tuesday, 3/2 @ 12PM Wednesday, 3/10 @ 8:30AM Wednesday, 3/24 @ 8:30AM Tuesday, 4/6 @ 12PM Wednesday, 4/14 @ 8:30AM Tuesday, 4/20 @ 12PM Wednesday, 4/28 @ 8:30AM Tuesday, 5/4 @ 12PM Do you have a question that you need answered before the next information session? Email our program support team anytime! MS IMS questions can be sent to MSInternational@utdallas.edu",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ms-in-international-management-studies-information-session"
     },
     {
       "id": "utd-calendar-53612714147034-53612714152162",
@@ -4611,6 +4647,16 @@
       "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
       "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270519T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270525t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-05-24",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270525T000000Z"
     }
   ]
 }
