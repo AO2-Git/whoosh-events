@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T22:51:15.106Z",
+  "lastUpdated": "2026-12-17T02:57:26.611Z",
   "events": [
     {
       "id": "utd-calendar-54744336607874-54744336644745",
@@ -2158,6 +2158,18 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/university-recreation-tour-for-new-international-students-5438"
     },
     {
+      "id": "utd-calendar-54800115076593-54800115076594",
+      "title": "Big Howdy Welcome Party - Spring 2027",
+      "date": "2027-01-15",
+      "time": "18:00",
+      "endTime": "21:00",
+      "location": "SU 2.602 (Galaxy Rooms)",
+      "organizer": "Intercultural Programs",
+      "description": "Join us at the Big Howdy Welcome Party to meet fellow Comets, connect with student organizations, and discover campus resources designed to help you succeed. Enjoy music, games, free food, and interactive activities while building community and making new friends from around the world. Whether you’re new to campus or returning, this is the perfect opportunity to celebrate the start of the semester and experience the vibrant UT Dallas spirit. We can’t wait to welcome you—Come say “Howdy”! UT Dallas international students and their spouses and children are invited! This event is brought to you by Intercultural Programs (ICP) and Big Howdy. Disclaimer for Minors: The University of Texas at Dallas Big Howdy will not take custodial responsibility of minors (individuals under the age of 18) while participating in the Big Howdy Welcome Party. Custodial responsibility will remain with teachers K-12, parents, legal guardians, and chaperones.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/big-howdy-welcome-party-spring-2027"
+    },
+    {
       "id": "utd-calendar-54744336607874-54744336815784",
       "title": "Airwaves: Communication and Aviation Technology from the Archives",
       "date": "2027-01-16",
@@ -3628,6 +3640,18 @@
       "organizer": "Office of the Registrar",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-signature-required-period-to-withdraw-from-ug-courses-1st-8-week-session"
+    },
+    {
+      "id": "utd-calendar-54800124799513-54800153909122",
+      "title": "Corebridge Financial In-Person Appointments",
+      "date": "2027-01-28",
+      "time": "09:00",
+      "endTime": "17:00",
+      "location": "Administration (AD), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "Employee Wellness",
+      "description": "CLICK THIS LINK TO SCHEDULE A TIME TO MEET one-on-one with Luke Logan, Financial Advisor, to make sure you’re on track for the retirement you want. Luke Logan from Corebridge Financial, will be available to meet with you onsite at UTD Campus in the Administration Building. He will be available to discuss and enroll into 403b, 457b and ORP plans, combining accounts, advise on financial planning and answer general retirement questions. Date: Thursday, January 28, 2027 Time: 9:00 am – 5:00 pm Location: HR Live Oak Conference Room, AD 3.418Q With Corebridge, you get help from a financial professional at no extra cost — plus access to our tools and resources to help you take action. You can discuss the following at the meeting: The benefits of enrolling in your workplace retirement plan How to boost your overall financial wellness The resources available to help shape the future you want Your broader financial goals so we can put a plan in place to help you get therePlease see attached flyer for more information. If you would like to meet at another time, click here to Schedule a meeting.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/corebridge-financial-in-person-appointments"
     },
     {
       "id": "utd-calendar-54098272416010-54797992835364",
