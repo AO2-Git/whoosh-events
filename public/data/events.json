@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T09:18:46.665Z",
+  "lastUpdated": "2026-12-17T20:53:34.844Z",
   "events": [
     {
       "id": "utd-calendar-54744336607874-54744336647818",
@@ -4130,6 +4130,18 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/welcome-in-wednesdays-basic-needs-resource-center-spring-2027"
     },
     {
+      "id": "utd-calendar-54808061963478-54808077941462",
+      "title": "UCC- Mathnasium of Coppell Tabling",
+      "date": "2027-02-03",
+      "time": "11:30",
+      "endTime": "13:00",
+      "location": "Comet Student Center",
+      "organizer": "Career Center",
+      "description": "Looking to explore career opportunities and connect with potential employers? Stop by our Employer Tabling Event in the new Comet Student Center with Mathnasium of Coppell to learn about exciting opportunities and gain valuable insights into the industry. Event Details: Date: February 3, 2027 Time: 11:30AM-1:00PM Location: Comet Student Center - 1st Floor - Booth 6 What They're Looking For: Majors: Engineering, Science, Math Why Attend? Network with recruiters from Mathnasium of CoppellLearn about company culture and career pathsAsk questions and get advice directly from industry professionalsDiscover how you can start your career with Mathnasium of CoppellTitle(s) of Position(s) Part-Time Math InstructorDon’t miss this chance to make meaningful connections and explore new opportunities! Photography and video recording may occur at this event. By attending, you consent to being photographed and recorded for use by UT Dallas in promotional materials, social media, and university publications.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ucc-mathnasium-of-coppell-tabling"
+    },
+    {
       "id": "utd-calendar-52118180250222-54120230341579",
       "title": "MS Supply Chain Management and MS Management Science Info Session",
       "date": "2027-02-03",
@@ -5185,7 +5197,7 @@
     },
     {
       "id": "utd-calendar-53729386359278-53729386359279",
-      "title": "Lunar New Year Festival",
+      "title": "Lunar New Year Asian Arts Festival",
       "date": "2027-02-13",
       "time": "19:00",
       "location": "ATC Lecture Hall (ATC 1.102)",
@@ -5193,9 +5205,9 @@
       "tags": [
         "Arts & Culture"
       ],
-      "description": "The Center for Asian Studies at UT Dallas, the Texas Cultural Exchange Center and the Dallas Hua Yun Chinese Orchestra present a multicultural arts festival of instrumental music and dance. The evening brings together Eastern and Western cultural traditions in celebration of the Year of the Sheep.",
+      "description": "The Center for Asian Studies at UT Dallas and the Texas Cultural Exchange Center present a multicultural arts festival of instrumental music and dance. The evening brings together Eastern and Western cultural traditions in celebration of the Year of the Goat.",
       "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/lunar-new-year-festival-9670"
+      "sourceUrl": "https://calendar.utdallas.edu/event/lunar-new-year-festival-2027"
     },
     {
       "id": "utd-calendar-54744336607874-54744336939718",
