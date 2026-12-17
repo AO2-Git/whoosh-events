@@ -1,158 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T02:57:26.611Z",
+  "lastUpdated": "2026-12-17T09:18:46.665Z",
   "events": [
-    {
-      "id": "utd-calendar-54744336607874-54744336644745",
-      "title": "Airwaves: Communication and Aviation Technology from the Archives",
-      "date": "2026-12-16",
-      "time": "",
-      "location": "Nebula Gallery (MC 3.504)",
-      "organizer": "McDermott Library",
-      "tags": [
-        "Arts & Culture"
-      ],
-      "description": "Airwaves: Communication and Aviation Technology from the Archives How do you know a loved one has landed safely after a flight? Today, a text message or app notification can provide an update in seconds. But before modern communication technologies, pilots, engineers, military personnel, and others relied on flags, pigeons, radio codes, and other methods to exchange information across the skies. Airwaves is the first student-curated exhibition featuring materials from the History of Aviation Archive in Special Collections and Archives. Developed by Dr. Adam Quinn's students in HIST 2330: History of U.S. Technology Since 1865, the exhibit explores how advances in communication technology transformed aviation, from the earliest days of flight to global air travel. Visitors can view archival materials from the History of Aviation Archive on display in the Special Collections exhibit cases in the Nebula Gallery at the Eugene McDermott Library and discover the experiences of the people who helped navigate the early age of flight.",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
-    },
-    {
-      "id": "utd-calendar-49277529390955-49277529401201",
-      "title": "Fall 2026 Final Exam 2nd 8-week Session",
-      "date": "2026-12-16",
-      "time": "",
-      "location": null,
-      "organizer": "Office of the Registrar",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/fall-2026-final-exam-2nd-8-week-session"
-    },
-    {
-      "id": "utd-calendar-49277535909522-49277535923864",
-      "title": "Fall 2026 Final Exam Full Term Session",
-      "date": "2026-12-16",
-      "time": "",
-      "location": null,
-      "organizer": "Office of the Registrar",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/fall-2026-final-exam-full-term-session"
-    },
-    {
-      "id": "utd-calendar-53452646878841-53452647018201",
-      "title": "New Deal Texas and the West",
-      "date": "2026-12-16",
-      "time": "",
-      "location": "Edith and Peter O’Donnell Jr. Athenaeum, Phase I (APC1), 777 Loop Road SW, Building 1, Richardson, TX 75080",
-      "organizer": "Edith O'Donnell Institute of Art History",
-      "tags": [
-        "Arts & Culture"
-      ],
-      "description": "Inspired by the 90th anniversary of the New Deal (1933-1943), the exhibition New Deal Texas and the West features federally funded art produced by American artists during the Great Depression (1929-1941) and collected by The Dallas Museum of Art. Focusing especially on New Deal art produced in and about Texas, the exhibition also includes images and objects of scenes and subjects in the Western states of New Mexico and Oklahoma, and work made across the nation in media ranging from murals and prints to sculptures and textiles. This exhibition is organized by The University of Texas at Dallas in collaboration with The Dallas Museum of Art. On view at the Edith and Peter O'Donnell Jr. Athenaeum. Athenaeum hours: 11 a.m. to 5 p.m. Tuesday through Sunday. Free admission. Image: Blanche McVeigh, Men Working on West Lancaster, c. 1933–1934, aquatint, Dallas Museum of Art, gift of the Public Works of Art Project.",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
-    },
-    {
-      "id": "utd-calendar-54674805073307-54674805074332",
-      "title": "Monthly Community Service Day at Prairie Creek Marsh & Wildscape",
-      "date": "2026-12-16",
-      "time": "08:00",
-      "endTime": "10:00",
-      "location": "Prairie Creek Marsh & Wildscape, 1001 George Bush Frwy, Richardson, TX, 75080",
-      "organizer": "Office of Sustainability",
-      "tags": [
-        "Service & Volunteering"
-      ],
-      "description": "Monthly Community Service Days: Planting Native PlantsRemoving Invasive SpeciesShoring up the steep slopesCreating & Maintaining TrailsWe cancel if it's raining or below 45 degrees. This unique 28 acre natural area includes a wetland, riparian area as well as backland prairie. It is home to hundreds of interesting plants, insects and animals.",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/monthly-community-service-day-at-prairie-creek-marsh-wildscape"
-    },
-    {
-      "id": "utd-calendar-53764386643212-53764403728921",
-      "title": "Meet the UTD Admissions Team for Coffee and Pastries at Paris Baguette Bakery Café",
-      "date": "2026-12-16",
-      "time": "08:30",
-      "endTime": "09:30",
-      "location": "Paris Baguette Bakery Cafe, 7615 Campbell Rd., Ste 106, Dallas, TX 75248",
-      "organizer": "Naveen Jindal School of Management",
-      "description": "Join members of our Admissions Team on Wednesday, December 16h from 8:30am to 9:30am at Paris Baguette Bakery Cafe to learn more about the UTD MBA program. Address- 7615 Campbell Rd., Ste 106, Dallas, TX 75248 Click HERE to register for this event. We look forward to seeing you there!",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/meet-the-utd-admissions-team-for-coffee-and-pastries-at-paris-baguette-bakery-cafe-1216"
-    },
-    {
-      "id": "utd-calendar-54720507239399-54720507242473",
-      "title": "Graduate Regalia Photoshoot",
-      "date": "2026-12-16",
-      "time": "10:00",
-      "endTime": "13:00",
-      "location": null,
-      "organizer": null,
-      "description": "Free graduation regalia photos for graduating UT Dallas graduate students, taken by The UTD Mercury. Please sign up for a time slot and arrive 10 minutes early in your cap and gown. https://www.signupgenius.com/go/20F0D4EAAAD2AA3F8C25-68024162-gsagraduate",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/graduate-regalia-photoshoot"
-    },
-    {
-      "id": "utd-calendar-54718662553231-54718662566547",
-      "title": "Graduating Students Exhibition",
-      "date": "2026-12-16",
-      "time": "11:00",
-      "endTime": "16:00",
-      "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
-      "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
-      "tags": [
-        "Arts & Culture"
-      ],
-      "description": "Graduating Students Exhibition Dec. 11–19 SP/N Gallery Reception Dec. 11 6:30–8:30 p.m. SP/N Gallery Featuring Barrett Nessler Ashley Johnson Xavier Cariaga Marian Aranda",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/graduating-students-exhibition"
-    },
-    {
-      "id": "utd-calendar-54552282796774-54552282827498",
-      "title": "Listening Field - A Concert for Plants",
-      "date": "2026-12-16",
-      "time": "11:00",
-      "endTime": "16:00",
-      "location": "SP/N Gallery, 3020 Stewart Dr, Richardson, TX 75080",
-      "organizer": "Harry W. Bass Jr. School of Arts, Humanities, and Technology",
-      "tags": [
-        "Arts & Culture"
-      ],
-      "description": "Listening Field - A Concert for Plants A collaboration between Assistant Professor SV Randall and Professor Dean Terry with performances at 7:30 & 8:30, December 11, 2026 Opening Reception: Friday, December 11, 6:30pm – 8:30pm Listening Field - A Concert for Plants brings together a curated program of experimental sound works and live performances by faculty and student artists, exploring the relationships between sound, plants, ecology, and listening. Performances unfold alongside an assemblage of plants and projected imagery of the natural world, creating an immersive environment where sound, image, and living forms exist in conversation. The program invites audiences to consider listening as an embodied and ecological experience, and to reflect on our relationships with the natural world. Also on view: BAHT Graduating Students Exhibition of Capstone installations.",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/listening-field-a-concert-for-plants"
-    },
-    {
-      "id": "utd-calendar-54684525419174-54684720834370",
-      "title": "Learn to Live Webinars",
-      "date": "2026-12-16",
-      "time": "12:00",
-      "location": null,
-      "organizer": "Employee Wellness",
-      "description": "December can be a busy time. For some people, the season is not always a happy one. It can bring pressure, exhaustion, or the quiet weight of missing someone who should be here. Whatever this month brings, Learn to Live is here with support that meets you where you are. Register for one of the live webinars. Each session is live, interactive, and free. If you cannot join, sign up anyway. We will send you the recording. View a Quick Break or register for a webinar with your access code: BETTERME. The Most Wonderful Time of the Year: Managing Holiday Stress Friday, December 11th: 12-12:30pm CT/1-1:30pm ET Grief: Coping with Loss Wednesday, December 16th: 12-12:30pm CT/1-1:30pm ET Retrain Your Brain: The Case for Gratitude Friday, December 18th: 11-11:30am CT/12-12:30pm ET Under 4-minute Quick Breaks: Spotting Stress Before It Takes Over (video) Letting Go of the Shame in Our Struggle (audio) Better Communication, Better Relationships (prompt) LearnToLive (L2L) is a digital mental health platform which delivers assessments, online Cognitive Behavioral Therapy (CBT) programs and one-on-one services. Available to BCBSTX UT SELECT members 13+ yrs. Download attached flier for additional information about LearnToLive.",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/learn-to-live-webinars"
-    },
-    {
-      "id": "utd-calendar-52118180250222-53931930415778",
-      "title": "MS Supply Chain Management and MS Management Science Info Session",
-      "date": "2026-12-16",
-      "time": "12:00",
-      "endTime": "13:00",
-      "location": null,
-      "organizer": "Naveen Jindal School of Management",
-      "description": "Info Session: Let us address your questions about the MS Supply Chain Management and MS Management Science programs, as well as the application process. This FREE virtual Microsoft Teams info session is open to all prospective students, including those nearing completion of their undergraduate degrees. This session will cover application procedures, program curriculum, and various degree requirements. All times are U.S. Central Time. The program also includes a question-and-answer period. You may visit the program webpage for more information: MS SCM: https://om.utdallas.edu/ms-scm/ or email SCM@utdallas.edu MS MSc: https://om.utdallas.edu/ms-management/ or email MSc@utdallas.edu JOIN INFO SESSION HERE: MS SCM and MSc Info Session",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/ms-supply-chain-management-and-ms-management-science-info-session-9577"
-    },
-    {
-      "id": "utd-calendar-54256998669409-54256998676584",
-      "title": "You Are Closer to a Master's Degree Than You Think!",
-      "date": "2026-12-16",
-      "time": "12:00",
-      "endTime": "13:00",
-      "location": null,
-      "organizer": null,
-      "description": "You may be closer to earning a master's degree at UT Dallas than you think! Join our graduate information session to explore two pathways that could make earning your master's degree easier and faster. Quick Admit: Eligible current and recent UT Dallas undergraduate students may qualify for a simplified graduate application process, including automatic admission or expedited review. Fast-Track: Qualified UT Dallas undergraduate students may begin taking graduate courses before completing their bachelor's degree, potentially earning up to 12 graduate credit hours that count toward both degrees. Explore two STEM-designated master's programs at the Naveen Jindal School of Management: MS in Supply Chain Management MS in Management Science Learn about program requirements, academic opportunities, career preparation, and graduate admission. Who Should Attend? Current UT Dallas undergraduate students, recent graduates, and prospective master's students interested in advancing their education. Cost: Free For upcoming information sessions and details, visit: https://jindal.utdallas.edu/calendar/ms-management-science Questions? Email scm@utdallas.edu.",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/you-are-closer-to-a-masters-degree-than-you-think"
-    },
     {
       "id": "utd-calendar-54744336607874-54744336647818",
       "title": "Airwaves: Communication and Aviation Technology from the Archives",
@@ -3566,6 +3414,16 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/eugene-mcdermott-library-tour-1083"
     },
     {
+      "id": "nebula-labs-club-calendar-events-5rhht430onug4us39cnsvp48nn-20270127t233000z",
+      "title": "Cozy Crafts GBM 1 - 3D Snowflakes",
+      "date": "2027-01-27",
+      "time": "17:30",
+      "location": null,
+      "organizer": "Cozy Crafts",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/5rhht430onug4us39cnsvp48nn_20270127T233000Z"
+    },
+    {
       "id": "nebula-labs-club-calendar-events-750j6ga36gsj8b9l6cq30b9k752j2b9o8p33gba470sk4ga674rjah1k70",
       "title": "Research + Projects Interest Session",
       "date": "2027-01-27",
@@ -5065,6 +4923,16 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/ifriend-kick-off-welcome-party-ifriends-only-2356"
     },
     {
+      "id": "nebula-labs-club-calendar-events-5rhht430onug4us39cnsvp48nn-20270210t233000z",
+      "title": "Cozy Crafts GBM 2 - TBD",
+      "date": "2027-02-10",
+      "time": "17:30",
+      "location": null,
+      "organizer": "Cozy Crafts",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/5rhht430onug4us39cnsvp48nn_20270210T233000Z"
+    },
+    {
       "id": "utd-calendar-54744336607874-54744336927427",
       "title": "Airwaves: Communication and Aviation Technology from the Archives",
       "date": "2027-02-11",
@@ -5330,6 +5198,54 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/lunar-new-year-festival-9670"
     },
     {
+      "id": "utd-calendar-54744336607874-54744336939718",
+      "title": "Airwaves: Communication and Aviation Technology from the Archives",
+      "date": "2027-02-14",
+      "time": "",
+      "location": "Nebula Gallery (MC 3.504)",
+      "organizer": "McDermott Library",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "Airwaves: Communication and Aviation Technology from the Archives How do you know a loved one has landed safely after a flight? Today, a text message or app notification can provide an update in seconds. But before modern communication technologies, pilots, engineers, military personnel, and others relied on flags, pigeons, radio codes, and other methods to exchange information across the skies. Airwaves is the first student-curated exhibition featuring materials from the History of Aviation Archive in Special Collections and Archives. Developed by Dr. Adam Quinn's students in HIST 2330: History of U.S. Technology Since 1865, the exhibit explores how advances in communication technology transformed aviation, from the earliest days of flight to global air travel. Visitors can view archival materials from the History of Aviation Archive on display in the Special Collections exhibit cases in the Nebula Gallery at the Eugene McDermott Library and discover the experiences of the people who helped navigate the early age of flight.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
+    },
+    {
+      "id": "utd-calendar-53452646878841-53452647105301",
+      "title": "New Deal Texas and the West",
+      "date": "2027-02-14",
+      "time": "",
+      "location": "Edith and Peter O’Donnell Jr. Athenaeum, Phase I (APC1), 777 Loop Road SW, Building 1, Richardson, TX 75080",
+      "organizer": "Edith O'Donnell Institute of Art History",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "Inspired by the 90th anniversary of the New Deal (1933-1943), the exhibition New Deal Texas and the West features federally funded art produced by American artists during the Great Depression (1929-1941) and collected by The Dallas Museum of Art. Focusing especially on New Deal art produced in and about Texas, the exhibition also includes images and objects of scenes and subjects in the Western states of New Mexico and Oklahoma, and work made across the nation in media ranging from murals and prints to sculptures and textiles. This exhibition is organized by The University of Texas at Dallas in collaboration with The Dallas Museum of Art. On view at the Edith and Peter O'Donnell Jr. Athenaeum. Athenaeum hours: 11 a.m. to 5 p.m. Tuesday through Sunday. Free admission. Image: Blanche McVeigh, Men Working on West Lancaster, c. 1933–1934, aquatint, Dallas Museum of Art, gift of the Public Works of Art Project.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
+    },
+    {
+      "id": "utd-calendar-51497283620814-51497283661793",
+      "title": "Spring 2027 \"Signature Required\" Period to Withdraw from UG Courses 1st 8-Week Session",
+      "date": "2027-02-14",
+      "time": "",
+      "location": null,
+      "organizer": "Office of the Registrar",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-signature-required-period-to-withdraw-from-ug-courses-1st-8-week-session"
+    },
+    {
+      "id": "utd-calendar-51497168432585-51497168444884",
+      "title": "Spring 2027 \"Signature Required\" Period to Withdraw from UG Courses Full-Term Session",
+      "date": "2027-02-14",
+      "time": "",
+      "location": null,
+      "organizer": "Office of the Registrar",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-signature-required-period-to-withdraw-from-ug-courses-full-term-session"
+    },
+    {
       "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270216t010000z",
       "title": "CA General Meeting",
       "date": "2027-02-15",
@@ -5378,6 +5294,16 @@
       "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
       "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270224T010000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-5rhht430onug4us39cnsvp48nn-20270224t233000z",
+      "title": "Cozy Crafts GBM 3 - Book Folding",
+      "date": "2027-02-24",
+      "time": "17:30",
+      "location": null,
+      "organizer": "Cozy Crafts",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/5rhht430onug4us39cnsvp48nn_20270224T233000Z"
     },
     {
       "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270302t010000z",
@@ -5450,6 +5376,16 @@
       "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270310T010000Z"
     },
     {
+      "id": "nebula-labs-club-calendar-events-5rhht430onug4us39cnsvp48nn-20270310t233000z",
+      "title": "Cozy Crafts GBM 4 - Origami Lilies",
+      "date": "2027-03-10",
+      "time": "17:30",
+      "location": null,
+      "organizer": "Cozy Crafts",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/5rhht430onug4us39cnsvp48nn_20270310T233000Z"
+    },
+    {
       "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270316t000000z",
       "title": "CA General Meeting",
       "date": "2027-03-15",
@@ -5488,6 +5424,16 @@
       "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
       "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270324T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-5rhht430onug4us39cnsvp48nn-20270324t223000z",
+      "title": "Cozy Crafts GBM 5 - Zines",
+      "date": "2027-03-24",
+      "time": "17:30",
+      "location": null,
+      "organizer": "Cozy Crafts",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/5rhht430onug4us39cnsvp48nn_20270324T223000Z"
     },
     {
       "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270330t000000z",
@@ -5550,6 +5496,16 @@
       "sourceUrl": "https://clubs.utdnebula.com/events/2cvabb51rvftd4n9oooqefmtn6_20270407T200000Z"
     },
     {
+      "id": "nebula-labs-club-calendar-events-5rhht430onug4us39cnsvp48nn-20270407t223000z",
+      "title": "Cozy Crafts GBM 6 - TBD",
+      "date": "2027-04-07",
+      "time": "17:30",
+      "location": null,
+      "organizer": "Cozy Crafts",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/5rhht430onug4us39cnsvp48nn_20270407T223000Z"
+    },
+    {
       "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270413t000000z",
       "title": "CA General Meeting",
       "date": "2027-04-12",
@@ -5588,6 +5544,16 @@
       "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
       "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270421T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-5rhht430onug4us39cnsvp48nn-20270421t223000z",
+      "title": "Cozy Crafts GBM 7 - Blackout Poetry",
+      "date": "2027-04-21",
+      "time": "17:30",
+      "location": null,
+      "organizer": "Cozy Crafts",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/5rhht430onug4us39cnsvp48nn_20270421T223000Z"
     },
     {
       "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270427t000000z",
@@ -5638,76 +5604,6 @@
       "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
       "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270505T000000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-2cvabb51rvftd4n9oooqefmtn6-20270505t200000z",
-      "title": "UREC x BHC Yoga Workshop",
-      "date": "2027-05-05",
-      "time": "15:00",
-      "location": null,
-      "organizer": "BrainHealth Champions",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/2cvabb51rvftd4n9oooqefmtn6_20270505T200000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-6f8p719s00s4hmcvs90t6rtkmp-20270506t233000z",
-      "title": "General Meeting",
-      "date": "2027-05-06",
-      "time": "18:30",
-      "location": null,
-      "organizer": "League of Legends at UTD",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/6f8p719s00s4hmcvs90t6rtkmp_20270506T233000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270511t000000z",
-      "title": "CA General Meeting",
-      "date": "2027-05-10",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270511T000000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270512t000000z",
-      "title": "CR General Meeting",
-      "date": "2027-05-11",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270512T000000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270518t000000z",
-      "title": "CA General Meeting",
-      "date": "2027-05-17",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270518T000000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270519t000000z",
-      "title": "CR General Meeting",
-      "date": "2027-05-18",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270519T000000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270525t000000z",
-      "title": "CA General Meeting",
-      "date": "2027-05-24",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270525T000000Z"
     }
   ]
 }
