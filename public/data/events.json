@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T18:34:22.530Z",
+  "lastUpdated": "2026-12-18T22:35:28.393Z",
   "events": [
     {
       "id": "utd-calendar-54744336607874-54744336654987",
@@ -5297,6 +5297,16 @@
       "sourceUrl": "https://clubs.utdnebula.com/events/n6cedffp5gpjld35t4f78c3qpk"
     },
     {
+      "id": "nebula-labs-club-calendar-events-uqaavx6qr0vq7ad2l-yz",
+      "title": "Alumni Mixer Night",
+      "date": "2027-02-18",
+      "time": "18:00",
+      "location": null,
+      "organizer": "Ascend UTD",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/UQaaVx6qR0VQ7Ad2L-YZ"
+    },
+    {
       "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270223t010000z",
       "title": "CA General Meeting",
       "date": "2027-02-22",
@@ -5615,16 +5625,6 @@
       "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
       "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270504T000000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270505t000000z",
-      "title": "CR General Meeting",
-      "date": "2027-05-04",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270505T000000Z"
     }
   ]
 }
