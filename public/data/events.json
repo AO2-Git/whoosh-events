@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T13:20:02.533Z",
+  "lastUpdated": "2026-12-22T20:08:01.132Z",
   "events": [
     {
       "id": "utd-calendar-54744336607874-54744336671375",
@@ -52,16 +52,6 @@
       "description": "Inspired by the 90th anniversary of the New Deal (1933-1943), the exhibition New Deal Texas and the West features federally funded art produced by American artists during the Great Depression (1929-1941) and collected by The Dallas Museum of Art. Focusing especially on New Deal art produced in and about Texas, the exhibition also includes images and objects of scenes and subjects in the Western states of New Mexico and Oklahoma, and work made across the nation in media ranging from murals and prints to sculptures and textiles. This exhibition is organized by The University of Texas at Dallas in collaboration with The Dallas Museum of Art. On view at the Edith and Peter O'Donnell Jr. Athenaeum. Athenaeum hours: 11 a.m. to 5 p.m. Tuesday through Sunday. Free admission. Image: Blanche McVeigh, Men Working on West Lancaster, c. 1933–1934, aquatint, Dallas Museum of Art, gift of the Public Works of Art Project.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20261223t010000z",
-      "title": "CR General Meeting",
-      "date": "2026-12-22",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20261223T010000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336674448",
@@ -1525,6 +1515,16 @@
       "description": "UT Dallas vs. UT Permian Basin",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/comet-womensmens-basketball-2149"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-bbj04s73be7plsscjdo13pgnq0-20270115",
+      "title": "Happy birthday!",
+      "date": "2027-01-14",
+      "time": "18:00",
+      "location": null,
+      "organizer": "Heroes United FC",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/bbj04s73be7plsscjdo13pgnq0_20270115"
     },
     {
       "id": "utd-calendar-54744336607874-54744336811687",
