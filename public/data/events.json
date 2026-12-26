@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T08:18:27.439Z",
+  "lastUpdated": "2026-12-26T23:18:10.356Z",
   "events": [
     {
       "id": "utd-calendar-54744336607874-54744336683667",
@@ -650,16 +650,6 @@
       "description": "You may be closer to earning a master's degree at UT Dallas than you think! Join our graduate information session to explore two pathways that could make earning your master's degree easier and faster. Quick Admit: Eligible current and recent UT Dallas undergraduate students may qualify for a simplified graduate application process, including automatic admission or expedited review. Fast-Track: Qualified UT Dallas undergraduate students may begin taking graduate courses before completing their bachelor's degree, potentially earning up to 12 graduate credit hours that count toward both degrees. Explore two STEM-designated master's programs at the Naveen Jindal School of Management: MS in Supply Chain Management MS in Management Science Learn about program requirements, academic opportunities, career preparation, and graduate admission. Who Should Attend? Current UT Dallas undergraduate students, recent graduates, and prospective master's students interested in advancing their education. Cost: Free For upcoming information sessions and details, visit: https://jindal.utdallas.edu/calendar/ms-management-science Questions? Email scm@utdallas.edu.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/you-are-closer-to-a-masters-degree-than-you-think"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-2cvabb51rvftd4n9oooqefmtn6-20270106t210000z",
-      "title": "UREC x BHC Yoga Workshop",
-      "date": "2027-01-06",
-      "time": "15:00",
-      "location": null,
-      "organizer": "BrainHealth Champions",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/2cvabb51rvftd4n9oooqefmtn6_20270106T210000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336765599",
@@ -3593,16 +3583,6 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/eugene-mcdermott-library-tour-1083"
     },
     {
-      "id": "nebula-labs-club-calendar-events-2cvabb51rvftd4n9oooqefmtn6-20270203t210000z",
-      "title": "UREC x BHC Yoga Workshop",
-      "date": "2027-02-03",
-      "time": "15:00",
-      "location": null,
-      "organizer": "BrainHealth Champions",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/2cvabb51rvftd4n9oooqefmtn6_20270203T210000Z"
-    },
-    {
       "id": "utd-calendar-54744336607874-54744336897724",
       "title": "Airwaves: Communication and Aviation Technology from the Archives",
       "date": "2027-02-04",
@@ -5630,16 +5610,6 @@
       "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270303T010000Z"
     },
     {
-      "id": "nebula-labs-club-calendar-events-2cvabb51rvftd4n9oooqefmtn6-20270303t210000z",
-      "title": "UREC x BHC Yoga Workshop",
-      "date": "2027-03-03",
-      "time": "15:00",
-      "location": null,
-      "organizer": "BrainHealth Champions",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/2cvabb51rvftd4n9oooqefmtn6_20270303T210000Z"
-    },
-    {
       "id": "nebula-labs-club-calendar-events-6f8p719s00s4hmcvs90t6rtkmp-20270305t003000z",
       "title": "General Meeting",
       "date": "2027-03-04",
@@ -5790,16 +5760,6 @@
       "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270407T000000Z"
     },
     {
-      "id": "nebula-labs-club-calendar-events-2cvabb51rvftd4n9oooqefmtn6-20270407t200000z",
-      "title": "UREC x BHC Yoga Workshop",
-      "date": "2027-04-07",
-      "time": "15:00",
-      "location": null,
-      "organizer": "BrainHealth Champions",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/2cvabb51rvftd4n9oooqefmtn6_20270407T200000Z"
-    },
-    {
       "id": "nebula-labs-club-calendar-events-5rhht430onug4us39cnsvp48nn-20270407t223000z",
       "title": "Cozy Crafts GBM 6 - TBD",
       "date": "2027-04-07",
@@ -5910,16 +5870,6 @@
       "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270505T000000Z"
     },
     {
-      "id": "nebula-labs-club-calendar-events-2cvabb51rvftd4n9oooqefmtn6-20270505t200000z",
-      "title": "UREC x BHC Yoga Workshop",
-      "date": "2027-05-05",
-      "time": "15:00",
-      "location": null,
-      "organizer": "BrainHealth Champions",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/2cvabb51rvftd4n9oooqefmtn6_20270505T200000Z"
-    },
-    {
       "id": "nebula-labs-club-calendar-events-6f8p719s00s4hmcvs90t6rtkmp-20270506t233000z",
       "title": "General Meeting",
       "date": "2027-05-06",
@@ -5928,6 +5878,56 @@
       "organizer": "League of Legends at UTD",
       "source": "Nebula Labs Club Calendar",
       "sourceUrl": "https://clubs.utdnebula.com/events/6f8p719s00s4hmcvs90t6rtkmp_20270506T233000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270511t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-05-10",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270511T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270512t000000z",
+      "title": "CR General Meeting",
+      "date": "2027-05-11",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270512T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270518t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-05-17",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270518T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270519t000000z",
+      "title": "CR General Meeting",
+      "date": "2027-05-18",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270519T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270525t000000z",
+      "title": "CA General Meeting",
+      "date": "2027-05-24",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270525T000000Z"
     }
   ]
 }
