@@ -1,44 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T10:54:33.025Z",
+  "lastUpdated": "2026-12-28T20:31:30.595Z",
   "events": [
-    {
-      "id": "utd-calendar-54744336607874-54744336687764",
-      "title": "Airwaves: Communication and Aviation Technology from the Archives",
-      "date": "2026-12-27",
-      "time": "",
-      "location": "Nebula Gallery (MC 3.504)",
-      "organizer": "McDermott Library",
-      "tags": [
-        "Arts & Culture"
-      ],
-      "description": "Airwaves: Communication and Aviation Technology from the Archives How do you know a loved one has landed safely after a flight? Today, a text message or app notification can provide an update in seconds. But before modern communication technologies, pilots, engineers, military personnel, and others relied on flags, pigeons, radio codes, and other methods to exchange information across the skies. Airwaves is the first student-curated exhibition featuring materials from the History of Aviation Archive in Special Collections and Archives. Developed by Dr. Adam Quinn's students in HIST 2330: History of U.S. Technology Since 1865, the exhibit explores how advances in communication technology transformed aviation, from the earliest days of flight to global air travel. Visitors can view archival materials from the History of Aviation Archive on display in the Special Collections exhibit cases in the Nebula Gallery at the Eugene McDermott Library and discover the experiences of the people who helped navigate the early age of flight.",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
-    },
-    {
-      "id": "utd-calendar-53505942091699-53505942101945",
-      "title": "Fall 2026 University Closings: Winter Break",
-      "date": "2026-12-27",
-      "time": "",
-      "location": null,
-      "organizer": "Office of the Registrar",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/fall-2026-university-closings-winter-break"
-    },
-    {
-      "id": "utd-calendar-53452646878841-53452647031524",
-      "title": "New Deal Texas and the West",
-      "date": "2026-12-27",
-      "time": "",
-      "location": "Edith and Peter O’Donnell Jr. Athenaeum, Phase I (APC1), 777 Loop Road SW, Building 1, Richardson, TX 75080",
-      "organizer": "Edith O'Donnell Institute of Art History",
-      "tags": [
-        "Arts & Culture"
-      ],
-      "description": "Inspired by the 90th anniversary of the New Deal (1933-1943), the exhibition New Deal Texas and the West features federally funded art produced by American artists during the Great Depression (1929-1941) and collected by The Dallas Museum of Art. Focusing especially on New Deal art produced in and about Texas, the exhibition also includes images and objects of scenes and subjects in the Western states of New Mexico and Oklahoma, and work made across the nation in media ranging from murals and prints to sculptures and textiles. This exhibition is organized by The University of Texas at Dallas in collaboration with The Dallas Museum of Art. On view at the Edith and Peter O'Donnell Jr. Athenaeum. Athenaeum hours: 11 a.m. to 5 p.m. Tuesday through Sunday. Free admission. Image: Blanche McVeigh, Men Working on West Lancaster, c. 1933–1934, aquatint, Dallas Museum of Art, gift of the Public Works of Art Project.",
-      "source": "UTD Calendar",
-      "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
-    },
     {
       "id": "utd-calendar-54744336607874-54744336691861",
       "title": "Airwaves: Communication and Aviation Technology from the Archives",
@@ -3345,6 +3307,16 @@
       "sourceUrl": "https://calendar.utdallas.edu/event/tips-for-academic-success-for-international-graduate-students-3686"
     },
     {
+      "id": "nebula-labs-club-calendar-events-7i3esnd26e4o0sr58bn42fjt9l",
+      "title": "Student Org Fair",
+      "date": "2027-02-02",
+      "time": "13:00",
+      "location": null,
+      "organizer": "Strings Attached",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/7i3esnd26e4o0sr58bn42fjt9l"
+    },
+    {
       "id": "utd-calendar-54552169011732-54552244200237",
       "title": "Einspruch Lecture: \"The Holocaust as a European Project\"",
       "date": "2027-02-02",
@@ -3533,6 +3505,16 @@
       "description": "Learn more about Eugene McDermott Library! Want to learn more about the library? Join library staff on a 30-40 min. guided tour of the building and learn more about library resources available to you.",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/eugene-mcdermott-library-tour-1083"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-03hcmu8odsnm4739rpqruag9iu",
+      "title": "Open Mic Nite",
+      "date": "2027-02-03",
+      "time": "18:00",
+      "location": null,
+      "organizer": "Strings Attached",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/03hcmu8odsnm4739rpqruag9iu"
     },
     {
       "id": "utd-calendar-54744336607874-54744336897724",
@@ -5689,6 +5671,127 @@
       "sourceUrl": "https://clubs.utdnebula.com/events/5rhht430onug4us39cnsvp48nn_20270224T233000Z"
     },
     {
+      "id": "utd-calendar-54744336607874-54744336969425",
+      "title": "Airwaves: Communication and Aviation Technology from the Archives",
+      "date": "2027-02-25",
+      "time": "",
+      "location": "Nebula Gallery (MC 3.504)",
+      "organizer": "McDermott Library",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "Airwaves: Communication and Aviation Technology from the Archives How do you know a loved one has landed safely after a flight? Today, a text message or app notification can provide an update in seconds. But before modern communication technologies, pilots, engineers, military personnel, and others relied on flags, pigeons, radio codes, and other methods to exchange information across the skies. Airwaves is the first student-curated exhibition featuring materials from the History of Aviation Archive in Special Collections and Archives. Developed by Dr. Adam Quinn's students in HIST 2330: History of U.S. Technology Since 1865, the exhibit explores how advances in communication technology transformed aviation, from the earliest days of flight to global air travel. Visitors can view archival materials from the History of Aviation Archive on display in the Special Collections exhibit cases in the Nebula Gallery at the Eugene McDermott Library and discover the experiences of the people who helped navigate the early age of flight.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/airwaves-communication-and-aviation-technology-from-the-archives"
+    },
+    {
+      "id": "utd-calendar-54797332936153-54797333109259",
+      "title": "Medieval Marvels at McDermott Library",
+      "date": "2027-02-25",
+      "time": "",
+      "location": "Nebula Gallery (MC 3.504)",
+      "organizer": "McDermott Library",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "Medieval Marvels at McDermott Library Did you know that the word “algorithm” has its roots in the medieval world? Or that the discovery of pulmonary circulation was discovered by medieval scholars? Or that many of the stars we observe today still bear names given to them by medieval astronomers? The Nebula Gallery at McDermott Library, in collaboration with the School of Natural Sciences and Mathematics, the UTD Cosmology Group and the Institute of Medieval and Post Medieval Studies (IMPMS), invite you to learn about some of the hundreds of medieval masters whose discoveries contributed to shape our knowledge today, see links [1, 2] for extended lists. Explore posters on both the 2nd and 3rd floors of the Library from December 18th through March 31st. This small exhibition was initialed and co-organized by distinguished Professor of Physics and Astrophysics, Dr. Mustapha Ishak. The exhibit covers a selection of the scientists and scholars in astronomy, mathematics, physics, chemistry, biology, geosciences, cartography, philosophy, literature, poetry, medicine, surgery, botanical sciences, algorithmics, technology, exploration, law and sociology. [1] https://en.wikipedia.org/wiki/Islamic_Golden_Age [2] https://en.wikipedia.org/wiki/List_of_pre-modern_Arab_scientists_and_scholars",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/medieval-marvels"
+    },
+    {
+      "id": "utd-calendar-53452646878841-53452647120672",
+      "title": "New Deal Texas and the West",
+      "date": "2027-02-25",
+      "time": "",
+      "location": "Edith and Peter O’Donnell Jr. Athenaeum, Phase I (APC1), 777 Loop Road SW, Building 1, Richardson, TX 75080",
+      "organizer": "Edith O'Donnell Institute of Art History",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "description": "Inspired by the 90th anniversary of the New Deal (1933-1943), the exhibition New Deal Texas and the West features federally funded art produced by American artists during the Great Depression (1929-1941) and collected by The Dallas Museum of Art. Focusing especially on New Deal art produced in and about Texas, the exhibition also includes images and objects of scenes and subjects in the Western states of New Mexico and Oklahoma, and work made across the nation in media ranging from murals and prints to sculptures and textiles. This exhibition is organized by The University of Texas at Dallas in collaboration with The Dallas Museum of Art. On view at the Edith and Peter O'Donnell Jr. Athenaeum. Athenaeum hours: 11 a.m. to 5 p.m. Tuesday through Sunday. Free admission. Image: Blanche McVeigh, Men Working on West Lancaster, c. 1933–1934, aquatint, Dallas Museum of Art, gift of the Public Works of Art Project.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/new-deal-texas-and-the-west"
+    },
+    {
+      "id": "utd-calendar-51497168432585-51497168459231",
+      "title": "Spring 2027 \"Signature Required\" Period to Withdraw from UG Courses Full-Term Session",
+      "date": "2027-02-25",
+      "time": "",
+      "location": null,
+      "organizer": "Office of the Registrar",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/spring-2027-signature-required-period-to-withdraw-from-ug-courses-full-term-session"
+    },
+    {
+      "id": "utd-calendar-54808460950220-54808460951245",
+      "title": "Science Summit and International Society for Brain Health",
+      "date": "2027-02-25",
+      "time": "09:00",
+      "endTime": "15:30",
+      "location": "Center for BrainHealth, 2200 West Mockingbird Lane Dallas, TX 75235",
+      "organizer": "Center for BrainHealth",
+      "description": "Free Registration→ Science Summit and International Society for Brain Health Attendees gain firsthand access to cutting-edge research, learn from organizations successfully translating science into practice, and explore innovative tools that are shaping the future of the field. Ideal for researchers, clinicians, innovators, practitioners, industry leaders and students. More than a conference, this day is a catalyst for collaboration, featuring scientific presentations, interactive discussions and student poster sessions focused on a growing movement dedicated to improving brain health worldwide. The day also includes the inaugural, invitation-only meeting of the International Society for Brain Health.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/science-summit-and-international-society-for-brain-health"
+    },
+    {
+      "id": "utd-calendar-53851743168106-53851743168107",
+      "title": "Texas Collegiate Invitational (Rocket League & Overwatch)",
+      "date": "2027-02-25",
+      "time": "10:00",
+      "endTime": "22:00",
+      "location": "Student Union (SU), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "Student Union",
+      "tags": [
+        "Sports & Recreation"
+      ],
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/texas-collegiate-invitational-rocket-league-overwatch"
+    },
+    {
+      "id": "utd-calendar-54098883994372-54098894914903",
+      "title": "ChessFest Blindfolded Match",
+      "date": "2027-02-25",
+      "time": "11:00",
+      "endTime": "12:30",
+      "location": "Eugene McDermott Library (MC), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "McDermott Library",
+      "tags": [
+        "Arts & Culture",
+        "Sports & Recreation"
+      ],
+      "description": "Stop by the library lobby and watch masters from UT Dallas chess team, who will be blindfolded, challenge any student to a game of chess. Refreshments will be available. This blindfold exhibition demonstrates how top players are able to “see” the chess board in their minds as they play.",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/ChessFest-blindfolded-chess"
+    },
+    {
+      "id": "utd-calendar-53939310872903-53939324969874",
+      "title": "EMBA Webinar",
+      "date": "2027-02-25",
+      "time": "12:00",
+      "endTime": "13:00",
+      "location": null,
+      "organizer": "Executive Education",
+      "description": "Online information session and live chat about the Executive MBA. Hop on a virtual session to meet the Program Director, ask questions, and learn how our highly ranked, AACSB-accredited program supports experienced professionals balancing demanding careers. Register",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/copy-of-emba-webinar-5992"
+    },
+    {
+      "id": "utd-calendar-54657279421048-54657279422073",
+      "title": "Comet Women's/Men's Basketball",
+      "date": "2027-02-25",
+      "time": "17:30",
+      "endTime": "22:00",
+      "location": "Activity Center (AB), 800 W. Campbell Road, Richardson, Texas 75080-3021",
+      "organizer": "Intercollegiate Athletics",
+      "tags": [
+        "Sports & Recreation"
+      ],
+      "description": "UT Dallas vs. Oklahoma Christian",
+      "source": "UTD Calendar",
+      "sourceUrl": "https://calendar.utdallas.edu/event/comet-womensmens-basketball-6582"
+    },
+    {
       "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270302t010000z",
       "title": "CA General Meeting",
       "date": "2027-03-01",
@@ -5707,6 +5810,16 @@
       "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
       "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270303T010000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-77iipfrl51ot7sgs4bao1edoqn",
+      "title": "Open Mic Nite",
+      "date": "2027-03-03",
+      "time": "18:00",
+      "location": null,
+      "organizer": "Strings Attached",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/77iipfrl51ot7sgs4bao1edoqn"
     },
     {
       "id": "nebula-labs-club-calendar-events-6f8p719s00s4hmcvs90t6rtkmp-20270305t003000z",
@@ -5997,36 +6110,6 @@
       "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
       "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270512T000000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270518t000000z",
-      "title": "CA General Meeting",
-      "date": "2027-05-17",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270518T000000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270519t000000z",
-      "title": "CR General Meeting",
-      "date": "2027-05-18",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270519T000000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-6an1uus0e82k4enkh32k35aevd-20270525t000000z",
-      "title": "CA General Meeting",
-      "date": "2027-05-24",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270525T000000Z"
     }
   ]
 }
