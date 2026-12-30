@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T16:45:37.992Z",
+  "lastUpdated": "2026-12-30T22:37:58.621Z",
   "events": [
     {
       "id": "utd-calendar-54744336607874-54744336702103",
@@ -3105,6 +3105,16 @@
       "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270202T010000Z"
     },
     {
+      "id": "nebula-labs-club-calendar-events-8d2k6gpi892k2b9i6ksj0b9k8l14cb9o6533eb9l6gq3ic9i6923adi56k",
+      "title": "Research Intro to ML Workshop",
+      "date": "2027-02-01",
+      "time": "20:30",
+      "location": null,
+      "organizer": "Association for Computing Machinery",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/_8d2k6gpi892k2b9i6ksj0b9k8l14cb9o6533eb9l6gq3ic9i6923adi56k"
+    },
+    {
       "id": "utd-calendar-54744336607874-54744336887482",
       "title": "Airwaves: Communication and Aviation Technology from the Archives",
       "date": "2027-02-02",
@@ -6155,16 +6165,6 @@
       "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
       "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270511T000000Z"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270512t000000z",
-      "title": "CR General Meeting",
-      "date": "2027-05-11",
-      "time": "19:00",
-      "location": null,
-      "organizer": "UTDesign Makerspace",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270512T000000Z"
     }
   ]
 }
