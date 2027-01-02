@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T09:09:37.689Z",
+  "lastUpdated": "2027-01-02T04:28:50.619Z",
   "events": [
     {
       "id": "utd-calendar-54744336607874-54744336713369",
@@ -398,16 +398,6 @@
       "description": "The Canvas Gradebook offers powerful tools to streamline evaluation, track student progress, and manage course data efficiently. This hands-on session provides an in-depth exploration of core Gradebook features, customizable settings, and advanced grading workflows to save instructors valuable time throughout the semester. Key topics covered include gradebook setup & global settings, customizing views & filters, and grading workflows & communication. Microsoft Teams meeting Join: https://teams.microsoft.com/meet/242056764942349?p=wOcdbzpWbKdzA3uAD8",
       "source": "UTD Calendar",
       "sourceUrl": "https://calendar.utdallas.edu/event/canvas-training-gradebook"
-    },
-    {
-      "id": "nebula-labs-club-calendar-events-6f8p719s00s4hmcvs90t6rtkmp-20270108t003000z",
-      "title": "General Meeting",
-      "date": "2027-01-07",
-      "time": "18:30",
-      "location": null,
-      "organizer": "League of Legends at UTD",
-      "source": "Nebula Labs Club Calendar",
-      "sourceUrl": "https://clubs.utdnebula.com/events/6f8p719s00s4hmcvs90t6rtkmp_20270108T003000Z"
     },
     {
       "id": "utd-calendar-54744336607874-54744336770720",
@@ -6188,6 +6178,16 @@
       "organizer": "UTDesign Makerspace",
       "source": "Nebula Labs Club Calendar",
       "sourceUrl": "https://clubs.utdnebula.com/events/6an1uus0e82k4enkh32k35aevd_20270511T000000Z"
+    },
+    {
+      "id": "nebula-labs-club-calendar-events-80ilkqsk97dvfde254omukdet3-20270512t000000z",
+      "title": "CR General Meeting",
+      "date": "2027-05-11",
+      "time": "19:00",
+      "location": null,
+      "organizer": "UTDesign Makerspace",
+      "source": "Nebula Labs Club Calendar",
+      "sourceUrl": "https://clubs.utdnebula.com/events/80ilkqsk97dvfde254omukdet3_20270512T000000Z"
     }
   ]
 }
